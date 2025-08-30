@@ -1,0 +1,11 @@
+# Currency Types
+
+## Metal Scrap (Common)
+A basic and plentiful resource, scavenged from the battlefield. Useful for early upgrades and essential constructions.
+<img width="512" height="512" alt="metal-scrap-currency" src="https://github.com/user-attachments/assets/b8d6f550-61ef-4ac5-ba90-e39d52dd5781" />
+
+## Titanium Core (Rare)
+A rare and valuable resource, often obtained from tougher enemies. Needed for powerful upgrades and advanced technology.
+<img width="512" height="512" alt="titanium_core" src="https://github.com/user-attachments/assets/b4a68c9f-f87d-4a75-bcbf-118564b214c4" />
+
+# Test Plan
