@@ -18,3 +18,7 @@ The drone is a lightweight flying enemy type, designed to move quickly across th
 
 # Test Plan
 ## Sprint 1
+1. Ensure that textures for each enemy type are being imported and applied correctly, this will be done visually while the game is running.
+2. Ensure that enemy types are dealing correct damage, moving at correct speeds, and have correct healths, this will be done with unit tests.
+3. Ensure that enemies do not collide with each other, this will be done visually while the game is running.
+4. Ensure that enemies follow their target, this will be done visually while the game is running.
