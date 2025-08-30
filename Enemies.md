@@ -22,3 +22,7 @@ The drone is a lightweight flying enemy type, designed to move quickly across th
 2. Ensure that enemy types are dealing correct damage, moving at correct speeds, and have correct healths, this will be done with unit tests.
 3. Ensure that enemies do not collide with each other, this will be done visually while the game is running.
 4. Ensure that enemies follow their target, this will be done visually while the game is running.
+5. Ensure enemies die correctly, this will be done with both visual and unit tests.
+6. Ensure enemy stats update when changing difficulty, this will be done with unit tests.
+7. Ensure that enemy damage scales appropriately with resistances and weaknesses, this will be done with unit tests.
+8. Ensure that a win/lose condition is enforced, this will be done with unit tests.
