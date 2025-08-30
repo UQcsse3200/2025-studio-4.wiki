@@ -9,7 +9,7 @@ A rare and valuable resource, often obtained from tougher enemies. Needed for po
 <img width="512" height="512" alt="titanium_core" src="https://github.com/user-attachments/assets/b4a68c9f-f87d-4a75-bcbf-118564b214c4" />
 
 ## Neurochip (Epic)
-An advanced synthetic chip infused with alien tech. Extremely rare, it unlocks cutting-edge upgrades and powerful abilities.
-<img width="1024" height="1024" alt="neurochip" src="https://github.com/user-attachments/assets/d2006f1d-04ee-4cd2-ab9f-e202f1a7cb39" />
+A highly advanced implant once designed to enhance human intelligence, now repurposed by AI to control and outsmart its creators. Extremely rare and vital for high-level upgrades.
+<img width="512" height="512" alt="neurochip" src="https://github.com/user-attachments/assets/d2006f1d-04ee-4cd2-ab9f-e202f1a7cb39" />
 
 # Test Plan
