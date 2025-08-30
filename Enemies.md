@@ -1,4 +1,4 @@
-# Enemies
+# Enemy Types
 ## Grunt Enemy
 The grunt is a basic medium weight enemy type, nothing spectacular about them but you cannot forget them.
 
@@ -13,3 +13,8 @@ The tank is a slow moving heavyweight, designed as a formidable foe which will r
 The drone is a lightweight flying enemy type, designed to move quickly across the path and with low health and damage stats. Make sure not to get overwhelmed by these guys!
 
 <img width="300" height="300" alt="drone_enemy" src="https://github.com/user-attachments/assets/34c465ba-52ae-4e49-80a4-c5e205c34c66" />
+
+***
+
+# Test Plan
+## Sprint 1
