@@ -1,19 +1,48 @@
 # Enemy Types
 ## Grunt Enemy
-The grunt is a basic medium weight enemy type, nothing spectacular about them but you cannot forget them.
+The grunt is the most common enemy unit in the cyberpunk wastelands. Medium weight and balanced, they lack any spectacular traits, but their sheer numbers make them a constant threat. Do not underestimate them—when ignored, they can swarm defenses and drain your resources.
+* 	Health: Moderate
+* 	Damage: Low
+* 	Speed: Medium
+* 	Special Traits: None
+* 	Tactical Role: Fodder unit, designed to soak up early firepower and overwhelm with numbers.
+
+Lore: Grunts are mass-produced cyber-soldiers, outfitted with low-cost exosuits and energy rifles. They are often deployed in waves by crime syndicates or rogue AIs to test your defenses.
 
 <img width="300" height="300" alt="base_enemy" src="https://github.com/user-attachments/assets/ed2d61ff-1607-49b8-9da8-b5b444f88266" />
 
 ## Tank Enemy
-The tank is a slow moving heavyweight, designed as a formidable foe which will require a lot of firepower to take down. Be careful if it makes it to your base, it packs quite a punch!
+The tank is a slow-moving heavyweight unit, armored to withstand enormous amounts of punishment. While sluggish, its heavy cannon can devastate defenses if it gets into range. Defeating a tank often requires concentrated firepower or high-damage towers.
+* 	Health: Very High
+* 	Damage: High
+* 	Speed: Very Slow
+* 	Special Traits: Resistant to small-arms fire, weak to armor-piercing or explosive weapons.
+* 	Tactical Role: Siege unit, designed to break strongholds and soak tower fire.
+
+Lore: Built from salvaged military hardware, tanks are often repurposed by warlords or hacked AI systems. Their glowing energy cores hint at unstable but devastating power supplies.
 
 <img width="300" height="300" alt="tank_enemy" src="https://github.com/user-attachments/assets/ba33ac11-7411-4e5f-9862-da57df7b6d88" />
 
 ## Drone Enemy
-The drone is a lightweight flying enemy type, designed to move quickly across the path and with low health and damage stats. Make sure not to get overwhelmed by these guys!
+The drone is a lightweight, fast-moving aerial enemy. Agile and difficult to hit, drones dart across the battlefield, bypassing ground-based obstacles and exploiting weak anti-air defenses. While fragile, their speed makes them a dangerous distraction.
+* 	Health: Low
+* 	Damage: Low to Medium
+* 	Speed: Very Fast
+* 	Special Traits: Flying unit, ignores ground traps and walls.
+* 	Tactical Role: Harassment unit, designed to force the player to build anti-air towers and split defenses.
+
+Lore: Drones are automated hunter-killers, originally designed for surveillance in neon-lit megacities. Their repurposed plasma cutters make them lethal in swarms, overwhelming unprepared defenses.
 
 <img width="300" height="300" alt="drone_enemy" src="https://github.com/user-attachments/assets/34c465ba-52ae-4e49-80a4-c5e205c34c66" />
 
+***
+
+# Advanced Enemy Strategies
+
+Enemies rarely attack alone. Expect mixed-unit waves combining these types:
+* 	Grunt + Tank combo: Grunts shield the tank by overwhelming defenses while the tank delivers crushing blows.
+* 	Drone swarms: Fast-moving air units that distract towers, letting ground forces advance unopposed.
+* 	Staggered assault: Waves arrive in timed intervals, forcing players to spread resources thin.
 ***
 
 # Test Plan
