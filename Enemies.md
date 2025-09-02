@@ -36,7 +36,7 @@ Lore: Drones are automated hunter-killers, originally designed for surveillance 
 <img width="300" height="300" alt="drone_enemy" src="https://github.com/user-attachments/assets/34c465ba-52ae-4e49-80a4-c5e205c34c66" />
 
 ## Boss Enemy
-The boss bot is a huge mechanical beast, capable of inflicting significant damage in slow bursts. Its armour provides a significant health boost, and upon defeat the bot splits into three smaller grunt ememies. Be sure to target this enemy early, defeating it near the base might let the grunts get through!
+The boss bot is a huge mechanical beast, capable of inflicting significant damage in slow bursts. Its armour provides a significant health boost, and upon defeat the bot splits into three smaller grunt ememies. Be sure to target this enemy early, defeating it near the base might let grunts through!
 * 	Health: Very High
 * 	Damage: Very High
 * 	Speed: Very Slow
