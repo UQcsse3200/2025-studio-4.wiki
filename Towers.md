@@ -9,7 +9,7 @@ The bone tower is a sturdy, primitive defense built from fossilized remains. Its
 - **Role & Traits:** All-rounder with no special traits, ideal for covering choke points and supporting other towers.  
 **Lore:** Crafted by ancient tribes, bone towers channel the primal energy of the land. Their eerie silhouettes serve as a warning to would-be invaders, and their projectiles are said to carry the spirits of long-dead guardians.
 
-<img alt="bone_tower" src="https://github.com/UQcsse3200/2025-studio-4/blob/base-tower-entity/source/core/assets/images/bone.png" />
+<img width="300" height="300" alt="bone_tower" src="https://github.com/UQcsse3200/2025-studio-4/blob/base-tower-entity/source/core/assets/images/bone.png" />
 
 ---
 
@@ -22,7 +22,7 @@ The dino tower is a ferocious, high-damage structure inspired by prehistoric pre
 - **Role & Traits:** Frontline brawler with high burst damage and short range, best placed near enemy entry points or alongside slower towers.  
 **Lore:** Built from the bones and scales of ancient beasts, dino towers channel the raw power of the past. Their roars echo across the battlefield, striking fear into the hearts of enemies.
 
-<img width="300" height="300 alt="dino_tower" src="https://github.com/UQcsse3200/2025-studio-4/blob/base-tower-entity/source/core/assets/images/dino.png" />
+<img width="300" height="300" alt="dino_tower" src="https://github.com/UQcsse3200/2025-studio-4/blob/base-tower-entity/source/core/assets/images/dino.png" />
 
 ---
 
@@ -35,7 +35,7 @@ The cavemen tower is a long-range support structure, manned by skilled hunters. 
 - **Role & Traits:** Sniper/support with long range and low damage, ideal for softening up enemies and covering wide areas.  
 **Lore:** Cavemen towers are staffed by expert marksmen, using primitive but effective weapons. Their keen eyes and steady hands ensure that no enemy escapes their watchful gaze.
 
-<img width="300" height="300 alt="cavemen_tower" src="https://github.com/UQcsse3200/2025-studio-4/blob/base-tower-entity/source/core/assets/images/cavemen.png" />
+<img width="300" height="300" alt="cavemen_tower" src="https://github.com/UQcsse3200/2025-studio-4/blob/base-tower-entity/source/core/assets/images/cavemen.png" />
 
 ***
 
@@ -50,11 +50,30 @@ Towers work best in combination. Consider these tactics:
 
 # Test Plan
 ## Sprint 1
-1. Ensure that textures for each tower type are being imported and applied correctly, verified visually in-game.
-2. Ensure that towers deal correct damage, have correct ranges, and cooldowns, verified with unit tests.
-3. Ensure that towers target and attack enemies as expected, verified visually and with unit tests.
-4. Ensure that towers do not attack friendly units, verified with unit tests.
-5. Ensure towers can be placed and removed correctly, verified visually.
-6. Ensure tower stats update when changing difficulty, verified with unit tests.
-7. Ensure that tower damage scales appropriately with enemy resistances and weaknesses, verified with unit tests.
-8. Ensure that towers contribute to win/lose conditions, verified with unit tests.
+
+### Core Tower Features
+- Implement base Tower entity in ECS (`entities` folder) by **Aug. 26**
+- Add `TowerStatsComponent` for configurable stats by **Aug. 26**
+- Implement tower states: idle, targeting, attacking by **Aug. 26**
+- Add base tower stats: Damage, Range, Attack Speed, Cost, Upgrade potential by **Aug. 28**
+- Implement tower placement logic (valid zones, cannot block robot paths, requires currency) by **Aug. 30**
+- Develop targeting & attacking system:  
+  - Towers detect enemies within range  
+  - Target closest enemy  
+  - Attack periodically based on attack speed  
+  - Apply damage to robot health component  
+  - Implement attack cooldown + firing system by **Aug. 29 - Sep. 1**
+
+### Dependencies
+- Valid map spots for placement
+- Robot entities with health system
+- Currency system for buying/upgrading towers
+
+### Milestones
+- Create Tower entity in ECS (**Aug. 26**)
+- Add TowerStatsComponent (**Aug. 26**)
+- Implement tower states (**Aug. 26**)
+- Implement targeting logic (**Aug. 28**)
+- Add attack cooldown + firing system (**Aug. 29**)
+- Apply damage to robot health component (**Aug. 29**)
+- Add tower placement logic (**Aug. 30**)
