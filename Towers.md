@@ -24,7 +24,7 @@ The dino tower is a ferocious, high-damage structure inspired by prehistoric pre
 
 Lore: Built from the bones and scales of ancient beasts, dino towers channel the raw power of the past. Their roars echo across the battlefield, striking fear into the hearts of enemies.
 
-<img width="300" height="300" alt="dino_tower" src="source/core/assets/images/dino.png" />
+<img width="300" height="300" alt="dino_tower" src="https://github.com/UQcsse3200/2025-studio-4/blob/base-tower-entity/source/core/assets/images/dino.png" />
 
 ## Cavemen Tower
 The cavemen tower is a long-range support structure, manned by skilled hunters. While its damage output is lower, its extended range allows it to pick off enemies before they reach your main defenses.
