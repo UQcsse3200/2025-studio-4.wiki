@@ -1,6 +1,6 @@
 # Tower Types
 
-### ## **Bone Tower**  
+### **Bone Tower**  
 The bone tower is a sturdy, primitive defense built from fossilized remains. Its reliable construction and moderate firepower make it a staple for early-game defense. While not the strongest, its balanced stats allow it to hold the line against most basic threats.
 
 - **Damage:** 5  
@@ -13,7 +13,7 @@ The bone tower is a sturdy, primitive defense built from fossilized remains. Its
 
 ---
 
-**Dino Tower**  
+### **Dino Tower**  
 The dino tower is a ferocious, high-damage structure inspired by prehistoric predators. Its short range is offset by its powerful attacks, making it perfect for close-quarters defense and eliminating tough enemies quickly.
 
 - **Damage:** 8  
@@ -26,7 +26,7 @@ The dino tower is a ferocious, high-damage structure inspired by prehistoric pre
 
 ---
 
-**Cavemen Tower**  
+### **Cavemen Tower**  
 The cavemen tower is a long-range support structure, manned by skilled hunters. While its damage output is lower, its extended range allows it to pick off enemies before they reach your main defenses.
 
 - **Damage:** 3  
