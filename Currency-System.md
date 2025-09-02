@@ -59,7 +59,6 @@ In order to ensure the currency system and the game run safely, we will validate
 5. **UI updates**  
    - Confirm that the UI reflects the updated counter in real time as currencies are collected.  
    - Tested via **visual validation** during gameplay.  
-## Unit Testing
 
 ## Testing Videos
 ![2025-09-02 15-56-56](https://github.com/user-attachments/assets/162af182-94a2-4a35-a99f-836435705e20)
