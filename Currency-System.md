@@ -20,6 +20,6 @@ A highly advanced implant once designed to enhance human intelligence, now repur
 
 # Test Plan
 
-## Test Classes
+## Unit Testing
 
 ## Testing Videos
