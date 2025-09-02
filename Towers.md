@@ -11,7 +11,7 @@ The bone tower is a sturdy, primitive defense built from fossilized remains. Its
 
 Lore: Crafted by ancient tribes, bone towers channel the primal energy of the land. Their eerie silhouettes serve as a warning to would-be invaders, and their projectiles are said to carry the spirits of long-dead guardians.
 
-<img width="300" height="300" alt="bone_tower" src="https://github.com/user-attachments/assets/your-bone-tower-image-id" />
+<img width="300" height="300" alt="bone_tower" src="https://github.com/UQcsse3200/2025-studio-4/blob/base-tower-entity/source/core/assets/images/bone.png" />
 
 ## Dino Tower
 The dino tower is a ferocious, high-damage structure inspired by prehistoric predators. Its short range is offset by its powerful attacks, making it perfect for close-quarters defense and eliminating tough enemies quickly.
@@ -37,7 +37,7 @@ The cavemen tower is a long-range support structure, manned by skilled hunters. 
 
 Lore: Cavemen towers are staffed by expert marksmen, using primitive but effective weapons. Their keen eyes and steady hands ensure that no enemy escapes their watchful gaze.
 
-<img width="300" height="300" alt="cavemen_tower" src="https://github.com/user-attachments/assets/your-cavemen-tower-image-id" />
+<img width="300" height="300" alt="cavemen_tower" src="https://github.com/UQcsse3200/2025-studio-4/blob/base-tower-entity/source/core/assets/images/cavemen.png" />
 
 ***
 
