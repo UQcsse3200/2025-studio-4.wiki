@@ -43,6 +43,11 @@ Enemies rarely attack alone. Expect mixed-unit waves combining these types:
 * 	Grunt + Tank combo: Grunts shield the tank by overwhelming defenses while the tank delivers crushing blows.
 * 	Drone swarms: Fast-moving air units that distract towers, letting ground forces advance unopposed.
 * 	Staggered assault: Waves arrive in timed intervals, forcing players to spread resources thin.
+
+***
+# UML Graph of Enemy Structures
+<img width="1650" height="413" alt="xPL1JuD048Nl_8ezGcml7es7fgBUZB6DdYSmHLBORNO6xKRzxmfEfEkayMp32JBl6_ODZp0BOl3SjKsI50qGcMkBRRY1WfqFvYqnvkohn3K7KtW4nYKG3amgPGPV8S_C8_OzvuPsY6KsD9P8x5s8S1mkMV8Xv-NUMTI7occZccON1-o0vD12XUkmmojdDtLbAkG7f9eOR85fTXHwGjXQ9194dFVAgZSlvHNxsWxy6lVSURm7" src="https://github.com/user-attachments/assets/b5408d27-cd31-44d2-8b02-8f0becb7b2c3" />
+
 ***
 
 # Test Plan
