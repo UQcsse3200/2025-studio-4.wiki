@@ -16,4 +16,6 @@ A rare and valuable resource, often obtained from tougher enemies. Needed for po
 A highly advanced implant once designed to enhance human intelligence, now repurposed by AI to control and outsmart its creators. Extremely rare and vital for high-level upgrades.
 <img width="512" height="512" alt="neurochip" src="https://github.com/user-attachments/assets/d2006f1d-04ee-4cd2-ab9f-e202f1a7cb39" />
 
+# UML Diagram
+
 # Test Plan
