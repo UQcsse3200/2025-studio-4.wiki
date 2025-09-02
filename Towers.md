@@ -1,6 +1,6 @@
 # Tower Types
 
-**Bone Tower
+**Bone Tower**
 The bone tower is a sturdy, primitive defense built from fossilized remains. Its reliable construction and moderate firepower make it a staple for early-game defense. While not the strongest, its balanced stats allow it to hold the line against most basic threats.
 
 - **Damage:** 5  
