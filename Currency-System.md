@@ -18,12 +18,12 @@ A highly advanced implant once designed to enhance human intelligence, now repur
 
 # UML Diagram
 ![Sprint1](https://github.com/user-attachments/assets/6a297894-564d-4008-8e4d-a28210209a4a)
-* `**Component**`: The superclass for all components in the game.
-* CurrencyComponent: A component that stores the type and value of a currency item. Each CurrencyComponent is associated with exactly one CurrencyType. For example, a metal scrap worth 1 unit would be represented here.
-* CollectibleComponent: A component that makes an entity collectible by the player. It checks for clicks near the entity and, if collected, triggers events such as "collectCurrency" so that the manager can update totals.
-* CurrencyManagerComponent: A component that tracks all the currencies collected by the player. It maintains a list of currency entities and a map of CurrencyType → amount. It listens for "collectCurrency" events and updates the player’s currency balance.
-* CurrencyFactory: A utility class for creating currency entities. It combines CurrencyComponent, CollectibleComponent, and rendering into a complete Entity. For example, createMetalScrap produces a metal scrap entity with default values.
-* CurrencyType (enumeration): An enum representing the different types of currency in the game, currently it includes METAL_SCRAP.
+* `Component`: The superclass for all components in the game.
+* `CurrencyComponent`: A component that stores the type and value of a currency item. Each `CurrencyComponent `is associated with exactly one `CurrencyType`. For example, a metal scrap worth 1 unit would be represented here.
+* `CollectibleComponent`: A component that makes an entity collectible by the player. It checks for clicks near the entity and, if collected, triggers events such as `collectCurrency`so that the manager can update totals.
+* `CurrencyManagerComponent`: A component that tracks all the currencies collected by the player. It maintains a list of currency entities and a map of `CurrencyType → amount`. It listens for `collectCurrency`events and updates the player’s currency balance.
+* `CurrencyFactory`: A utility class for creating currency entities. It combines `CurrencyComponent`, `CollectibleComponent`, and rendering into a complete `Entity`. For example, `createMetalScrap` produces a metal scrap entity with default values.
+* `CurrencyType `(enumeration): An enum representing the different types of currency in the game, currently it includes `METAL_SCRAP`.
 
 # Test Plan
 
