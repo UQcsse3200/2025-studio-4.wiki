@@ -39,8 +39,8 @@ The cavemen tower is a long-range support structure, manned by skilled hunters. 
 
 ***
 
-# Test Plan
-### Sprint 1
+# # Test Plan
+## ## Sprint 1
 
 ### Core Tower Features
 
