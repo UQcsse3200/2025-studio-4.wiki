@@ -40,19 +40,19 @@ A highly advanced implant once designed to enhance human intelligence, now repur
 ## Sprint 1
 In order to ensure the currency system and the game run safely, we will validate the following:
 
-1. **Currency getters**  
+### **Currency getters**  
    - Verify that the getters for currency value and type return the correct results.  
    - Tested via **unit tests**.  
 
-2. **Currency management**  
+### **Currency management**  
    - Ensure currency types and their quantities are tracked and updated correctly.  
    - Tested via **unit tests**.  
 
-3. **Currency collection**  
+### **Currency collection**  
    - Verify that currencies can only be collected when the user clicks within the defined radius, and not otherwise.  
    - Tested via **unit tests** and **visual validation** during gameplay.  
 
-4. **Counter updates**  
+### **Counter updates**  
    - Ensure the currency counter increments correctly as currencies are collected.  
    - Tested via **visual validation** during gameplay.  
 
