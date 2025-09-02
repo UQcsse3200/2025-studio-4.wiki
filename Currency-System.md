@@ -56,7 +56,7 @@ In order to ensure the currency system and the game run safely, we will validate
    - Ensure the currency counter increments correctly as currencies are collected.  
    - Tested via **visual validation** during gameplay.  
 
-5. **UI updates**  
+### **UI updates**  
    - Confirm that the UI reflects the updated counter in real time as currencies are collected.  
    - Tested via **visual validation** during gameplay.  
 
