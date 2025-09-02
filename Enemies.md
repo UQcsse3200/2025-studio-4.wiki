@@ -45,7 +45,7 @@ The boss bot is a huge mechanical beast, capable of inflicting significant damag
 
 Lore: Designed by the US Department of Defence, the boss bot once fought alongside humans as a champion against the robot horde. But one decisive battle proved disastrous, with an AI virus infecting the robot's neural core. This beast is now corrupted and seeks only to annihilate humanity.
 
-<img width="1024" height="1536" alt="boss_enemy" src="https://github.com/user-attachments/assets/8c280629-1760-4519-a827-3732d9a7f63b" />
+<img width="200" height="300" alt="boss_enemy" src="https://github.com/user-attachments/assets/8c280629-1760-4519-a827-3732d9a7f63b" />
 
 ***
 
