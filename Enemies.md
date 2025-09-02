@@ -35,6 +35,18 @@ Lore: Drones are automated hunter-killers, originally designed for surveillance 
 
 <img width="300" height="300" alt="drone_enemy" src="https://github.com/user-attachments/assets/34c465ba-52ae-4e49-80a4-c5e205c34c66" />
 
+## Boss Enemy
+The boss bot is a huge mechanical beast, capable of inflicting significant damage in slow bursts. Its armour provides a significant health boost, and upon defeat the bot splits into three smaller grunt ememies. Be sure to target this enemy early, defeating it near the base might let the grunts get through!
+* 	Health: Very High
+* 	Damage: Very High
+* 	Speed: Very Slow
+* 	Special Traits: Weak to armor-piercing or explosive weapons. Upon defeat, splits into three grunt enemies.
+* 	Tactical Role: Designed to be a primary target that allows faster, weaker enemies to pass.
+
+Lore: Designed by the US Department of Defence, the boss bot once fought alongside humans as a champion against the robot horde. But one decisive battle proved disastrous, with an AI virus infecting the robot's neural core. This beast is now corrupted and seeks only to annihilate humanity.
+
+<img width="1024" height="1536" alt="boss_enemy" src="https://github.com/user-attachments/assets/8c280629-1760-4519-a827-3732d9a7f63b" />
+
 ***
 
 # Advanced Enemy Strategies
@@ -43,12 +55,6 @@ Enemies rarely attack alone. Expect mixed-unit waves combining these types:
 * 	Grunt + Tank combo: Grunts shield the tank by overwhelming defenses while the tank delivers crushing blows.
 * 	Drone swarms: Fast-moving air units that distract towers, letting ground forces advance unopposed.
 * 	Staggered assault: Waves arrive in timed intervals, forcing players to spread resources thin.
-
-***
-# UML Graph of Enemy Factories
-
-<img width="1535" height="560" alt="xPL1JuD048Nl_8ezGcml7es7fgBUZB6DdYSmHLBORNO6xKRzxmfEfEkayMp32JBl6_ODZp0BOl3SjKsI50qGcMkBRRY1WfqFvYqnvkohn3K7KtW4nYKG3amgPGPV8S_C8_OzvuPsY6KsD9P8x5s8S1mkMV8Xv-NUMTI7occZccON1-o0vD12XUkmmojdDtLbAkG7f9eOR85fTXHwGjXQ9194dFVAgZSlvHNxsWxy6lVSURm7" src="https://github.com/user-attachments/assets/ffd134b5-7e19-42cc-a0c5-7f074e01eb2a" />
-
 ***
 
 # Test Plan
