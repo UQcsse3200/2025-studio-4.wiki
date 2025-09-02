@@ -9,7 +9,7 @@ The bone tower is a sturdy, primitive defense built from fossilized remains. Its
 - **Role & Traits:** All-rounder with no special traits, ideal for covering choke points and supporting other towers.  
 **Lore:** Crafted by ancient tribes, bone towers channel the primal energy of the land. Their eerie silhouettes serve as a warning to would-be invaders, and their projectiles are said to carry the spirits of long-dead guardians.
 
-<img width="300" height="300 alt="bone_tower" src="https://github.com/UQcsse3200/2025-studio-4/blob/base-tower-entity/source/core/assets/images/bone.png" />
+<img alt="bone_tower" src="https://github.com/UQcsse3200/2025-studio-4/blob/base-tower-entity/source/core/assets/images/bone.png" />
 
 ---
 
