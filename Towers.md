@@ -39,15 +39,6 @@ The cavemen tower is a long-range support structure, manned by skilled hunters. 
 
 ***
 
-# Advanced Tower Strategies
-
-Towers work best in combination. Consider these tactics:
-* Bone + Dino combo: Bone towers hold the line while dino towers deliver heavy blows to tough enemies.
-* Cavemen support: Place cavemen towers behind frontlines to weaken enemies before they reach your main defenses.
-* Layered defense: Use overlapping ranges to create kill zones and maximize damage output.
-
-***
-
 # Test Plan
 ## Sprint 1
 
