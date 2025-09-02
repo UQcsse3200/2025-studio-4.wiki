@@ -37,7 +37,7 @@ A highly advanced implant once designed to enhance human intelligence, now repur
 
 
 # Test Plan
-## Sprint 1
+## Testing Components
 In order to ensure the currency system and the game run safely, we will validate the following:
 
 ### **Currency getters**  
