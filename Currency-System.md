@@ -45,7 +45,7 @@ In order to ensure the currency system and the game run safely, we will validate
 
 ### `CurrencyComponentTest`
 
-- Verify that the getters `getType()` and `getValue()` for currency value and type return the correct results.
+- Verify that the getters `getType` and `getValue` for currency value and type return the correct results.
 
 ### `CurrencyManagerComponentTest`  
 - Ensure currency types and their quantities are tracked and updated correctly.  
@@ -55,6 +55,10 @@ In order to ensure the currency system and the game run safely, we will validate
 - Tested via **unit tests** and **visual validation** during gameplay.
 
 ### `CurrencyFactoryTest`
+- Ensure methods `addCurrencyAmount` and `subtractCurrencyAmount` increment and decrement correctly.
+- Verify that method `addCurrencyEntity` adds currency entities to `currencyList` correctly and does not add the same entity twice.
+- Ensure method `getCurrencyList` returns correct list.
+- Ensure method `collectCurrency` successfully increments counter and triggers to update UI.
 
 ## Behavioral testing
 
