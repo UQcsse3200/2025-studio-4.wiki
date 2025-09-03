@@ -27,6 +27,6 @@
    - Test: Towers respect attack cooldown and only fire when ready.
    - Method: Unit test (cooldown logic), visual check (attack rate).
 
-<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/37016883-4d94-449f-b461-7280904d5658" />
+<img alt="image" src="https://github.com/user-attachments/assets/37016883-4d94-449f-b461-7280904d5658" />
 
 ***
