@@ -39,6 +39,6 @@ This test plan covers the core tower features for Sprint 1 of the tower defense 
   - Visual check: Confirm attack rates are consistent in-game.  
 
 
-
+### Example Visual Check, only valid tiles are green and allowed to be placed on
 
 <img alt="image" src="https://github.com/user-attachments/assets/37016883-4d94-449f-b461-7280904d5658" />
