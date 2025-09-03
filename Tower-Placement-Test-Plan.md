@@ -27,13 +27,4 @@
    - Test: Towers respect attack cooldown and only fire when ready.
    - Method: Unit test (cooldown logic), visual check (attack rate).
 
-### Dependencies
-- Valid map spots for placement (integration test with map system)
-- Robot entities with health system (integration test with enemy system)
-- Currency system for buying/upgrading towers (unit/integration test)
-
-### Milestones
-- All features above must pass their respective tests by the milestone dates.
-***
-
 ***
