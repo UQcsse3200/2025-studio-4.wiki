@@ -10,7 +10,7 @@ A component that stores the type and value of a currency item. Each `CurrencyCom
 ## `CollectibleComponent`
 A component that makes an entity collectible by the player. It checks for clicks near the entity and, if collected, triggers events such as `collectCurrency`so that the manager can update totals.
 
-- Method `update` handles player interaction for collecting the entity.
+- Method `update` Marking the entity as collected When receiving a click from users, triggers a event to update counter and dispose the entity.
 - Method `getCamera` gets the camera from the current Renderer.
 - Method `isCollected` returns true if the component has been collected, false otherwise.
 
