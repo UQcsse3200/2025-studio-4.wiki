@@ -4,7 +4,7 @@
 The **Pause Menu** overlays the game with a dim and shows a centered menu. It includes **Resume** and **Settings** (opens Settings as an overlay without leaving gameplay). Optionally, add **Quit to Main Menu** if desired.
 
 ## Controls
-- **ESC / P:** Toggle Pause
+- **ESC:** Toggle Pause
 - **Pause Button (UI):** Top-left icon toggles Pause
 - **Resume:** Unpauses the game
 - **Settings:** Hides Pause UI and opens the Settings overlay (game remains paused)
