@@ -1,4 +1,4 @@
-# Enemy Types
+[text](url)# Enemy Types
 ## Grunt Enemy
 The grunt is the most common enemy unit in the cyberpunk wastelands. Medium weight and balanced, they lack any spectacular traits, but their sheer numbers make them a constant threat. Do not underestimate them—when ignored, they can swarm defenses and drain your resources.
 * 	Health: Moderate
@@ -57,7 +57,7 @@ The Divider enemy is a formidable foe, with its tankier than usual health and sl
 
 Lore: The works of a mad scientist gone crazy by AI, the concept of the Divider was initially made to be used in medicine as a way to target patient's illnesses at a microscopic level. At least that was until the military took over the project...
 
-<img width="200" height="300" alt="boss_enemy" src="https://github.com/user-attachments/assets/8c280629-1760-4519-a827-3732d9a7f63b" />
+<img width="270" height="200" alt="output-onlinepngtools" src="https://github.com/user-attachments/assets/0eb5521b-7836-4c85-8fdb-8d5af0d3be03" />
 
 ***
 
