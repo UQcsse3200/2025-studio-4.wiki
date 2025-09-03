@@ -4,6 +4,8 @@
 
 ## `CurrencyComponent`
 A component that stores the type and value of a currency item. Each `CurrencyComponent`is associated with exactly one `CurrencyType`. For example, a metal scrap worth 1 unit would be represented here.
+- Method `getType` returns the type of this currency.
+- Method `getValue` returns the currency value.
 
 ## `CollectibleComponent`
 A component that makes an entity collectible by the player. It checks for clicks near the entity and, if collected, triggers events such as `collectCurrency`so that the manager can update totals.
