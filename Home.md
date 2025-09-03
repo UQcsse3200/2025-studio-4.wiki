@@ -26,7 +26,7 @@ You can use the navigation bar on the right to find the page you're looking for.
 * Game Screens and Areas
   * [Game Screens](Game-Screens)
   * [Game Area](Game-Areas)
-* [Terrain](Terrain)
+* Map/Path Design
   * [Map Path](Map-Path)
   * [Map Area](Map-Area)
   * [Terrain Diversification](Terrain-Diversification)
