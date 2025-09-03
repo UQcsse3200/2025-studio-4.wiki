@@ -7,6 +7,17 @@ The TowerFactory class contains functions for creating different tower with diff
 - Stats: Each tower has a specific stat: range, damage, cooldown
 - Size: Each tower will have a size which will  
 
+# Usage
+## Tower Creation
+The TowerFactory class is responsible for creating different types of towers (Bone, Dino, Cavemen).
+- Each tower is built by attaching the following components:
+- TowerComponent → Defines the tower’s type and tile size (e.g. 2x2).
+- TowerStatsComponent → Stores the tower’s combat stats: damage, range, and cooldown.
+- TowerCostComponent → Defines the resource cost to build the tower.
+- TextureRenderComponent → Handles the tower’s sprite/texture on the screen.
+
+
+
 # Tower Types
 
 ### **Bone Tower**  
@@ -84,3 +95,6 @@ The cavemen tower is a long-range support structure, manned by skilled hunters. 
 
 ### Milestones
 - All features above must pass their respective tests by the milestone dates.
+***
+
+***
