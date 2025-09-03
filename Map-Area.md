@@ -14,9 +14,10 @@ The terrain in the provided example game uses tiles, placed orthogonally. The ga
 Type: Orthographic (tile-based)
 
 Size: 30 columns × 30 rows (total 900 tiles)
+
 Tile size: TILE_SIZE pixels (e.g., 32 or 64)
-World width: 30 * TILE_SIZE
-World height: 30 * TILE_SIZE
+- World width: 30 * TILE_SIZE
+- World height: 30 * TILE_SIZE
 
 ### Coordinate System
 
