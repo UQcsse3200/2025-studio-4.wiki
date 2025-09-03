@@ -22,7 +22,7 @@ The **Home (Main Menu)** is the game’s entry screen. Players can start/continu
 ```java
 // In your main menu screen setup:
 ui.addComponent(new SettingsMenuDisplay(game)); // non-overlay (page-style)
-
+```
 
 ## Troubleshooting
 
