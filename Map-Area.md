@@ -23,13 +23,13 @@ World height: 30 * TILE_SIZE
 Origin at the bottom-left tile.
 A tile’s integer coordinate is (x, y) where:
 
-x ∈ [0, 29] (left → right)
-
-y ∈ [0, 29] (bottom → top)
+- x ∈ [0, 29] (left → right)
+- y ∈ [0, 29] (bottom → top)
 
 The world-space position of a tile is:
 - worldX = x * TILE_SIZE
 - worldY = y * TILE_SIZE
+
 If your engine uses top-left origin for images, convert accordingly or flip the Y when mapping to tiles.
 
 ### Texture Placement
