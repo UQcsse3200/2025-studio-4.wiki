@@ -38,9 +38,9 @@ A highly advanced implant once designed to enhance human intelligence, now repur
 
 
 # Test Plan
-## Testing Components
+## Unit testing
 In order to ensure the currency system and the game run safely, we will validate the following:
-
+### CurrencyComponent
 ### **Currency getters**  
    - Verify that the getters for currency value and type return the correct results.  
    - Tested via **unit tests**.  
