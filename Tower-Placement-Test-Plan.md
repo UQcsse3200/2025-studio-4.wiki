@@ -28,5 +28,3 @@
    - Method: Unit test (cooldown logic), visual check (attack rate).
 
 <img alt="image" src="https://github.com/user-attachments/assets/37016883-4d94-449f-b461-7280904d5658" />
-
-***
