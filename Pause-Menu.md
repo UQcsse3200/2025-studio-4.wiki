@@ -50,6 +50,8 @@ private void onTogglePause() {
 entity.getEvents().trigger("hidePauseUI");
 entity.getEvents().trigger("showSettingsOverlay");
 
+```
+
 ## Assets
 
 Pause Button: top-left icon (project asset)
