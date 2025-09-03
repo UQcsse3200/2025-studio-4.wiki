@@ -186,40 +186,6 @@ private static final float WALL_WIDTH = 0.1f; // Boundary walls
 "images/tree.png"           // Tower/obstacle texture
 ```
 
-## Best Practices
-
-### Performance Optimization
-- Use texture filtering for crisp visuals
-- Implement proper asset disposal
-- Track occupied tiles efficiently
-- Batch tile operations when possible
-
-### Gameplay Balance
-- Strategic waypoint placement for tactical decisions
-- Adequate placeable areas near chokepoints
-- Clear visual feedback for all interactive elements
-- Consistent path difficulty progression
-
-## Troubleshooting
-
-### Common Issues
-
-**Path Not Visible:**
-- Verify `path.png` asset is loaded
-- Check texture filtering settings
-- Ensure path layer is above base layer
-
-**Tower Placement Failed:**
-- Confirm player is in white placeable area
-- Check for existing towers at target location
-- Verify Q key input processing is active
-
-**Performance Issues:**
-- Review asset cleanup in dispose methods
-- Monitor tile map layer count
-- Optimize texture atlas usage
-
-## Future Enhancements
 
 ### Planned Features
 - Dynamic path generation algorithms
