@@ -30,6 +30,7 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [Path](Path)
   * [Map Area](Map-Area)
   * [Terrain Diversification](Terrain-Diversification)
+  * [Test Plan](testplanmap)
 * [Concurrency & Threading](Concurrency-&-Threading): General-purpose multi-threading through the Job System.
 * [Settings](Settings): The Settings Screen.
 
