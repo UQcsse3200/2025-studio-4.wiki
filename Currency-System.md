@@ -34,6 +34,13 @@ A utility class for creating currency entities. It combines `CurrencyComponent`,
 An enum representing the different types of currency in the game, currently it includes `METAL_SCRAP`.
 
 # Design Process
+- Factory Pattern → CurrencyFactory encapsulates creation logic, ensuring consistency and easier extension.
+
+- Observer Pattern → Event system decouples collectCurrency from UI updates.
+
+- Component Pattern (ECS) → Flexible entity composition with CurrencyComponent, CollectibleComponent, etc.
+
+- MVC Separation → Game logic (currency) is independent of UI rendering.
 
 # Currency Types
 
