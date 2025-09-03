@@ -27,6 +27,8 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [Game Screens](Game-Screens)
   * [Game Area](Game-Areas)
 * [Terrain](Terrain)
+  * [Map Path](Map-Path)
+  * [Map Area](Map-Area)
 * [Concurrency & Threading](Concurrency-&-Threading): General-purpose multi-threading through the Job System.
 * [Settings](Settings): The Settings Screen.
 
