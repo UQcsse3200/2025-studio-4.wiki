@@ -47,6 +47,18 @@ Lore: Designed by the US Department of Defence, the boss bot once fought alongsi
 
 <img width="200" height="300" alt="boss_enemy" src="https://github.com/user-attachments/assets/8c280629-1760-4519-a827-3732d9a7f63b" />
 
+## Divider Enemy
+The Divider enemy is a formidable foe, with its tankier than usual health and slightly lower damage and speed it might seem like an easy target, but don't be fooled. Once killed, the Divider releases its children Dividers who are faster in speed and pack more damage. One mistake and this one will surely pass all your defences.
+* 	Health: Very High, then Very Low
+* 	Damage: Very Low, then Very High
+* 	Speed: Very Slow, then Very Fast
+* 	Special Traits: Spawns little children Dividers upon death.
+* 	Tactical Role: Designed to be able to catch people off guard who focus too much on weaker enemies.
+
+Lore: The works of a mad scientist gone crazy by AI, the concept of the Divider was initially made to be used in medicine as a way to target patient's illnesses at a microscopic level. At least that was until the military took over the project...
+
+<img width="200" height="300" alt="boss_enemy" src="https://github.com/user-attachments/assets/8c280629-1760-4519-a827-3732d9a7f63b" />
+
 ***
 
 # Advanced Enemy Strategies
