@@ -57,7 +57,7 @@ The Divider enemy is a formidable foe, with its tankier than usual health and sl
 
 Lore: The works of a mad scientist gone crazy by AI, the concept of the Divider was initially made to be used in medicine as a way to target patient's illnesses at a microscopic level. At least that was until the military took over the project...
 
-<img width="270" height="200" alt="output-onlinepngtools" src="https://github.com/user-attachments/assets/0eb5521b-7836-4c85-8fdb-8d5af0d3be03" />
+<img width="220" height="200" alt="output-onlinepngtools" src="https://github.com/user-attachments/assets/0eb5521b-7836-4c85-8fdb-8d5af0d3be03" />
 
 ***
 
@@ -71,7 +71,7 @@ Enemies rarely attack alone. Expect mixed-unit waves combining these types:
 ***
 # UML Graph for Enemy Factories
 
-<img width="1700" height="500" alt="xPL1JuD048Nl_8ezGcml7es7fgBUZB6DdYSmHLBORNO6xKRzxmfEfEkayMp32JBl6_ODZp0BOl3SjKsI50qGcMkBRRY1WfqFvYqnvkohn3K7KtW4nYKG3amgPGPV8S_C8_OzvuPsY6KsD9P8x5s8S1mkMV8Xv-NUMTI7occZccON1-o0vD12XUkmmojdDtLbAkG7f9eOR85fTXHwGjXQ9194dFVAgZSlvHNxsWxy6lVSURm7" src="https://github.com/user-attachments/assets/6b27eee4-e0c4-4bcd-b2d1-10ee71e630d8" />
+<img width="1950" height="550" alt="UML" src="https://github.com/user-attachments/assets/62b776a0-cb43-41e7-ade3-97ed5431800b" />
 
 ***
 
