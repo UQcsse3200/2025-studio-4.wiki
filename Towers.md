@@ -1,3 +1,12 @@
+# Introduction
+The TowerFactory class contains functions for creating different tower with different components, in this document we will go over the creation and behaviour of all towers.
+
+# Key Features
+- Placement: Ability to Buy towers from the hotbar(store) and place onto a desired location on the map
+- Targetting and Attack: If an enemy walks into the range of a tower, it will start taking damge based on the towers stats
+- Stats: Each tower has a specific stat: range, damage, cooldown
+- Size: Each tower will have a size which will  
+
 # Tower Types
 
 ### **Bone Tower**  
