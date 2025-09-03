@@ -49,7 +49,6 @@ private void onTogglePause() {
 // Pause -> Settings (button in PauseMenuDisplay)
 entity.getEvents().trigger("hidePauseUI");
 entity.getEvents().trigger("showSettingsOverlay");
-
 ```
 
 ## Assets
