@@ -74,17 +74,18 @@ In order to ensure the currency system and the game run safely, we will validate
 - Verify that the getters `getType` and `getValue` for currency value and type return the correct results.
 
 ### `CurrencyManagerComponentTest`  
-- Ensure currency types and their quantities are tracked and updated correctly.  
+- Ensure currency types and their quantities are tracked and updated correctly. 
+- Ensure methods `addCurrencyAmount` and `subtractCurrencyAmount` increment and decrement correctly.
+- Verify that method `addCurrencyEntity` adds currency entities to `currencyList` correctly and does not add the same entity twice.
+- Ensure method `getCurrencyList` returns correct list.
+- Ensure method `collectCurrency` successfully increments counter and triggers to update UI. 
 
 ### `CollectibleComponentTest`  
 - Verify that currencies can only be collected when the user clicks within the defined radius, and not otherwise.  
 - Tested via **unit tests** and **visual validation** during gameplay.
 
 ### `CurrencyFactoryTest`
-- Ensure methods `addCurrencyAmount` and `subtractCurrencyAmount` increment and decrement correctly.
-- Verify that method `addCurrencyEntity` adds currency entities to `currencyList` correctly and does not add the same entity twice.
-- Ensure method `getCurrencyList` returns correct list.
-- Ensure method `collectCurrency` successfully increments counter and triggers to update UI.
+- Ensure methods `createCurrency` and `createMetalScrap` with expected values and positions.
 
 ## Behavioral testing
 
