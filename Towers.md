@@ -212,6 +212,9 @@ The cavemen tower is a long-range support structure, manned by skilled hunters. 
    - Test: Towers respect attack cooldown and only fire when ready.
    - Method: Unit test (cooldown logic), visual check (attack rate).
 
+# UML Diagram
+<img width="1228" height="1134" alt="image" src="https://github.com/user-attachments/assets/7f902519-4735-4921-be85-04f932ee5b21" />
+
 ### Dependencies
 - Valid map spots for placement (integration test with map system)
 - Robot entities with health system (integration test with enemy system)
