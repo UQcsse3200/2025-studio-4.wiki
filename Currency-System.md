@@ -62,4 +62,5 @@ In order to ensure the currency system and the game run safely, we will validate
    - Tested via **visual validation** during gameplay.  
 
 ## Testing Videos
+### Currency counter increments when collecting metal scraps working as expected.
 ![2025-09-02 15-56-56](https://github.com/user-attachments/assets/162af182-94a2-4a35-a99f-836435705e20)
