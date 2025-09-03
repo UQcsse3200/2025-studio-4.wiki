@@ -61,6 +61,14 @@ In order to ensure the currency system and the game run safely, we will validate
 
 ## Unit testing
 
+### Testing Metrics
+| Component | Code Coverage (Sonarcloud) |
+| :--- | :--: |
+| CurrencyComponent | 100% |
+| CurrencyFactoryComponent | 88.9% |
+| CurrencyManagerComponent | 100% |
+| CollectibleComponent | 84.4% |
+
 ### `CurrencyComponentTest`
 
 - Verify that the getters `getType` and `getValue` for currency value and type return the correct results.
@@ -86,7 +94,9 @@ In order to ensure the currency system and the game run safely, we will validate
 
 ### **UI updates**  
    - Confirm that the UI reflects the updated counter in real time as currencies are collected.  
-   - Tested via **visual validation** during gameplay.  
+   - Tested via **visual validation** during gameplay.
+
+
 
 ## Testing Videos
 ### Currency counter increments when collecting metal scraps working as expected.
