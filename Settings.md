@@ -16,3 +16,15 @@ You can manually make changes in the file, or delete it to revert to default set
 The purpose of the settings menu is to let you adjust your graphics to keep the game running smoothly. Try:
 - Lowering the FPS cap to 30. This controls how fast the game tries to run.
 - Lowering your resolution (if running in fullscreen).
+
+
+## Assets
+- <a href="https://github.com/UQcsse3200/2025-studio-4/commit/6961a840482d97e8a115193a546d706e1b6c1b21" style="color:blue;">New Setting Screen</a>
+
+##Additional Functionalities
+- Difficulty Options
+- Language Settings
+- Audio (Music and Game sound effect) sliders
+
+
+
