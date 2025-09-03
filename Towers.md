@@ -181,6 +181,9 @@ The cavemen tower is a long-range support structure, manned by skilled hunters. 
 
 <img width="300" height="300" alt="cavemen_tower" src="https://github.com/UQcsse3200/2025-studio-4/blob/base-tower-entity/source/core/assets/images/cavemen.png" />
 
+# UML Diagram
+<img width="1228" height="1134" alt="image" src="https://github.com/user-attachments/assets/7f902519-4735-4921-be85-04f932ee5b21" />
+
 ***
 
 # Test Plan
@@ -211,9 +214,6 @@ The cavemen tower is a long-range support structure, manned by skilled hunters. 
 6. **Attack Cooldown & Firing System**
    - Test: Towers respect attack cooldown and only fire when ready.
    - Method: Unit test (cooldown logic), visual check (attack rate).
-
-# UML Diagram
-<img width="1228" height="1134" alt="image" src="https://github.com/user-attachments/assets/7f902519-4735-4921-be85-04f932ee5b21" />
 
 ### Dependencies
 - Valid map spots for placement (integration test with map system)
