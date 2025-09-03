@@ -1,4 +1,4 @@
-# Game Testing Framework Wiki
+# Map Testing
 
 ## Overview
 
