@@ -1,4 +1,4 @@
-[text](url)# Enemy Types
+Enemy Types
 ## Grunt Enemy
 The grunt is the most common enemy unit in the cyberpunk wastelands. Medium weight and balanced, they lack any spectacular traits, but their sheer numbers make them a constant threat. Do not underestimate them—when ignored, they can swarm defenses and drain your resources.
 * 	Health: Moderate
