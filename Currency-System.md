@@ -13,6 +13,13 @@ A component that makes an entity collectible by the player. It checks for clicks
 ## `CurrencyManagerComponent`
 A component that tracks all the currencies collected by the player. It maintains a list of currency entities and a map of `CurrencyType → amount`. It listens for `collectCurrency`events and updates the player’s currency balance. It also triggers the `updateScrap` event to refresh the UI display.
 
+- Method `addCurrencyAmount` adds a specified amount of the given currency type.
+- Method `subtractCurrencyAmount` subtracts a specified amount of the given currency type.
+- Method `getCurrencyAmount` returns the current amount of the specified currency or 0 if none exists.
+- Method `addCurrencyEntity` adds the currency entity to the list if it is not already present.
+- Method `getCurrencyList` returns the current list of currency entities.
+- Method `collectCurrency` increments the counter and triggers to update UI.
+
 ## `CurrencyFactory`
 A utility class for creating currency entities. It combines `CurrencyComponent`, `CollectibleComponent`, and rendering into a complete `Entity`. For example, `createMetalScrap` produces a metal scrap entity with default values.
 
