@@ -14,35 +14,23 @@ The terrain in the provided example game uses tiles, placed orthogonally. The ga
 Type: Orthographic (tile-based)
 
 Size: 30 columns × 30 rows (total 900 tiles)
-
 Tile size: TILE_SIZE pixels (e.g., 32 or 64)
-
 World width: 30 * TILE_SIZE
-
 World height: 30 * TILE_SIZE
 
 ### Coordinate System
 
 Origin at the bottom-left tile.
-
 A tile’s integer coordinate is (x, y) where:
-
 x ∈ [0, 29] (left → right)
-
 y ∈ [0, 29] (bottom → top)
-
 The world-space position of a tile is:
-
 worldX = x * TILE_SIZE
-
 worldY = y * TILE_SIZE
-
 If your engine uses top-left origin for images, convert accordingly or flip the Y when mapping to tiles.
 
 ### Texture Placement
 
 Texture: map.png (the background/whole-map image)
-
 Anchor: place the bottom-left of the texture at tile (0,0) (world (0,0)).
-
 Coverage goal: texture should cover the entire 30×30 grid after uniform scaling.
