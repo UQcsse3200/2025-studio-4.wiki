@@ -43,23 +43,23 @@ In order to ensure the currency system and the game run safely, we will validate
 
 ## Unit testing
 
-### CurrencyComponent
+### **CurrencyComponent**
 
 - Verify that the getters `getType()` and `getValue()` for currency value and type return the correct results.
 
-### **Currency management**  
-   - Ensure currency types and their quantities are tracked and updated correctly.  
-   - Tested via **unit tests**.  
+### **CurrencyManagerComponent**  
+- Ensure currency types and their quantities are tracked and updated correctly.  
+- Tested via **unit tests**.
 
-### **Currency collection**  
-   - Verify that currencies can only be collected when the user clicks within the defined radius, and not otherwise.  
-   - Tested via **unit tests** and **visual validation** during gameplay.  
+### **CollectibleComponent**  
+- Verify that currencies can only be collected when the user clicks within the defined radius, and not otherwise.  
+- Tested via **unit tests** and **visual validation** during gameplay.  
+
+## Behavioral testing
 
 ### **Counter updates**  
    - Ensure the currency counter increments correctly as currencies are collected.  
    - Tested via **visual validation** during gameplay.  
-
-## Behavioral testing
 
 ### **UI updates**  
    - Confirm that the UI reflects the updated counter in real time as currencies are collected.  
