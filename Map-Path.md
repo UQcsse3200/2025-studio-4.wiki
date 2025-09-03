@@ -111,8 +111,6 @@ Ensures crisp pixel-perfect rendering without blur artifacts.
 **Asset Loading:**
 - Textures: `forestTextures[]` array
 - Atlases: `forestTextureAtlases[]` array  
-- Sounds: `forestSounds[]` array
-- Music: `forestMusic[]` array
 
 **Cleanup Process:**
 ```java
