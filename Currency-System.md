@@ -10,7 +10,7 @@ A component that stores the type and value of a currency item. Each `CurrencyCom
 ## `CollectibleComponent`
 A component that makes an entity collectible by the player. It checks for clicks near the entity and, if collected, triggers events such as `collectCurrency`so that the manager can update totals.
 
-- Method `update` Marking the entity as collected When receiving a click from users, triggers a event to update counter and dispose the entity.
+- Method `update` handles player interaction for collecting the entity.
 - Method `getCamera` gets the camera from the current Renderer.
 - Method `isCollected` returns true if the component has been collected, false otherwise.
 
@@ -33,6 +33,8 @@ A utility class for creating currency entities. It combines `CurrencyComponent`,
 ## `CurrencyType `(enumeration)
 An enum representing the different types of currency in the game, currently it includes `METAL_SCRAP`.
 
+# Design Process
+
 # Currency Types
 
 ## Metal Scrap (Common)
@@ -49,7 +51,7 @@ A highly advanced implant once designed to enhance human intelligence, now repur
 <img width="512" height="512" alt="neurochip" src="https://github.com/user-attachments/assets/d2006f1d-04ee-4cd2-ab9f-e202f1a7cb39" />
 
 # UML Diagram
-![Sprint1_final](https://github.com/user-attachments/assets/840292ff-98e1-4958-a484-e25601f6c552)
+![Sprint1](https://github.com/user-attachments/assets/6a297894-564d-4008-8e4d-a28210209a4a)
 * `Component`: The superclass for all components in the game.
 
 
@@ -64,14 +66,11 @@ In order to ensure the currency system and the game run safely, we will validate
 - Verify that the getters `getType` and `getValue` for currency value and type return the correct results.
 
 ### `CurrencyManagerComponentTest`  
-- Ensure that currency types and their quantities are correctly tracked by `getCurrencyAmount` and properly updated through `addCurrencyAmount` and `subtractCurrencyAmount`.
+- Ensure currency types and their quantities are tracked and updated correctly.  
 
 ### `CollectibleComponentTest`  
-- Verify that currencies are collected only when the user clicks within the defined radius via `update()`, and not otherwise.
-
-- Confirm that collection status is correctly reported through `isCollected()`.
-
-- Validate functionality through unit tests and visual checks during gameplay.
+- Verify that currencies can only be collected when the user clicks within the defined radius, and not otherwise.  
+- Tested via **unit tests** and **visual validation** during gameplay.
 
 ### `CurrencyFactoryTest`
 - Ensure methods `addCurrencyAmount` and `subtractCurrencyAmount` increment and decrement correctly.
