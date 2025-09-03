@@ -1,4 +1,4 @@
-# Map/Path Testing
+# Map Testing
 
 ## Overview
 
