@@ -40,7 +40,7 @@ The boss bot is a huge mechanical beast, capable of inflicting severe damage in 
 * 	Health: Very High
 * 	Damage: Very High
 * 	Speed: Very Slow
-* 	Special Traits: Weak to armor-piercing or explosive weapons. Upon defeat, splits into three grunt enemies.
+* 	Special Traits: Weak to armor-piercing or explosive weapons.
 * 	Tactical Role: Designed to be a primary target that allows faster, weaker enemies to pass.
 
 Lore: Designed by the US Department of Defence, the boss bot once fought alongside humans against the robot horde. But one decisive battle proved disastrous, with an AI virus infecting the robot's neural core. This beast is now corrupted and seeks only to annihilate humanity.
