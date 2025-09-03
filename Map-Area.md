@@ -7,5 +7,5 @@ The terrain in the provided example game uses tiles, placed orthogonally. The ga
 
 ## Orientations
 ### Orthogonal
-<img src="https://github.com/UQdeco2800/game-engine/blob/main/assets/wiki/terrain/orthogonal.png" width="500"/>
+<img src="https://github.com/UQcsse3200/2025-studio-4/blob/6ff2de6b827cd80a2fb536cd59dc6374226cbc82/source/core/assets/images/mmap.png" width="500"/>
 
