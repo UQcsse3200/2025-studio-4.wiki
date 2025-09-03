@@ -9,7 +9,7 @@ The grunt is the most common enemy unit in the cyberpunk wastelands. Medium weig
 
 Lore: Grunts are mass-produced cyber-soldiers, outfitted with low-cost exosuits and energy rifles. They are often deployed in waves by crime syndicates or rogue AIs to test your defenses.
 
-<img width="300" height="300" alt="base_enemy" src="https://github.com/user-attachments/assets/ed2d61ff-1607-49b8-9da8-b5b444f88266" />
+<img width="200" height="200" alt="base_enemy" src="https://github.com/user-attachments/assets/ed2d61ff-1607-49b8-9da8-b5b444f88266" />
 
 ## Tank Enemy
 The tank is a slow-moving heavyweight unit, armored to withstand enormous amounts of punishment. While sluggish, its heavy cannon can devastate defenses if it gets into range. Defeating a tank often requires concentrated firepower or high-damage towers.
@@ -21,7 +21,7 @@ The tank is a slow-moving heavyweight unit, armored to withstand enormous amount
 
 Lore: Built from salvaged military hardware, tanks are often repurposed by warlords or hacked AI systems. Their glowing energy cores hint at unstable but devastating power supplies.
 
-<img width="300" height="300" alt="tank_enemy" src="https://github.com/user-attachments/assets/ba33ac11-7411-4e5f-9862-da57df7b6d88" />
+<img width="200" height="200" alt="tank_enemy" src="https://github.com/user-attachments/assets/ba33ac11-7411-4e5f-9862-da57df7b6d88" />
 
 ## Drone Enemy
 The drone is a lightweight, fast-moving aerial enemy. Agile and difficult to hit, drones dart across the battlefield, bypassing ground-based obstacles and exploiting weak anti-air defenses. While fragile, their speed makes them a dangerous distraction.
@@ -33,7 +33,7 @@ The drone is a lightweight, fast-moving aerial enemy. Agile and difficult to hit
 
 Lore: Drones are automated hunter-killers, originally designed for surveillance in neon-lit megacities. Their repurposed plasma cutters make them lethal in swarms, overwhelming unprepared defenses.
 
-<img width="300" height="300" alt="drone_enemy" src="https://github.com/user-attachments/assets/34c465ba-52ae-4e49-80a4-c5e205c34c66" />
+<img width="200" height="200" alt="drone_enemy" src="https://github.com/user-attachments/assets/34c465ba-52ae-4e49-80a4-c5e205c34c66" />
 
 ## Boss Enemy
 The boss bot is a huge mechanical beast, capable of inflicting severe damage in short bursts. Its armour provides a significant health boost, and upon defeat the bot splits into three smaller grunt ememies. Be sure to target this enemy early, defeating it near the base might let grunts through!
@@ -45,15 +45,9 @@ The boss bot is a huge mechanical beast, capable of inflicting severe damage in 
 
 Lore: Designed by the US Department of Defence, the boss bot once fought alongside humans against the robot horde. But one decisive battle proved disastrous, with an AI virus infecting the robot's neural core. This beast is now corrupted and seeks only to annihilate humanity.
 
-<img width="300" height="300" alt="boss_enemy" src="https://github.com/user-attachments/assets/8c280629-1760-4519-a827-3732d9a7f63b" />
+<img width="200" height="300" alt="boss_enemy" src="https://github.com/user-attachments/assets/8c280629-1760-4519-a827-3732d9a7f63b" />
 
 ***
-# UML Graph for Enemy Factories
-
-<img width="1535" height="560" alt="xPL1JuD048Nl_8ezGcml7es7fgBUZB6DdYSmHLBORNO6xKRzxmfEfEkayMp32JBl6_ODZp0BOl3SjKsI50qGcMkBRRY1WfqFvYqnvkohn3K7KtW4nYKG3amgPGPV8S_C8_OzvuPsY6KsD9P8x5s8S1mkMV8Xv-NUMTI7occZccON1-o0vD12XUkmmojdDtLbAkG7f9eOR85fTXHwGjXQ9194dFVAgZSlvHNxsWxy6lVSURm7" src="https://github.com/user-attachments/assets/6b27eee4-e0c4-4bcd-b2d1-10ee71e630d8" />
-
-***
-
 
 # Advanced Enemy Strategies
 
@@ -61,6 +55,12 @@ Enemies rarely attack alone. Expect mixed-unit waves combining these types:
 * 	Grunt + Tank combo: Grunts shield the tank by overwhelming defenses while the tank delivers crushing blows.
 * 	Drone swarms: Fast-moving air units that distract towers, letting ground forces advance unopposed.
 * 	Staggered assault: Waves arrive in timed intervals, forcing players to spread resources thin.
+
+***
+# UML Graph for Enemy Factories
+
+<img width="1535" height="560" alt="xPL1JuD048Nl_8ezGcml7es7fgBUZB6DdYSmHLBORNO6xKRzxmfEfEkayMp32JBl6_ODZp0BOl3SjKsI50qGcMkBRRY1WfqFvYqnvkohn3K7KtW4nYKG3amgPGPV8S_C8_OzvuPsY6KsD9P8x5s8S1mkMV8Xv-NUMTI7occZccON1-o0vD12XUkmmojdDtLbAkG7f9eOR85fTXHwGjXQ9194dFVAgZSlvHNxsWxy6lVSURm7" src="https://github.com/user-attachments/assets/6b27eee4-e0c4-4bcd-b2d1-10ee71e630d8" />
+
 ***
 
 # Test Plan
