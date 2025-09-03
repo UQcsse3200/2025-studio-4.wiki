@@ -35,6 +35,6 @@ If your engine uses top-left origin for images, convert accordingly or flip the 
 
 ### Texture Placement
 
-Texture: map.png (the background/whole-map image)
-Anchor: place the bottom-left of the texture at tile (0,0) (world (0,0)).
-Coverage goal: texture should cover the entire 30×30 grid after uniform scaling.
+- Texture: map.png (the background/whole-map image)
+- Anchor: place the bottom-left of the texture at tile (0,0) (world (0,0)).
+- Coverage goal: texture should cover the entire 30×30 grid after uniform scaling.
