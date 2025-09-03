@@ -5,7 +5,17 @@ The terrain in the provided example game uses tiles, placed orthogonally. The ga
 - `TerrainFactory`: Where terrains get created, by choosing the orientation and filling in the tiles. When creating the factory, the desired tile orientation can be chosen. The `TerrainFactory` can then be used to create all the terrains in your game.
 - `TerrainTile`: Represents a single tile in the terrain. This can be modified to add features like walking speed, particle effects, and sound effects.
 
-## Orientations
-### Orthogonal
+## Map design
+### Map texture
 <img src="https://github.com/UQcsse3200/2025-studio-4/blob/6ff2de6b827cd80a2fb536cd59dc6374226cbc82/source/core/assets/images/mmap.png" width="500"/>
+- Grid Specification
 
+Type: Orthographic (tile-based)
+
+Size: 30 columns × 30 rows (total 900 tiles)
+
+Tile size: TILE_SIZE pixels (e.g., 32 or 64)
+
+World width: 30 * TILE_SIZE
+
+World height: 30 * TILE_SIZE
