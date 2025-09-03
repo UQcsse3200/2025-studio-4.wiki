@@ -45,9 +45,15 @@ The boss bot is a huge mechanical beast, capable of inflicting severe damage in 
 
 Lore: Designed by the US Department of Defence, the boss bot once fought alongside humans against the robot horde. But one decisive battle proved disastrous, with an AI virus infecting the robot's neural core. This beast is now corrupted and seeks only to annihilate humanity.
 
-<img width="200" height="300" alt="boss_enemy" src="https://github.com/user-attachments/assets/8c280629-1760-4519-a827-3732d9a7f63b" />
+<img width="300" height="300" alt="boss_enemy" src="https://github.com/user-attachments/assets/8c280629-1760-4519-a827-3732d9a7f63b" />
 
 ***
+# UML Graph for Enemy Factories
+
+<img width="1535" height="560" alt="xPL1JuD048Nl_8ezGcml7es7fgBUZB6DdYSmHLBORNO6xKRzxmfEfEkayMp32JBl6_ODZp0BOl3SjKsI50qGcMkBRRY1WfqFvYqnvkohn3K7KtW4nYKG3amgPGPV8S_C8_OzvuPsY6KsD9P8x5s8S1mkMV8Xv-NUMTI7occZccON1-o0vD12XUkmmojdDtLbAkG7f9eOR85fTXHwGjXQ9194dFVAgZSlvHNxsWxy6lVSURm7" src="https://github.com/user-attachments/assets/6b27eee4-e0c4-4bcd-b2d1-10ee71e630d8" />
+
+***
+
 
 # Advanced Enemy Strategies
 
