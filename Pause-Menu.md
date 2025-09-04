@@ -28,6 +28,17 @@ The **Pause Menu** overlays the game with a dim and shows a centered menu. It in
     - **Resume** → `"resume"`
     - **Settings** → `"hidePauseUI"` then `"showSettingsOverlay"`
 
+## UML Diagrams
+
+### 1. PauseInputComponet: Listens for the ESC key and emits a "togglePause" event on the entity to switch between paused and unpaused states.
+
+<img width="1075" height="591" alt="uml1" src="https://github.com/user-attachments/assets/c4379c49-6be7-4418-bd39-82ed68279ad9" />
+
+### 2. PauseMenuDisplay: Renders the pause UI (Resume, Settings) and triggers events to resume gameplay or open the Settings overlay.
+
+<img width="1017" height="836" alt="uml 2" src="https://github.com/user-attachments/assets/da0ec14e-37dd-4630-b282-369783b76d3b" />
+
+
 ## Typical Wiring (Example)
 ```java
 // Input toggles pause
@@ -53,7 +64,7 @@ entity.getEvents().trigger("showSettingsOverlay");
 
 ## Assets
 
-Pause Button: top-left icon (project asset)
+Pause Button: top-left icon [(project asset)](https://github.com/UQcsse3200/2025-studio-4/blob/main/source/core/assets/images/pause_button.png)
 
 Dim: the Settings overlay’s dim is generated at runtime (no external image needed)
 
