@@ -18,6 +18,12 @@ The **Home (Main Menu)** is the game’s entry screen. Players can start/continu
 - The Settings screen reuses the in-game component, but constructed in **non-overlay** mode:
   - `new SettingsMenuDisplay(game)`
 
+## UML Diagram
+
+Home/Main Menu (MainMenuDisplay): Entry screen that loads the background, shows Play/Continue–Settings–Quit buttons, and routes to the chosen screen (game, settings, or exit).
+
+<img width="1070" height="793" alt="uml3" src="https://github.com/user-attachments/assets/34f59c33-6f98-4502-a237-9b67826041d1" />
+
 ## Integration
 ```java
 // In your main menu screen setup:
