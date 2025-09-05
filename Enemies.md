@@ -85,3 +85,6 @@ Enemies rarely attack alone. Expect mixed-unit waves combining these types:
 6. Ensure enemy stats update when changing difficulty, this will be done with unit tests.
 7. Ensure that enemy damage scales appropriately with resistances and weaknesses, this will be done with unit tests.
 8. Ensure that a win/lose condition is enforced, this will be done with unit tests.
+
+## Sprint 2
+1. 
