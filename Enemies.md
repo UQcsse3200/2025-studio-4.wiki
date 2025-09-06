@@ -4,10 +4,10 @@ The grunt is the most common enemy unit in the cyberpunk wastelands. Medium weig
 * 	Health: Moderate
 * 	Damage: Low
 * 	Speed: Medium
-*       Currency:
-*       Points:
-*       Weakness:
-*       Resistance:
+*	Currency: Low
+*	Points: Low
+*	Weakness:
+*	Resistance:
 * 	Special Traits: None
 * 	Tactical Role: Fodder unit, designed to soak up early firepower and overwhelm with numbers.
 
@@ -20,10 +20,10 @@ The tank is a slow-moving heavyweight unit, armored to withstand enormous amount
 * 	Health: Very High
 * 	Damage: High
 * 	Speed: Very Slow
-*       Currency:
-*       Points:
-*       Weakness:
-*       Resistance:
+*	Currency: High
+*	Points: High
+*	Weakness:
+*	Resistance:
 * 	Special Traits: Resistant to small-arms fire, weak to armor-piercing or explosive weapons.
 * 	Tactical Role: Siege unit, designed to break strongholds and soak tower fire.
 
@@ -36,10 +36,10 @@ The drone is a lightweight, fast-moving aerial enemy. Agile and difficult to hit
 * 	Health: Low
 * 	Damage: Low to Medium
 * 	Speed: Very Fast
-*       Currency:
-*       Points:
-*       Weakness:
-*       Resistance:
+*	Currency: Low
+*	Points: Low
+*	Weakness:
+*	Resistance:
 * 	Special Traits: Flying unit, ignores ground traps and walls.
 * 	Tactical Role: Harassment unit, designed to force the player to build anti-air towers and split defenses.
 
@@ -52,10 +52,10 @@ The boss bot is a huge mechanical beast, capable of inflicting severe damage in 
 * 	Health: Very High
 * 	Damage: Very High
 * 	Speed: Very Slow
-*       Currency:
-*       Points:
-*       Weakness:
-*       Resistance:
+*	Currency: Very High
+*	Points: Very High
+*	Weakness: None
+*	Resistance:
 * 	Special Traits: Weak to armour-piercing or explosive weapons. Splits into three grunt enemies when defeated.
 * 	Tactical Role: Designed to be a primary target that allows faster, weaker enemies to pass.
 
@@ -68,10 +68,10 @@ The Divider enemy is a formidable foe, with its tankier than usual health and sl
 * 	Health: Very High, then Very Low
 * 	Damage: Very Low, then Very High
 * 	Speed: Very Slow, then Very Fast
-*       Currency:
-*       Points:
-*       Weakness:
-*       Resistance:
+*	Currency: Moderate, then Very Low
+*	Points: Moderate, then Very Low
+*	Weakness:
+*	Resistance:
 * 	Special Traits: Spawns little children Dividers upon death.
 * 	Tactical Role: Designed to be able to catch people off guard who focus too much on weaker enemies.
 
