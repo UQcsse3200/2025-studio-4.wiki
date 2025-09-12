@@ -95,3 +95,6 @@ Enemies rarely attack alone. Expect mixed-unit waves combining these types:
 <img width="1950" height="550" alt="UML" src="https://github.com/user-attachments/assets/62b776a0-cb43-41e7-ade3-97ed5431800b" />
 
 ***
+
+# Test Plan
+Enemies Test Plan: https://github.com/UQcsse3200/2025-studio-4/wiki/Enemies-Test-Plan
