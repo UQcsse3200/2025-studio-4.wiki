@@ -1,4 +1,4 @@
-#Introduction
+# Introduction
 Enemies are a critical element of the tower defence game, without them the game has no challenge element. Enemies must be balanced in a way that they are challenging yet fair. Therefore, proper testing and validation is critical for the playability of the game. Henceforth, this test plan outlines how this was enforced.
 
 # Test Plan for Enemy Features
