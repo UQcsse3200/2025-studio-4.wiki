@@ -1,4 +1,9 @@
+#Overview
+Responsible for spawning enemies, enemy types, enemy textures, damage and pathing methods, as well as wave mechanics. Enemies are threatening the players base in waves and must be defended against using heroes and towers.
+
 ## Enemy Types
+Enemies come in a variety of difference speeds, damages, and healths. Some enemies have special abilities, weaknesses and/or resistances.
+
 ## Grunt Enemy
 The grunt is the most common enemy unit in the cyberpunk wastelands. Medium weight and balanced, they lack any spectacular traits, but their sheer numbers make them a constant threat. Do not underestimate them—when ignored, they can swarm defences and drain your resources.
 * 	Health: Moderate
@@ -93,6 +98,19 @@ Enemies rarely attack alone. Expect mixed-unit waves combining these types:
 ## Enemy Factories
 
 <img width="1950" height="550" alt="UML" src="https://github.com/user-attachments/assets/62b776a0-cb43-41e7-ade3-97ed5431800b" />
+
+***
+
+## Enemy Functionalities
+
+### Death
+When enemies die, they drop both in game currency as well as points towards a players score.
+
+### Animations and Textures
+Each enemy texture and animation was created by generative AI models with free copyright access.
+
+### ChaseTask
+Enemies use the inbuilt chase task logic to target a series of checkpoints on a map to give the illusion of the enemies following a path.
 
 ***
 
