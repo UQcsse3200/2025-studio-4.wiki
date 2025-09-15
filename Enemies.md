@@ -1,5 +1,5 @@
 # Overview
-Responsible for spawning enemies, enemy types, enemy textures, damage and pathing methods, as well as wave mechanics. Enemies are threatening the players base in waves and must be defended against using heroes and towers.
+The Enemies system manages spawning, enemy types, textures, damage, pathing logic, and wave mechanics, with enemy waves threatening the player base and being countered by heroes and towers. Enemies follow map checkpoints via a chase task to simulate path-following, and on death they drop in‑game currency and score points. All enemy textures and animations were created using generative AI models with free‑copyright access.
 
 ## Enemy Types
 Enemies come in a variety of difference speeds, damages, and healths. Some enemies have special abilities, weaknesses and/or resistances.
@@ -93,10 +93,17 @@ Enemies rarely attack alone. Expect mixed-unit waves combining these types:
 * 	Drone swarms: Fast-moving air units that distract towers, letting ground forces advance unopposed.
 * 	Staggered assault: Waves arrive in timed intervals, forcing players to spread resources thin.
 
+## Systems and behaviour
+Pathing: Enemies use a ChaseTask to traverse a series of map checkpoints, providing path‑following behaviour along designed lanes.
+
+Death and drops: On death, enemies award in‑game currency and score points that feed progression and ranking systems.
+
+Assets: Enemy textures and animations are provided by generative AI sources with free‑copyright usage.
+
 ***
 ## UML Graphs
 ### Enemy Factories
-
+Enemy factories are responsible for instantiating the different enemy archetypes, their textures, and linking behaviours, aligning with the engine’s configuration. Refer to the UML graph and factory definitions to add or modify enemy types consistently with project conventions.
 <img width="1950" height="550" alt="UML" src="https://github.com/user-attachments/assets/62b776a0-cb43-41e7-ade3-97ed5431800b" />
 
 ***
@@ -123,4 +130,5 @@ Enemies use the inbuilt chase task logic to target a series of checkpoints on a 
 ***
 
 ## Test Plan
-Enemies Test Plan: https://github.com/UQcsse3200/2025-studio-4/wiki/Enemies-Test-Plan
+See the Enemies Test Plan for scenarios covering loading, animations, AI pathing, death/drops, and integration with currency and scoring systems. Testing should validate wave compositions, special split/spawn behaviors, and air/ground interactions to prevent regressions in tower targeting and balance.
+https://github.com/UQcsse3200/2025-studio-4/wiki/Enemies-Test-Plan
