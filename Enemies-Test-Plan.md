@@ -143,3 +143,8 @@ Steps:
 2. Initiate a wave spawn event.
 3. Monitor the positions of spawned enemies.
 4. Observe visually that enemies are positioned with spacing and no overlaps.
+
+## Validation
+See the gif below to observe the enemies following the path on the map:  
+
+![pathfinding](https://github.com/user-attachments/assets/8cac04a6-1a94-4003-b127-eab40c3d5815)
