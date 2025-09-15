@@ -115,13 +115,11 @@ When enemies die, they drop both in game currency as well as points towards a pl
 
 ### Animations and Textures
 Each enemy texture and animation was created by generative AI models with free copyright access.
-<img width="200" height="200" alt="boss_basic_spritesheet" src="https://github.com/user-attachments/assets/0a648132-cb4f-428c-ab82-d653e4e19162" />
-<img width="200" height="200" alt="drone_basic_spritesheet" src="https://github.com/user-attachments/assets/cea723f7-c312-425c-8ce0-99f1955ea0ee" /> 
-
-<img width="200" height="200" alt="grunt_basic_spritesheet" src="https://github.com/user-attachments/assets/53e32eec-d9dd-4236-b458-ede2019ba35b" /> 
-<img width="200" height="200" alt="tank_basic_spritesheet" src="https://github.com/user-attachments/assets/0fb046d2-f05e-4721-9594-9aaa6232d87d" /> 
-
-<img width="200" height="200" alt="divider_basic_spritesheet" src="https://github.com/user-attachments/assets/5ad73893-e8bb-477b-bf46-085b816c97ac" />  
+<img width="250" height="200" alt="boss_basic_spritesheet" src="https://github.com/user-attachments/assets/0a648132-cb4f-428c-ab82-d653e4e19162" />
+<img width="250" height="200" alt="drone_basic_spritesheet" src="https://github.com/user-attachments/assets/cea723f7-c312-425c-8ce0-99f1955ea0ee" /> 
+<img width="250" height="200" alt="grunt_basic_spritesheet" src="https://github.com/user-attachments/assets/53e32eec-d9dd-4236-b458-ede2019ba35b" /> 
+<img width="250" height="200" alt="tank_basic_spritesheet" src="https://github.com/user-attachments/assets/0fb046d2-f05e-4721-9594-9aaa6232d87d" /> 
+<img width="250" height="200" alt="divider_basic_spritesheet" src="https://github.com/user-attachments/assets/5ad73893-e8bb-477b-bf46-085b816c97ac" />  
 
 
 ### ChaseTask
