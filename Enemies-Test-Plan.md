@@ -1,19 +1,141 @@
-# Test Plan
+# Test Plan for Enemy Features
+
 ## Sprint 1
-1. Ensure that textures for each enemy type are being imported and applied correctly, this will be done visually while the game is running.
-2. Ensure that enemy types are dealing correct damage, moving at correct speeds, and have correct healths, this will be done with unit tests.
-3. Ensure that enemies do not collide with each other, this will be done visually while the game is running.
-4. Ensure that enemies follow their target, this will be done visually while the game is running.
-5. Ensure enemies die correctly, this will be done with both visual and unit tests.
-6. Ensure enemy stats update when changing difficulty, this will be done with unit tests.
-7. Ensure that enemy damage scales appropriately with resistances and weaknesses, this will be done with unit tests.
-8. Ensure that a win/lose condition is enforced, this will be done with unit tests.
+### Test Case 1: EnemyTextureImport
+Objective: To validate that textures for each enemy type are being imported and applied correctly.
+
+Steps:
+1. Launch the game in a development environment.
+2. Spawn instances of each enemy type in the game world.
+3. Observe the rendered enemies during gameplay.
+4. Verify visually that the correct textures are displayed without distortions or missing elements.
+
+### Test Case 2: EnemyStatsValidation
+Objective: To validate that enemy types deal correct damage, move at correct speeds, and have correct health values.
+
+Steps:
+1. Create a unit test class for enemy entities.
+2. Instantiate enemy objects with default configurations.
+3. Simulate damage dealing, movement, and health checks.
+4. Assert that damage output, speed, and health match expected values.
+
+### Test Case 3: EnemyCollisionAvoidance
+Objective: To validate that enemies do not collide with each other.
+
+Steps:
+1. Launch the game in a development environment.
+2. Spawn multiple enemies in close proximity.
+3. Allow enemies to move and interact during gameplay.
+4. Observe visually that no overlapping or collision occurs between enemies.
+
+### Test Case 4: EnemyTargetFollowing
+Objective: To validate that enemies follow their target correctly.
+
+Steps:
+1. Launch the game in a development environment.
+2. Spawn enemies and a target entity (e.g., player or tower).
+3. Initiate enemy movement towards the target.
+4. Observe visually that enemies pursue the target without deviation.
+
+### Test Case 5: EnemyDeathHandling
+Objective: To validate that enemies die correctly.
+
+Steps:
+1. Create a unit test class for enemy death logic.
+2. Instantiate an enemy and reduce its health to zero.
+3. Assert that death state is triggered and resources are handled properly.
+4. Additionally, launch the game, spawn enemies, reduce health to zero, and observe visually that death animations and removals occur as expected.
+
+### Test Case 6: DifficultyStatsUpdate
+Objective: To validate that enemy stats update when changing difficulty.
+
+Steps:
+1. Create a unit test class for difficulty adjustments.
+2. Instantiate enemies at base difficulty.
+3. Change the game difficulty level.
+4. Assert that enemy stats (e.g., health, damage) scale to the new difficulty values.
+
+### Test Case 7: DamageScalingWithResistances
+Objective: To validate that enemy damage scales appropriately with resistances and weaknesses.
+
+Steps:
+1. Create a unit test class for damage calculations.
+2. Instantiate an enemy with defined resistances and weaknesses.
+3. Apply damage types that match resistances or weaknesses.
+4. Assert that the resulting damage taken matches the scaled expectations.
+
+### Test Case 8: WinLoseConditionEnforcement
+Objective: To validate that a win/lose condition is enforced.
+
+Steps:
+1. Create a unit test class for game conditions.
+2. Simulate game states leading to win or lose scenarios (e.g., all enemies defeated or base destroyed).
+3. Trigger the condition checks.
+4. Assert that the game transitions to win or lose states correctly.
+
+***
 
 ## Sprint 2
-1. Ensure that enemies drop the correct amount of currency when killed, this will be done with unit tests.
-2. Ensure that enemies follow paths without deviation, this will be done visually while the game is running.
-3. Ensure that enemies are spawned in consecutive waves instead of all at once, this will be done visually while the game is running.
-4. Ensure that enemies interact with the damage type of towers and take damage scaled with their weaknesses or resistances, this will be done with unit tests.
-5. Ensure that enemies give correct amount of points to the player when killed contributing to their overall score, this will be done with unit tests.
-6. Ensure that enemies do not collide with each other on the path such that they are pushed off it, this will be done visually while the game is running.
-7. Ensure that enemies are not spawned inside each other such that they are spread out during the wave, this will be done visually while the game is running.
+### Test Case 1: EnemyCurrencyDrop
+Objective: To validate that enemies drop the correct amount of currency when killed.
+
+Steps:
+1. Create a unit test class for enemy drops.
+2. Instantiate an enemy and simulate its death.
+3. Collect the dropped currency.
+4. Assert that the amount matches the expected value based on enemy type.
+
+### Test Case 2: PathFollowingWithoutDeviation
+Objective: To validate that enemies follow paths without deviation.
+
+Steps:
+1. Launch the game in a development environment.
+2. Set up a defined path in the game world.
+3. Spawn enemies on the path.
+4. Observe visually that enemies adhere to the path without straying.
+
+### Test Case 3: WaveBasedSpawning
+Objective: To validate that enemies are spawned in consecutive waves instead of all at once.
+
+Steps:
+1. Launch the game in a development environment.
+2. Initiate a game level with wave spawning.
+3. Monitor the spawning sequence over time.
+4. Observe visually that enemies appear in waves with intervals between them.
+
+### Test Case 4: TowerDamageInteraction
+Objective: To validate that enemies interact with the damage type of towers and take damage scaled with their weaknesses or resistances.
+
+Steps:
+1. Create a unit test class for tower-enemy interactions.
+2. Instantiate an enemy and a tower with a specific damage type.
+3. Simulate the tower attacking the enemy.
+4. Assert that damage is scaled correctly based on enemy weaknesses or resistances.
+
+### Test Case 5: EnemyPointContribution
+Objective: To validate that enemies give the correct amount of points to the player when killed, contributing to their overall score.
+
+Steps:
+1. Create a unit test class for scoring.
+2. Instantiate an enemy and simulate its death by the player.
+3. Update the player's score.
+4. Assert that the points added match the expected value and update the total score.
+
+### Test Case 6: PathCollisionAvoidance
+Objective: To validate that enemies do not collide with each other on the path such that they are pushed off it.
+
+Steps:
+1. Launch the game in a development environment.
+2. Spawn multiple enemies on a shared path.
+3. Allow enemies to move along the path.
+4. Observe visually that no collisions occur and enemies remain on the path.
+
+### Test Case 7: SpreadOutSpawning
+Objective: To validate that enemies are not spawned inside each other such that they are spread out during the wave.
+
+Steps:
+
+1. Launch the game in a development environment.
+2. Initiate a wave spawn event.
+3. Monitor the positions of spawned enemies.
+4. Observe visually that enemies are positioned with spacing and no overlaps.
