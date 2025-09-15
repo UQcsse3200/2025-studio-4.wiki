@@ -1,10 +1,10 @@
-# #Overview
+# Overview
 Responsible for spawning enemies, enemy types, enemy textures, damage and pathing methods, as well as wave mechanics. Enemies are threatening the players base in waves and must be defended against using heroes and towers.
 
 ## Enemy Types
 Enemies come in a variety of difference speeds, damages, and healths. Some enemies have special abilities, weaknesses and/or resistances.
 
-## Grunt Enemy
+### Grunt Enemy
 The grunt is the most common enemy unit in the cyberpunk wastelands. Medium weight and balanced, they lack any spectacular traits, but their sheer numbers make them a constant threat. Do not underestimate them—when ignored, they can swarm defences and drain your resources.
 * 	Health: Moderate
 * 	Damage: Low
@@ -20,7 +20,7 @@ Lore: Grunts are mass-produced cyber-soldiers, outfitted with low-cost exosuits 
 
 <img width="200" height="200" alt="base_enemy" src="https://github.com/user-attachments/assets/ed2d61ff-1607-49b8-9da8-b5b444f88266" />
 
-## Tank Enemy
+### Tank Enemy
 The tank is a slow-moving heavyweight unit, armoured to withstand enormous amounts of punishment. While sluggish, its heavy cannon can devastate defences if it gets into range. Defeating a tank often requires concentrated firepower or high-damage towers.
 * 	Health: Very High
 * 	Damage: High
@@ -36,7 +36,7 @@ Lore: Built from salvaged military hardware, tanks are often repurposed by warlo
 
 <img width="200" height="200" alt="tank_enemy" src="https://github.com/user-attachments/assets/ba33ac11-7411-4e5f-9862-da57df7b6d88" />
 
-## Drone Enemy
+### Drone Enemy
 The drone is a lightweight, fast-moving aerial enemy. Agile and difficult to hit, drones dart across the battlefield, bypassing ground-based obstacles and exploiting weak anti-air defences. While fragile, their speed makes them a dangerous distraction.
 * 	Health: Low
 * 	Damage: Low to Medium
@@ -52,7 +52,7 @@ Lore: Drones are automated hunter-killers, originally designed for surveillance 
 
 <img width="200" height="200" alt="drone_enemy" src="https://github.com/user-attachments/assets/34c465ba-52ae-4e49-80a4-c5e205c34c66" />
 
-## Boss Enemy
+### Boss Enemy
 The boss bot is a huge mechanical beast, capable of inflicting severe damage in short bursts. Its armour provides a significant health boost, and upon defeat the bot splits into three smaller grunt enemies (to be implemented...). Be sure to target this enemy early, defeating it near the base might let grunts through!
 * 	Health: Very High
 * 	Damage: Very High
@@ -68,7 +68,7 @@ Lore: Designed by the US Department of Defence, the boss bot once fought alongsi
 
 <img width="200" height="300" alt="boss_enemy" src="https://github.com/user-attachments/assets/8c280629-1760-4519-a827-3732d9a7f63b" />
 
-## Divider Enemy
+### Divider Enemy
 The Divider enemy is a formidable foe, with its tankier than usual health and slightly lower damage and speed it might seem like an easy target, but don't be fooled. Once killed, the Divider releases its children Dividers who are faster in speed and pack more damage. One mistake and this one will surely pass all your defences.
 * 	Health: Very High, then Very Low
 * 	Damage: Very Low, then Very High
@@ -86,7 +86,7 @@ Lore: The works of a mad scientist gone crazy by AI, the concept of the Divider 
 
 ***
 
-# Advanced Enemy Strategies
+## Advanced Enemy Strategies
 
 Enemies rarely attack alone. Expect mixed-unit waves combining these types:
 * 	Grunt + Tank combo: Grunts shield the tank by overwhelming defenses while the tank delivers crushing blows.
@@ -94,8 +94,8 @@ Enemies rarely attack alone. Expect mixed-unit waves combining these types:
 * 	Staggered assault: Waves arrive in timed intervals, forcing players to spread resources thin.
 
 ***
-# UML Graphs
-## Enemy Factories
+## UML Graphs
+### Enemy Factories
 
 <img width="1950" height="550" alt="UML" src="https://github.com/user-attachments/assets/62b776a0-cb43-41e7-ade3-97ed5431800b" />
 
@@ -114,5 +114,5 @@ Enemies use the inbuilt chase task logic to target a series of checkpoints on a 
 
 ***
 
-# Test Plan
+## Test Plan
 Enemies Test Plan: https://github.com/UQcsse3200/2025-studio-4/wiki/Enemies-Test-Plan
