@@ -1,5 +1,11 @@
-# Test Plan for Enemy Features
+#Introduction
+Enemies are a critical element of the tower defence game, without them the game has no challenge element. Enemies must be balanced in a way that they are challenging yet fair. Therefore, proper testing and validation is critical for the playability of the game. Henceforth, this test plan outlines how this was enforced.
 
+# Test Plan for Enemy Features
+## Objective
+To validate the behaviour of all enemy types, by ensuring that the rules of the game are enforced and enemies appear appropriately.
+
+## Method
 ## Sprint 1
 ### Test Case 1: EnemyTextureImport
 Objective: To validate that textures for each enemy type are being imported and applied correctly.
@@ -72,8 +78,6 @@ Steps:
 2. Simulate game states leading to win or lose scenarios (e.g., all enemies defeated or base destroyed).
 3. Trigger the condition checks.
 4. Assert that the game transitions to win or lose states correctly.
-
-***
 
 ## Sprint 2
 ### Test Case 1: EnemyCurrencyDrop
