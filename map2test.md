@@ -333,7 +333,7 @@ entity.getEvents().trigger("eventName", eventData);
 assertTrue(component.hasRespondedToEvent());
 verify(mockComponent).handleEvent(eventData);
 ```
-**Test Coverage Areas Added:**
+## Test Coverage Areas
 
 1. **Object Creation and Initialization** - Shows how your tests validate proper component instantiation using examples from your `HomebaseDamageEffectComponent` and `PlayerFactory` tests
 
@@ -349,7 +349,8 @@ verify(mockComponent).handleEvent(eventData);
 
 7. **Service Dependencies** - Shows ServiceLocator integration patterns
 
-8. **Extension Points** - Provides practical examples of how to extend the framework with:
+## Extension Points
+ - Provides practical examples of how to extend the framework with:
    - Additional service mocks
    - Common pattern utilities  
    - Component type templates
