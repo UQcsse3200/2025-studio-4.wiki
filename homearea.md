@@ -1,5 +1,3 @@
-
-
 ## Homebase
 
 The **Homebase** is the central objective of the game and the primary structure that players must defend. Together with the Crystal, it defines the win/lose condition of the tower defense gameplay.
@@ -21,3 +19,23 @@ The **Homebase** is the central objective of the game and the primary structure 
 * **Visual Feedback**: Flashing or color-shift effect on the Homebase sprite when hit; optional particles (e.g., sparks, cracks).
 * **Audio Feedback**: Distinct hit sound plays on each damage event.
 * **Gameplay Impact**: Provides instant awareness of incoming damage and reinforces urgency to defend.
+
+### Usage Guidelines
+
+**For Developers**
+
+1. Initialize Homebase in `ForestGameArea.create()` or manually spawn with:
+
+   ```java
+   Entity homebase = HomebaseFactory.create();
+   spawnEntityAt(homebase, new GridPoint2(29, 6), true, true);
+   ```
+2. Preload `homebase_hit_sound.mp3` in the `ResourceService` to enable hit sound effects.
+3. Bind Homebase HP to the game loop: if HP ≤ 0 → trigger Game Over UI.
+4. Clean up in `dispose()` with `mapEditor.cleanup()` and asset unloading.
+
+**For Players**
+
+* Defend the Homebase at all costs — it is the enemy’s final target.
+* Losing all Homebase HP ends the game immediately.
+* Visual flashing + damage sound warn you when the Homebase is under attack.
