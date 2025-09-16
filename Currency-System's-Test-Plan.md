@@ -6,9 +6,9 @@ In order to ensure the currency system and the game run safely, we will validate
 | Component | Code Coverage (Sonarcloud) |
 | :--- | :--: |
 | CurrencyComponent | 100% |
-| CurrencyFactoryComponent | 88.9% |
+| CurrencyFactoryComponent | 87.5% |
 | CurrencyManagerComponent | 100% |
-| CollectibleComponent | 84.4% |
+| CollectibleComponent | 90.6% |
 
 ### `CurrencyComponentTest`
 
