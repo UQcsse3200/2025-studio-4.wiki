@@ -2,16 +2,6 @@
 
 This wiki provides comprehensive documentation for testing entities and components in your game project, based on the existing test patterns and best practices.
 
-## Table of Contents
-
-1. [[Overview](https://claude.ai/chat/4bddb360-3bc5-4457-bb8c-5e41f9693305#overview)](#overview)
-2. [[Test Architecture](https://claude.ai/chat/4bddb360-3bc5-4457-bb8c-5e41f9693305#test-architecture)](#test-architecture)
-3. [[Component Testing](https://claude.ai/chat/4bddb360-3bc5-4457-bb8c-5e41f9693305#component-testing)](#component-testing)
-4. [[Entity Factory Testing](https://claude.ai/chat/4bddb360-3bc5-4457-bb8c-5e41f9693305#entity-factory-testing)](#entity-factory-testing)
-5. [[Service Mocking](https://claude.ai/chat/4bddb360-3bc5-4457-bb8c-5e41f9693305#service-mocking)](#service-mocking)
-6. [[Best Practices](https://claude.ai/chat/4bddb360-3bc5-4457-bb8c-5e41f9693305#best-practices)](#best-practices)
-7. [[Common Patterns](https://claude.ai/chat/4bddb360-3bc5-4457-bb8c-5e41f9693305#common-patterns)](#common-patterns)
-
 ## Overview
 
 The game uses a component-based entity system with comprehensive testing coverage. Tests are organized into three main categories:
