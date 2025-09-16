@@ -132,7 +132,7 @@ Each enemy texture was created by generative AI models with free copyright acces
 
 
 ### ChaseTask
-Enemies use the inbuilt chase task logic to target a series of checkpoints on a map to give the illusion of the enemies following a path.
+Enemies use the inbuilt chase task logic to target a series of checkpoints on a map to give the illusion of the enemies following a path. These checkpoints are iterated through as the enemy reaches each one, until the enemy reaches the players base (or is killed), at this point the enemy deals a single damage amount to the players health and is despawned. This technique relies on paths being created with 90 degree angle bends (no curves), in theory it could work with curves but would require many more checkpoints to make the illusion convincing.
 
 ***
 
