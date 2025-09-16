@@ -31,6 +31,7 @@ You can use the navigation bar on the right to find the page you're looking for.
 * Map/Path Design
   * [Path](Path)
   * [Map Area](Map-Area)
+     * [Homebase](homearea)
   * [Terrain Diversification](Terrain-Diversification)
   * [Test Plan](maptest)
     * [Test Plan for Sprint 1](map1test)
