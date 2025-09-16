@@ -83,6 +83,9 @@ Lore: The works of a mad scientist gone crazy by AI, the concept of the Divider 
 *	Resistance:
 
 <img width="220" height="200" alt="output-onlinepngtools" src="https://github.com/user-attachments/assets/0eb5521b-7836-4c85-8fdb-8d5af0d3be03" />
+<img width="85" height="80" alt="output-onlinepngtools" src="https://github.com/user-attachments/assets/0eb5521b-7836-4c85-8fdb-8d5af0d3be03" />
+<img width="85" height="80" alt="output-onlinepngtools" src="https://github.com/user-attachments/assets/0eb5521b-7836-4c85-8fdb-8d5af0d3be03" />
+<img width="85" height="80" alt="output-onlinepngtools" src="https://github.com/user-attachments/assets/0eb5521b-7836-4c85-8fdb-8d5af0d3be03" />
 
 ***
 
@@ -93,7 +96,7 @@ Enemies rarely attack alone. Expect mixed-unit waves combining these types:
 * 	Drone swarms: Fast-moving air units that distract towers, letting ground forces advance unopposed.
 * 	Staggered assault: Waves arrive in timed intervals, forcing players to spread resources thin.
 
-## Systems and behaviour
+## Systems and Behaviours
 Pathing: Enemies use a ChaseTask to traverse a series of map checkpoints, providing path‑following behaviour along designed lanes.
 
 Death and drops: On death, enemies award in‑game currency and score points that feed progression and ranking systems.
