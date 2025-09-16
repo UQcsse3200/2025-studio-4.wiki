@@ -105,7 +105,7 @@ Assets: Enemy textures and animations are provided by generative AI sources with
 
 ***
 ## UML Graphs
-### Enemy Factories
+### Enemy Factories (Sprint 2 Update)
 Enemy factories are responsible for instantiating the different enemy archetypes, their textures, and linking behaviours, aligning with the engine’s configuration. Refer to the UML graph and factory definitions to add or modify enemy types consistently with project conventions.
 <img width="1950" height="550" alt="UML" src="https://github.com/user-attachments/assets/62b776a0-cb43-41e7-ade3-97ed5431800b" />
 
