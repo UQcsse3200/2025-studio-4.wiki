@@ -115,9 +115,15 @@ Enemy factories are responsible for instantiating the different enemy archetypes
 
 ### Death
 When enemies die, they drop both in game currency as well as points towards a players score.
+The amount/type of points and currency that they drop scale depending on the enemy type and the difficulty selected for the round.
+
+For example, on "Medium" difficultly a grunt enemy may drop 2 points and 5 scrap metal and a tank enemy may drop 3 points and 8 scrap metal. If the difficult were to be changed to "Hard", then the grunt enemies may now drop 4 points but only 3 scrap and the tank enemy 5 points and 4 scrap. These amounts are for example and not reflective of in game amounts.
 
 ### Animations and Textures
-Each enemy texture and animation was created by generative AI models with free copyright access.
+Each enemy texture was created by generative AI models with free copyright access, sprite sheets were then created manually using the textures and animated.
+
+**Sprites sheets:**  
+
 <img width="250" height="200" alt="boss_basic_spritesheet" src="https://github.com/user-attachments/assets/0a648132-cb4f-428c-ab82-d653e4e19162" />
 <img width="250" height="200" alt="drone_basic_spritesheet" src="https://github.com/user-attachments/assets/cea723f7-c312-425c-8ce0-99f1955ea0ee" /> 
 <img width="250" height="200" alt="grunt_basic_spritesheet" src="https://github.com/user-attachments/assets/53e32eec-d9dd-4236-b458-ede2019ba35b" /> 
