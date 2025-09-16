@@ -28,7 +28,6 @@ A component that tracks all the currencies collected by the player. It maintains
 A utility class for creating currency entities. It combines `CurrencyComponent`, `CollectibleComponent`, and rendering into a complete `Entity`. For example, `createMetalScrap` produces a metal scrap entity with default values.
 
 - Method `createCurrency` creates a new currency entity with the given parameters and returns a fully initialized currency entity.
-- Method `createMetalScrap` returns a currency entity representing a piece of metal scrap.
 
 ## `CurrencyType `(enumeration)
 An enum representing the different types of currency in the game, currently it includes `METAL_SCRAP`.
