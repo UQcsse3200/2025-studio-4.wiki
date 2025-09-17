@@ -25,9 +25,29 @@ The system generates a predefined fixed path for enemies to follow through the m
 
 **Path Coordinates:**
 ```
-Start: (0, 10) → Right: (1-5, 10) → Up: (5, 6-10) → 
-Right: (6-12, 6) → Down: (12, 6-12) → 
-Right: (13-25, 12) → Up: (25, 6-12) → Right: (26-29, 6) → End: (29, 6)
+        int[][] fixedPath = {
+                // Start from the left
+                {0, 10}, {1, 10}, {2, 10}, {3, 10}, {4, 10},
+
+                // First turn up
+                {5, 10}, {5, 9}, {5, 8}, {5, 7}, {5, 6},
+
+                // Walk to the right first segment
+                {6, 6}, {7, 6}, {8, 6}, {9, 6}, {10, 6}, {11, 6},
+
+                // Turn down
+                {12, 6}, {12, 7}, {12, 8}, {12, 9}, {12, 10}, {12, 11}, {12, 12},
+
+                // Walk to the right for a longer distance
+                {13, 12}, {14, 12}, {15, 12}, {16, 12}, {17, 12}, {18, 12},
+                {19, 12}, {20, 12}, {21, 12}, {22, 12}, {23, 12}, {24, 12},
+
+                // Turn up
+                {25, 12}, {25, 11}, {25, 10}, {25, 9}, {25, 8}, {25, 7}, {25, 6},
+
+                // Finally walk to the right for 4 coordinates
+                {26, 6}, {27, 6}, {28, 6}, {29, 6}
+        };
 ```
 
 ### 2. Key Path Points Definition 📍
