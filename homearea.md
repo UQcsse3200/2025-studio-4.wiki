@@ -45,5 +45,4 @@ The **Homebase** is the central objective of the game and the primary structure 
 * Visual flashing + damage sound warn you when the Homebase is under attack.
 
 # UML Diagram
-<img width="1000" height="811" alt="image" src="https://github.com/user-attachments/assets/a491d610-a4ca-4e2a-bedb-e830f26f6d6f" />
-
+<img width="1000" height="762.35" alt="image" src="https://github.com/user-attachments/assets/2afd0262-925b-406b-a7d4-e5e488c09f75" />
