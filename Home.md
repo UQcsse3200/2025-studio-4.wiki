@@ -33,7 +33,7 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [Map Area](Map-Area)
     * [Homebase](homearea)
     * [Barrier function](Barrier-function)
-    * [terrain areas](terrain-areas)
+    * [Terrain areas](terrain-areas)
   * [Test Plan](maptest)
     * [Test Plan for Sprint 1](map1test)
     * [Test Plan for Sprint 2](map2test)
