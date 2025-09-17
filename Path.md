@@ -93,33 +93,6 @@ texture.setFilter(Texture.TextureFilter.Nearest, Texture.TextureFilter.Nearest);
 ```
 Ensures crisp pixel-perfect rendering without blur artifacts.
 
-### Memory Management
-
-**Asset Loading:**
-- Textures: `forestTextures[]` array
-- Atlases: `forestTextureAtlases[]` array  
-
-**Cleanup Process:**
-```java
-public void cleanup() {
-    // Dispose all placed towers
-    // Clear tile tracking maps
-    // Reset occupied tile sets
-    // Clean waypoint lists
-}
-```
-
-### Input System Integration
-
-**Multi-Input Support:**
-```java
-InputMultiplexer multiplexer = new InputMultiplexer();
-multiplexer.addProcessor(mapEditor);
-multiplexer.addProcessor(originalProcessor);
-```
-
-Ensures map editing doesn't interfere with existing game controls.
-
 ## Usage Guidelines
 
 ### For Developers
