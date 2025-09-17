@@ -136,19 +136,6 @@ Ensures map editing doesn't interfere with existing game controls.
    editor.cleanup(); // Call in dispose() method
    ```
 
-### For Players
-
-1. **Tower Placement:**
-   - Move player character to desired location
-   - Press **Q** to place tower above player
-   - Only works in white highlighted areas
-
-2. **Visual Cues:**
-   - **Brown Path**: Enemy movement route
-   - **White Areas**: Valid tower placement zones
-   - **Highlighted Points**: Strategic waypoints
-   - **Crystal**: Objective to defend
-
 ## Configuration Options
 
 ### Customizable Parameters
