@@ -87,4 +87,7 @@ By clicking the powerup button that is shown on the UI, the powerup will be acti
 <img width="928" height="529" alt="image" src="https://github.com/user-attachments/assets/ed63f6de-fa6b-4782-b622-15796273c3d9" />
 
 # Sequence Diagram
-To be completed
+## Upgrade Hero
+<img width="533" height="502" alt="image" src="https://github.com/user-attachments/assets/dfee51d0-09a0-4e88-a5a1-7a651075b945" />
+## Activate Powerup
+<img width="720" height="615" alt="image" src="https://github.com/user-attachments/assets/8ca8f679-1c8f-4b87-abc4-13879410d57f" />
