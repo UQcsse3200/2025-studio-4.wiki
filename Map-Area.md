@@ -47,7 +47,6 @@ GridPoint2 tilePixelSize = new GridPoint2(tilePixelW, tilePixelH);
 1. Load `mmap.png` texture and get its actual pixel dimensions
 2. Divide texture dimensions by 32×32 grid to get pixel size per tile
 3. Ensure minimum 1 pixel per tile using `Math.max(1, ...)`
-<img width="1024" height="1024" alt="mmap" src="https://github.com/user-attachments/assets/24a6872c-91ec-4135-8852-04daf42b885d" />
 
 #### Step 3: Layer Creation
 The map consists of two main layers:
@@ -82,6 +81,7 @@ TiledMapRenderer renderer = createRenderer(tiledMap, tileWorldSize / tilePixelSi
 - **Type**: `OrthogonalTiledMapRenderer`
 - **Scale**: Calculated based on world unit to pixel unit ratio
 - **Orientation**: Orthogonal projection
+<img width="1024" height="1024" alt="mmap" src="https://github.com/user-attachments/assets/0e48eb58-e39b-4b2b-9efb-fa45029bfb46" />
 
 ### 3. Coordinate System
 
