@@ -141,9 +141,8 @@ Ensures map editing doesn't interfere with existing game controls.
 ### Customizable Parameters
 
 ```java
-private int placeableRange = 2;        // Tower placement radius
-private static final GridPoint2 PLAYER_SPAWN = new GridPoint2(10, 10);
-private static final int NUM_TREES = 7;       // Environment decoration
+private static final GridPoint2 PLAYER_SPAWN = new GridPoint2(31, 6);
+private static final float WALL_WIDTH = 0.1f;
 private static final float WALL_WIDTH = 0.1f; // Boundary walls
 ```
 
