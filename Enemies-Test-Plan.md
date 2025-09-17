@@ -149,3 +149,4 @@ See the gif below to observe the enemies following the path on the map and the c
 
 ![Screen Recording 2025-09-17 at 10 06 49](https://github.com/user-attachments/assets/1ffe79b9-eb4e-4f00-b42e-9424f1a623e9)
 
+Unit tests results (available under the pull request to main) can be used to validate that passing of all other tests.
