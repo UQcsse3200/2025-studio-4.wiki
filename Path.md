@@ -178,7 +178,7 @@ private static final float WALL_WIDTH = 0.1f; // Boundary walls
 ```java
 "images/path.png"           // Enemy path texture
 "images/path_keypoint.png"  // Waypoint markers
-"images/home_base.png"        // Objective homeBase
+"images/basement.png"        // Objective homeBase
 ```
 
 
