@@ -28,7 +28,7 @@ In order to ensure the currency system and the game run safely, we will validate
 - Tested via **unit tests** and **visual validation** during gameplay.
 
 ### `CurrencyFactoryTest`
-- Ensure methods `createCurrency` and `createMetalScrap` with expected values and positions.
+- Ensure methods `createCurrency` works with expected values and positions.
 
 ### `GameStateSystemTest`
 - Verify that the `getStars`, `setStars`, and `updateStars` methods all work as intended.
