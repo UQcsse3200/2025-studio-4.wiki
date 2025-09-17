@@ -112,6 +112,22 @@ Enemy factories are responsible for instantiating the different enemy archetypes
 <img width="1943" height="609" alt="UML" src="https://github.com/user-attachments/assets/31c0acb7-6edf-4f25-89d2-ad7fe9626859" />
 
 ***
+## Implementation
+### Spawn Enemies
+All enemy types have a simple "spawn" method that allows them to be added to the map, see the example for the grunt enemy:
+<img width="657" height="133" alt="Screenshot 2025-09-18 at 09 27 42" src="https://github.com/user-attachments/assets/fdf00ccb-d8be-4463-9aae-de4a1588dd7f" />
+
+Developers can simply call this method when developing new maps, ensuring to specify the number of each type of enemy they would like to spawn:
+<img width="143" height="199" alt="image" src="https://github.com/user-attachments/assets/2650bc15-e0c9-4374-b559-7fd672f8b04b" />
+
+All enemy types are developed from a base enemy class, for any class wide changes to how enemies work, this is where they should be made:
+<img width="914" height="533" alt="image" src="https://github.com/user-attachments/assets/1da2d94c-4edc-4fe0-9664-ff68b3c3d475" />
+
+To create a new enemy type, simply create a new factory for them, extending the base enemy class type:
+<img width="847" height="731" alt="image" src="https://github.com/user-attachments/assets/31da9f2b-9fd5-4fae-ad7e-673cc41c02cf" />
+
+In extension, any enemy specific changes should be made in their respective factories.
+***
 
 ## Enemy Functionalities
 
