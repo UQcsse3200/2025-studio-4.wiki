@@ -81,7 +81,7 @@ TiledMapRenderer renderer = createRenderer(tiledMap, tileWorldSize / tilePixelSi
 - **Type**: `OrthogonalTiledMapRenderer`
 - **Scale**: Calculated based on world unit to pixel unit ratio
 - **Orientation**: Orthogonal projection
-<img width="1024" height="1024" alt="mmap" src="https://github.com/user-attachments/assets/0e48eb58-e39b-4b2b-9efb-fa45029bfb46" />
+<img width="512" height="512" alt="mmap" src="https://github.com/user-attachments/assets/0e48eb58-e39b-4b2b-9efb-fa45029bfb46" />
 
 ### 3. Coordinate System
 
