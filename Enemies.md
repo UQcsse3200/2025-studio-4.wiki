@@ -125,11 +125,10 @@ Each enemy texture was created by generative AI models with free copyright acces
 
 **Sprites sheets:**  
 
-<img width="250" height="200" alt="boss_basic_spritesheet" src="https://github.com/user-attachments/assets/0a648132-cb4f-428c-ab82-d653e4e19162" />
-<img width="250" height="200" alt="drone_basic_spritesheet" src="https://github.com/user-attachments/assets/cea723f7-c312-425c-8ce0-99f1955ea0ee" /> 
-<img width="250" height="200" alt="grunt_basic_spritesheet" src="https://github.com/user-attachments/assets/53e32eec-d9dd-4236-b458-ede2019ba35b" /> 
-<img width="250" height="200" alt="tank_basic_spritesheet" src="https://github.com/user-attachments/assets/0fb046d2-f05e-4721-9594-9aaa6232d87d" /> 
-<img width="250" height="200" alt="divider_basic_spritesheet" src="https://github.com/user-attachments/assets/5ad73893-e8bb-477b-bf46-085b816c97ac" />  
+<img width="6144" height="3072" alt="Grunt Spritesheet" src="https://github.com/user-attachments/assets/763d43cd-557a-458c-9c38-38e818175292" />
+<img width="14000" height="2589" alt="Divider Spritesheet" src="https://github.com/user-attachments/assets/6a30931c-4c09-424e-b07a-8fb034f3fce5" />
+<img width="8192" height="3072" alt="Tank Spritesheet" src="https://github.com/user-attachments/assets/22b917ab-d7a0-46dc-ac19-c49b22e17879" />
+<img width="8192" height="3072" alt="Drone Spritesheet" src="https://github.com/user-attachments/assets/64f8c740-b58d-4179-8d53-e97005de7a5a" />
 
 
 ### ChaseTask
