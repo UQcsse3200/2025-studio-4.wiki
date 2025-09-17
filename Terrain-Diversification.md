@@ -1,5 +1,3 @@
-Based on your code, here's an expanded wiki entry with relevant code examples:
-
 ### Snow Tile System
 
 * Initialize snow textures with nearest filtering to prevent blurring during zoom
