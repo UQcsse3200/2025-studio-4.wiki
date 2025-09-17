@@ -135,6 +135,14 @@ To create a new enemy type, simply create a new factory for them, extending the 
 
 
 In extension, any enemy specific changes should be made in their respective factories.
+
+### Other Enemy Related Functionality
+All configurable properties of enemies can be simply made within their config files:
+
+<img width="501" height="209" alt="image" src="https://github.com/user-attachments/assets/82353bf5-019b-41a6-a087-9548e5033e0a" />
+
+
+Additional functionality is explained later in this wiki, any changes to them would require modifications to other features to ensure the game still operates properly as they are closely connected methods.
 ***
 
 ## Enemy Functionalities
