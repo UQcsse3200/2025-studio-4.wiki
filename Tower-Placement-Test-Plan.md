@@ -1,43 +1,96 @@
-# Test Plan – Sprint 1
+# Test Plan – 
 
 ## Overview
-This test plan covers the core tower features for Sprint 1 of the tower defense game. Testing includes unit tests, integration tests, and visual/manual checks to ensure correct functionality of the tower system.
+This test plan covers the core tower features for the tower defense game. Testing includes unit tests, integration tests, and visual/manual checks to ensure correct functionality of the tower system.
 
 ---
 
-## 1. Core Tower Features
+## 1. Test Cases
 
-### 1.1 Base Tower Entity
-- **Objective:** Verify that the base tower entity can be created in the ECS and appears in the game.  
+### 1.1 Tower Placement Test
+- **Objective:** Verify that towers spawn correctly at selected grid locations.
 - **Test Method:**  
-  - Unit test: Confirm entity creation.  
-  - Visual check: Ensure the tower appears in-game.  
+  - Use SimplePlacementController to place a tower.
+  - Select tower type: Bone, Dino, or Cavemen.
+  - Specify grid coordinates (x, y) for placement.
+- **Expected Outcome:** 
+  - The tower is created and registered in EntityService.
+  - Tower position matches the snapped grid tile coordinates.
+  - Ghost tower is removed after placement.
 
-### 1.2 TowerStatsComponent
-- **Objective:** Ensure towers have the correct stats including damage, range, attack speed, cost, and upgrade potential.  
+
+### 1.2 Tower Validity Checks
+- **Objective:** Ensure towers cannot be placed on invalid tiles or overlapping other towers. 
 - **Test Method:**  
-  - Unit test: Validate stats values against `tower.json` configuration. 
+  - Attempt to place a tower on FIXED_PATH tiles.
+  - Attempt to place a tower on a tile already occupied by another tower.
+- **Expected Outcome:** 
+  - Placement is rejected if on path or overlapping
+  - placementActive remains true, and ghost tower remains for repositioning.
 
-### 1.3 Tower Placement Logic
-- **Objective:** Ensure towers can only be placed in valid zones, do not block robot paths, and deduct currency correctly.  
+
+### 1.3 Tower Currency Check
+- **Objective:** Verify that a tower can only be placed if the player has enough currency. 
 - **Test Method:**  
-  - Integration test: Validate placement rules and pathfinding.  
-  - Unit test: Verify currency deduction occurs when a tower is placed.  
-  - Visual check: Confirm tower placement restrictions in-game.  
+  - Set player currency lower than tower cost.
+  - Attempt to place Bone/Dino/Cavemen tower.
+- **Expected Outcome:**
+  - Tower is not placed
+  - Player currency remains unchanged
 
-### 1.4 Targeting & Attacking System
-- **Objective:** Confirm towers detect enemies within range, target the closest enemy, attack periodically, and apply damage correctly.  
+
+### 1.4 Tower Attack Functionality
+- **Objective:** Confirm that towers attack enemies correctly.
 - **Test Method:**  
-  - Unit test: Test target selection, attack timing, and damage application.  
-  - Integration test: Validate enemy health reduction during attacks.  
-  - Visual check: Observe towers attacking enemies in-game.  
+  - Spawn a tower using TowerFactory.
+  - Spawn a dummy enemy within tower range.
+  - Update tower component via update().
+- **Expected Outcome:**
+  - Tower fires a projectile toward the enemy.
+  - Projectile uses the correct texture (bone, fireball, zap).
+  - Projectile damage matches tower stats.
+  - Attack timer resets after firing.
 
-### 1.5 Attack Cooldown & Firing System
-- **Objective:** Ensure towers respect attack cooldown and only fire when ready.  
+
+### 1.5 Tower Head Rotation
+- **Objective:** Ensure that towers with heads rotate to face targets correctly. 
 - **Test Method:**  
-  - Unit test: Verify cooldown logic.  
-  - Visual check: Confirm attack rates are consistent in-game.  
+  - Spawn a tower with a head entity.
+  - Spawn an enemy at a non-aligned angle.
+  - Call update() on the tower. 
+- **Expected Outcome:**
+  - Head entity rotates toward the target direction.
+  - Projectile is fired in the rotated direction.
+**video example**
+### 1.6 Tower Stats Test
+- **Objective:** Ensure towers respect their stats.
+- **Test Method:**  
+  - Spawn a tower with a dummy enemy in range.
+  - Call update() multiple times .
+- **Expected Outcome:**
+  - The tower fires at the enemy only once per cooldown interval.
+  - Attack timer increments correctly between shots.
+  - Check damage is matching the respective tower
 
+### 1.7 Multiple Towers Independent Test
+- **Objective:** Ensure multiple towers operate independently.
+- **Test Method:**  
+  - Place Bone, Dino, and Cavemen towers on different tiles.
+  - Spawn multiple enemies in different positions.
+- **Expected Outcome:**
+  - Each tower attacks only enemies in its range.
+  - Each tower’s projectiles have correct type, speed, and lifetime.
+  - Towers maintain independent attack timers.
+
+### 1.8 Ghost Tower Cancel Test
+- **Objective:** Validate that cancelling tower placement works.
+- **Test Method:**  
+  - Begin tower placement (startPlacement).
+  - Call cancelPlacement().
+- **Expected Outcome:**
+  - Ghost tower is removed.
+  - placementActive and needRelease flags are false.
+  - Player can reattempt tower placement.
 
 ### Example Visual Check, only valid tiles are green and allowed to be placed on
 
