@@ -58,6 +58,7 @@ private void registerBarrierAndSpawn(int[][] coords) {
     }
 }
 ```
+<img width="326" height="311" alt="image" src="https://github.com/user-attachments/assets/54500107-61ed-4760-aff9-09bac2a03995" />
 
 ### Invalid Terrain Management System
 
