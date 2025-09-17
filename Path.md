@@ -145,12 +145,7 @@ Ensures map editing doesn't interfere with existing game controls.
    editor.generateEnemyPath();
    ```
 
-2. **Custom Crystal Placement:**
-   ```java
-   editor.spawnCrystal(new GridPoint2(x, y));
-   ```
-
-3. **Cleanup:**
+2. **Cleanup:**
    ```java
    editor.cleanup(); // Call in dispose() method
    ```
@@ -183,8 +178,7 @@ private static final float WALL_WIDTH = 0.1f; // Boundary walls
 ```java
 "images/path.png"           // Enemy path texture
 "images/path_keypoint.png"  // Waypoint markers
-"images/crystal.png"        // Objective crystal
-"images/tree.png"           // Tower/obstacle texture
+"images/home_base.png"        // Objective homeBase
 ```
 
 
