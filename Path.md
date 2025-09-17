@@ -24,7 +24,7 @@ The system generates a predefined fixed path for enemies to follow through the m
 - Path tiles use `path.png` texture for visual representation
 
 **Path Coordinates:**
-```
+```java
         int[][] fixedPath = {
                 // Start from the left
                 {0, 10}, {1, 10}, {2, 10}, {3, 10}, {4, 10},
