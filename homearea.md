@@ -20,7 +20,7 @@ The **Homebase** is the central objective of the game and the primary structure 
 * **Audio Feedback**: Distinct hit sound plays on each damage event.
 * **Gameplay Impact**: Provides instant awareness of incoming damage and reinforces urgency to defend.
 
-* **Gameplay Impact**
+**Here is the example**
 
 ![freecompress-GdxGame-2025-09-17-17-43-50_1](https://github.com/user-attachments/assets/4097a5d3-821e-4d79-994e-103b7e88786c)
 
