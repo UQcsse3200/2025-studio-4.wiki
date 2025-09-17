@@ -125,7 +125,7 @@ private static final float WALL_WIDTH = 0.1f; // Boundary walls
 "images/basement.png"        // Objective homeBase
 ```
 # UML Diagram
-<img width="1021" height="551" alt="image" src="https://github.com/user-attachments/assets/d7726e6b-e02a-4dac-9489-e638cd0ba2c9" />
+<img width="795" height="422" alt="image" src="https://github.com/user-attachments/assets/8b8cd53e-4761-45cf-8161-55c0c8790aa9" />
 
 ### Planned Features
 - Dynamic path generation algorithms
