@@ -260,6 +260,7 @@ public void cancelPlacement() {
 
 ### **Bone Tower**  
 <img width="300" height="300" alt="bone_tower" src="https://github.com/UQcsse3200/2025-studio-4/blob/9e622e891b7fdfbbbf61f84f1d309dd24ae356db/source/core/assets/images/bone.png" />
+
 The Bone Tower is a sturdy, reliable defender made from ancient fossilized bones. It may not be the strongest, but its steady damage and decent range make it perfect for holding choke points and supporting other towers. Its projectiles are jagged bones hurled with deadly precision at approaching enemies.
 - **Damage:** 5  
 - **Range:** 3.0 units  
@@ -274,6 +275,7 @@ The Bone Tower is a sturdy, reliable defender made from ancient fossilized bones
 
 ### **Dino Tower**  
 <img width="300" height="300" alt="bone_tower" src="https://github.com/UQcsse3200/2025-studio-4/blob/9e622e891b7fdfbbbf61f84f1d309dd24ae356db/source/core/assets/images/dino.png" />
+
 The Dino Tower channels the raw power of prehistoric predators. Its short range forces it to fight up close, but its fiery projectiles can take down even the toughest enemies in seconds. This tower is perfect for high-risk, high-reward positions where enemies cluster together.
 
 - **Damage:** 8  
@@ -289,6 +291,7 @@ The Dino Tower channels the raw power of prehistoric predators. Its short range 
 
 ### **Cavemen Tower**  
 <img width="300" height="300" alt="bone_tower" src="https://github.com/UQcsse3200/2025-studio-4/blob/9e622e891b7fdfbbbf61f84f1d309dd24ae356db/source/core/assets/images/cavemen.png" />
+
 The Cavemen Tower is a long-range sniper manned by resourceful hunters. Though its damage is modest, it picks off enemies from a distance using firearms scavenged from fallen AI bots. It excels at softening enemies before they reach the front lines.
 
 - **Damage:** 3  
