@@ -144,11 +144,6 @@ Steps:
 3. Monitor the positions of spawned enemies.
 4. Observe visually that enemies are positioned with spacing and no overlaps.
 
-## Validation
-See the gif below to observe the enemies following the path on the map and the currency increasing with each enemy killed (note: the file size requirements of github lead to this gif being extremely comrpessed):  
-
-![Screen Recording 2025-09-17 at 10 06 49](https://github.com/user-attachments/assets/1ffe79b9-eb4e-4f00-b42e-9424f1a623e9)
-
 ### Test Case 8: CorrectDifficultyStats
 Objective: To validate that enemies have the right health and damage stats after changing their difficulty, and no other stats are changed.
 
@@ -156,8 +151,15 @@ Steps:
 
 1. Create a unit test class for enemy difficulty.
 2. Instantiate an enemy with a specified difficulty.
-4. Assert that the health, attack, resistances, weaknesses, and speed stats are correct.
+3. Assert that the health, attack, resistances, weaknesses, and speed stats are correct.
 
-<img width="1044" height="452" alt="snapshot" src="https://github.com/user-attachments/assets/1acd602e-7592-4b73-8275-c25c3ef419e1" />
+## Validation
+See the gif below to observe the enemies following the path on the map and the currency increasing with each enemy killed (note: the file size requirements of github lead to this gif being extremely comrpessed):  
+
+![Screen Recording 2025-09-17 at 10 06 49](https://github.com/user-attachments/assets/1ffe79b9-eb4e-4f00-b42e-9424f1a623e9)
+
+See the example of the Junit testing for checking the stats of enemies with different difficulties:
+
+<img width="522" height="226" alt="snapshot" src="https://github.com/user-attachments/assets/1acd602e-7592-4b73-8275-c25c3ef419e1" />
 
 Unit tests results (available under the pull request to main) can be used to validate that passing of all other tests.
