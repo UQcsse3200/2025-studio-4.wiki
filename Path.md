@@ -83,33 +83,15 @@ The system automatically generates tower placement zones around the enemy path.
 - Areas are clearly marked for player guidance
 - Prevents towers from blocking enemy movement
 
-### 4. Crystal Spawning System 💎
+### 4. Home base Spawning System 💎
 
 Strategic objectives are automatically placed at key locations.
 
 **Features:**
-- **Default Location**: End of enemy path (29, 6)
+- **Default Location**: End of enemy path (31, 6)
 - **Collision Prevention**: Tracks occupied tiles to prevent overlap
 - **Flexible Positioning**: Supports custom crystal placement
 - **Visual Feedback**: Uses crystal textures for clear identification
-
-### 5. Interactive Tower Building 🏗️
-
-Real-time tower placement system with intuitive controls.
-
-**Controls:**
-- **Q Key**: Place tower above player position
-- **Smart Validation**: Only allows placement in valid areas
-- **Visual Feedback**: Immediate placement confirmation
-
-**Placement Logic:**
-```java
-// Validation checks:
-1. Player position → Convert to tile coordinates
-2. Check if target tile is in placeable area
-3. Verify no existing path or tower conflicts
-4. Place tower and update occupied tiles tracking
-```
 
 ## Technical Implementation
 
