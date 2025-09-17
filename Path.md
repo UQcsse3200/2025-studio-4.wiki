@@ -142,7 +142,6 @@ Ensures map editing doesn't interfere with existing game controls.
 
 ```java
 private static final GridPoint2 PLAYER_SPAWN = new GridPoint2(31, 6);
-private static final float WALL_WIDTH = 0.1f;
 private static final float WALL_WIDTH = 0.1f; // Boundary walls
 ```
 
