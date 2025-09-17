@@ -60,7 +60,7 @@ A highly advanced implant once designed to enhance human intelligence, now repur
 <img width="512" height="512" alt="neurochip" src="https://github.com/user-attachments/assets/d2006f1d-04ee-4cd2-ab9f-e202f1a7cb39" />
 
 # UML Diagram
-![Sprint1](https://github.com/user-attachments/assets/6a297894-564d-4008-8e4d-a28210209a4a)
+<img width="991" height="906" alt="Currency drawio" src="https://github.com/user-attachments/assets/1d568f33-53a6-4759-a725-912bda8c87ea" />
 * `Component`: The superclass for all components in the game.
 
 
