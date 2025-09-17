@@ -68,20 +68,6 @@ Strategic waypoints are automatically marked along the enemy path for navigation
 - Key points are marked with `path_keypoint.png` texture
 - Provides clear visual feedback for strategic planning
 
-### 3. Placeable Areas Generation 🎯
-
-The system automatically generates tower placement zones around the enemy path.
-
-**Mechanics:**
-- **Range**: 2-tile radius around all path tiles
-- **Visual Indicator**: White semi-transparent tiles with borders
-- **Smart Placement**: Avoids overlapping with path tiles
-- **Dynamic Generation**: Updates automatically when path changes
-
-**Placement Rules:**
-- Towers can only be placed within designated placeable areas
-- Areas are clearly marked for player guidance
-- Prevents towers from blocking enemy movement
 
 ### 4. Home base Spawning System 
 
