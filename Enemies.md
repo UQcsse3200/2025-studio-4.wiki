@@ -19,6 +19,9 @@ Lore: Grunts are mass-produced cyber-soldiers, outfitted with low-cost exosuits 
 *	Resistance:
 
 <img width="200" height="200" alt="base_enemy" src="https://github.com/user-attachments/assets/ed2d61ff-1607-49b8-9da8-b5b444f88266" />
+![sprite-animatio1n](https://github.com/user-attachments/assets/d7938045-e845-4fed-b76a-27f6df0c1fae)
+![sprite-animation(3)](https://github.com/user-attachments/assets/50c2aef9-1db4-4996-8fe3-20e72748e3dc)
+![sprite-animation(4)](https://github.com/user-attachments/assets/35864b2c-115b-4fc9-8fac-c276a164e69d)
 
 ### Tank Enemy
 The tank is a slow-moving heavyweight unit, armoured to withstand enormous amounts of punishment. While sluggish, its heavy cannon can devastate defences if it gets into range. Defeating a tank often requires concentrated firepower or high-damage towers.
@@ -121,7 +124,7 @@ The amount/type of points and currency that they drop scale depending on the ene
 For example, on "Medium" difficultly a grunt enemy may drop 2 points and 5 scrap metal and a tank enemy may drop 3 points and 8 scrap metal. If the difficult were to be changed to "Hard", then the grunt enemies may now drop 4 points but only 3 scrap and the tank enemy 5 points and 4 scrap. These amounts are for example and not reflective of in game amounts.
 
 ### Animations and Textures
-Each enemy texture was created by generative AI models with free copyright access, sprite sheets were then created manually using the textures and animated.
+Each enemy texture was created by generative AI models with free copyright access, sprite sheets were then created manually using the textures and animated. The explosions were made by marcovector and the dustclouds by Freepik. Both were sourced from Freepik.
 
 **Sprites sheets:**  
 
