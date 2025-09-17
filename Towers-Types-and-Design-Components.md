@@ -301,7 +301,7 @@ The Cavemen Tower is a long-range sniper manned by resourceful hunters. Though i
 - **Role & Traits:** Sniper/support; excellent for controlling wide areas and picking off enemies early.
 **Lore:** Cavemen Towers are staffed by expert marksmen armed with guns salvaged from defeated AI bots. With sharp eyes and steady hands, they make sure nothing slips through their sights.
 
-<img width="300" height="300" alt="cavemen_tower" src="https://github.com/UQcsse3200/2025-studio-4/blob/base-tower-entity/source/core/assets/images/cavemen.png" />
+<img width="300" height="300" alt="cavemen_tower" src="https://github.com/UQcsse3200/2025-studio-4/blob/9e622e891b7fdfbbbf61f84f1d309dd24ae356db/source/core/assets/images/bone.png" />
 
 # UML Diagram
 <img width="1228" height="1134" alt="image" src="https://github.com/user-attachments/assets/7f902519-4735-4921-be85-04f932ee5b21" />
