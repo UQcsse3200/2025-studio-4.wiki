@@ -19,7 +19,7 @@ Lore: Grunts are mass-produced cyber-soldiers, outfitted with low-cost exosuits 
 *	Resistance:
 
 <img width="200" height="200" alt="base_enemy" src="https://github.com/user-attachments/assets/ed2d61ff-1607-49b8-9da8-b5b444f88266" />
-![sprite-animatio1n](https://github.com/user-attachments/assets/70a549b3-ca9c-4814-9f6c-500c74c5f20f)
+![sprite-animatio1n](https://github.com/user-attachments/assets/70a549b3-ca9c-4814-9f6c-500c74c5f20f.gif)
 
 
 ### Tank Enemy
