@@ -83,5 +83,6 @@ By clicking the powerup button that is shown on the UI, the powerup will be acti
     }` 
 # UML Diagram
 <img width="928" height="529" alt="image" src="https://github.com/user-attachments/assets/ed63f6de-fa6b-4782-b622-15796273c3d9" />
+
 # Sequence Diagram
 To be completed
