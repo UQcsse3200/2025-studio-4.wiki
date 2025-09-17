@@ -43,3 +43,7 @@ The **Homebase** is the central objective of the game and the primary structure 
 * Defend the Homebase at all costs — it is the enemy’s final target.
 * Losing all Homebase HP ends the game immediately.
 * Visual flashing + damage sound warn you when the Homebase is under attack.
+
+# UML Diagram
+<img width="1000" height="811" alt="image" src="https://github.com/user-attachments/assets/a491d610-a4ca-4e2a-bedb-e830f26f6d6f" />
+
