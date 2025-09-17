@@ -1,0 +1,15 @@
+# Description
+
+The Game State Service is a persistent service accessible from the ServiceLocator. The purpose of the service is to store information about the current game state and preserve it between screens. Game state includes the number of stars held by the player, the unlock state of towers, and the levels cleared by the player.
+
+## `GameStateService`
+Accessed through `ServiceLocator.getGameStateService()`.
+Includes methods:
+- `getStars()`: Returns the current number of stars held
+- `setStars(int stars)`: Sets the current number of stars to the given number
+- `updateStars(int increment)`: Increments the number of stars held by the given number
+
+## Extending
+
+Add new properties to the game state by adding appropriate fields and methods. Methods include getters, setters and update methods.
+
