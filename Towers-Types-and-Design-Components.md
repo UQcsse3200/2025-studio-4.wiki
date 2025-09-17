@@ -101,39 +101,47 @@ At the time of the player click and after all the checks for validity:
 # Tower Types
 
 ### **Bone Tower**  
-The bone tower is a sturdy, primitive defense built from fossilized remains. Its reliable construction and moderate firepower make it a staple for early-game defense. While not the strongest, its balanced stats allow it to hold the line against most basic threats.
-
+The Bone Tower is a sturdy, reliable defender made from ancient fossilized bones. It may not be the strongest, but its steady damage and decent range make it perfect for holding choke points and supporting other towers. Its projectiles are jagged bones hurled with deadly precision at approaching enemies.
 - **Damage:** 5  
 - **Range:** 3.0 units  
 - **Cooldown:** 1.0 seconds  
-- **Role & Traits:** All-rounder with no special traits, ideal for covering choke points and supporting other towers.  
-**Lore:** Crafted by ancient tribes, bone towers channel the primal energy of the land. Their eerie silhouettes serve as a warning to would-be invaders, and their projectiles are said to carry the spirits of long-dead guardians.
+- **Projectile Speed:** 2.0 units/sec
+- **Projectile Life:** 1.0 seconds 
+- **Metal Scrap Cost:** 500
+- **Role & Traits:** Balanced all-rounder; dependable early-game tower.  
+**Lore:** Crafted by ancient tribes, Bone Towers channel the primal energy of the land. Their flying bone projectiles carry the spirits of long-dead guardians, sending a chilling warning to any who dare approach.
 
 <img width="300" height="300" alt="bone_tower" src="https://github.com/UQcsse3200/2025-studio-4/blob/base-tower-entity/source/core/assets/images/bone.png" />
 
 ---
 
 ### **Dino Tower**  
-The dino tower is a ferocious, high-damage structure inspired by prehistoric predators. Its short range is offset by its powerful attacks, making it perfect for close-quarters defense and eliminating tough enemies quickly.
+The Dino Tower channels the raw power of prehistoric predators. Its short range forces it to fight up close, but its fiery projectiles can take down even the toughest enemies in seconds. This tower is perfect for high-risk, high-reward positions where enemies cluster together.
 
 - **Damage:** 8  
 - **Range:** 2.0 units  
 - **Cooldown:** 0.8 seconds  
-- **Role & Traits:** Frontline brawler with high burst damage and short range, best placed near enemy entry points or alongside slower towers.  
-**Lore:** Built from the bones and scales of ancient beasts, dino towers channel the raw power of the past. Their roars echo across the battlefield, striking fear into the hearts of enemies.
+- **Projectile Speed:** 2.0 units/sec
+- **Projectile Life:** 1.0 seconds 
+- **Metal Scrap Cost:** 1000
+- **Role & Traits:** Close-range powerhouse; ideal for taking down tough enemies quickly. 
+**Lore:** Forged from the bones and scales of ancient beasts, Dino Towers launch fireballs that scorch everything in their path. Their ferocious roars echo across the battlefield, intimidating foes before they even reach your defenses.
 
 <img width="300" height="300" alt="dino_tower" src="https://github.com/UQcsse3200/2025-studio-4/blob/base-tower-entity/source/core/assets/images/dino.png" />
 
 ---
 
 ### **Cavemen Tower**  
-The cavemen tower is a long-range support structure, manned by skilled hunters. While its damage output is lower, its extended range allows it to pick off enemies before they reach your main defenses.
+The Cavemen Tower is a long-range sniper manned by resourceful hunters. Though its damage is modest, it picks off enemies from a distance using firearms scavenged from fallen AI bots. It excels at softening enemies before they reach the front lines.
 
 - **Damage:** 3  
 - **Range:** 5.0 units  
 - **Cooldown:** 0.8 seconds  
-- **Role & Traits:** Sniper/support with long range and low damage, ideal for softening up enemies and covering wide areas.  
-**Lore:** Cavemen towers are staffed by expert marksmen, using primitive but effective weapons. Their keen eyes and steady hands ensure that no enemy escapes their watchful gaze.
+- **Projectile Speed:** 2.0units/sec
+- **Projectile Life:** 4.0 seconds 
+- **Metal Scrap Cost:** 750
+- **Role & Traits:** Sniper/support; excellent for controlling wide areas and picking off enemies early.
+**Lore:** Cavemen Towers are staffed by expert marksmen armed with guns salvaged from defeated AI bots. With sharp eyes and steady hands, they make sure nothing slips through their sights.
 
 <img width="300" height="300" alt="cavemen_tower" src="https://github.com/UQcsse3200/2025-studio-4/blob/base-tower-entity/source/core/assets/images/cavemen.png" />
 
