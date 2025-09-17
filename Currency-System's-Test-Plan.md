@@ -20,7 +20,8 @@ In order to ensure the currency system and the game run safely, we will validate
 - Ensure methods `addCurrencyAmount` and `subtractCurrencyAmount` increment and decrement correctly.
 - Verify that method `addCurrencyEntity` adds currency entities to `currencyList` correctly and does not add the same entity twice.
 - Ensure method `getCurrencyList` returns correct list.
-- Ensure method `collectCurrency` successfully increments counter and triggers to update UI. 
+- Ensure method `collectCurrency` successfully increments counter and triggers to update UI.
+- Ensure method `canAffordAndSpendCurrency` correctly deducts currencies by the given cost map and returns true if the player can afford, otherwise does not deduct anything and returns false.
 
 ### `CollectibleComponentTest`  
 - Verify that currencies can only be collected when the user clicks within the defined radius, and not otherwise.  
