@@ -9,6 +9,7 @@ In order to ensure the currency system and the game run safely, we will validate
 | CurrencyFactoryComponent | 87.5% |
 | CurrencyManagerComponent | 100% |
 | CollectibleComponent | 90.6% |
+| GameStateService | 100% |
 
 ### `CurrencyComponentTest`
 
@@ -28,6 +29,9 @@ In order to ensure the currency system and the game run safely, we will validate
 ### `CurrencyFactoryTest`
 - Ensure methods `createCurrency` and `createMetalScrap` with expected values and positions.
 
+### `GameStateSystemTest`
+- Verify that getter, setter, and update method all work as intended.
+
 ## Behavioral testing
 
 ### **Counter updates**  
@@ -36,6 +40,7 @@ In order to ensure the currency system and the game run safely, we will validate
 
 ### **UI updates**  
    - Confirm that the UI reflects the updated counter in real time as currencies are collected.  
+      - Includes in-game currencies on the main game screen, as well as the meta currency (stars) on the main menu screen.
    - Tested via **visual validation** during gameplay.
 
 
