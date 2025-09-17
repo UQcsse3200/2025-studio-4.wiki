@@ -49,8 +49,12 @@
   * [Game Area](Game-Areas)
 </details>
 
+<details>
+  <summary>Map/Path Design</summary>
 
-[Terrain](Terrain)
+  * [Game Screens](Game-Screens)
+  * [Game Area](Game-Areas)
+</details>
 
 [Concurrency & Threading](Concurrency-&-Threading)
 
