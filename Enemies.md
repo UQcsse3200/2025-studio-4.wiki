@@ -125,7 +125,7 @@ Each enemy texture was created by generative AI models with free copyright acces
 
 **Sprites sheets:**  
 
-<img width="6144" height="3072" alt="Grunt Spritesheet" src="https://github.com/user-attachments/assets/763d43cd-557a-458c-9c38-38e818175292" />
+<img width="500" height="250" alt="Grunt Spritesheet" src="https://github.com/user-attachments/assets/763d43cd-557a-458c-9c38-38e818175292" />
 <img width="14000" height="2589" alt="Divider Spritesheet" src="https://github.com/user-attachments/assets/6a30931c-4c09-424e-b07a-8fb034f3fce5" />
 <img width="8192" height="3072" alt="Tank Spritesheet" src="https://github.com/user-attachments/assets/22b917ab-d7a0-46dc-ac19-c49b22e17879" />
 <img width="8192" height="3072" alt="Drone Spritesheet" src="https://github.com/user-attachments/assets/64f8c740-b58d-4179-8d53-e97005de7a5a" />
