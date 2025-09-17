@@ -106,7 +106,7 @@ The Bone Tower is a sturdy, reliable defender made from ancient fossilized bones
 - **Range:** 3.0 units  
 - **Cooldown:** 1.0 seconds  
 - **Projectile Speed:** 2.0 units/sec
-- **Projectile Life:** 1.0 seconds 
+- **Projectile Life:** range / speed
 - **Metal Scrap Cost:** 500
 - **Role & Traits:** Balanced all-rounder; dependable early-game tower.  
 **Lore:** Crafted by ancient tribes, Bone Towers channel the primal energy of the land. Their flying bone projectiles carry the spirits of long-dead guardians, sending a chilling warning to any who dare approach.
@@ -122,7 +122,7 @@ The Dino Tower channels the raw power of prehistoric predators. Its short range 
 - **Range:** 2.0 units  
 - **Cooldown:** 0.8 seconds  
 - **Projectile Speed:** 2.0 units/sec
-- **Projectile Life:** 1.0 seconds 
+- **Projectile Life:** range / speed
 - **Metal Scrap Cost:** 1000
 - **Role & Traits:** Close-range powerhouse; ideal for taking down tough enemies quickly. 
 **Lore:** Forged from the bones and scales of ancient beasts, Dino Towers launch fireballs that scorch everything in their path. Their ferocious roars echo across the battlefield, intimidating foes before they even reach your defenses.
@@ -137,8 +137,8 @@ The Cavemen Tower is a long-range sniper manned by resourceful hunters. Though i
 - **Damage:** 3  
 - **Range:** 5.0 units  
 - **Cooldown:** 0.8 seconds  
-- **Projectile Speed:** 2.0units/sec
-- **Projectile Life:** 4.0 seconds 
+- **Projectile Speed:** 2.0 units/sec
+- **Projectile Life:** range / speed
 - **Metal Scrap Cost:** 750
 - **Role & Traits:** Sniper/support; excellent for controlling wide areas and picking off enemies early.
 **Lore:** Cavemen Towers are staffed by expert marksmen armed with guns salvaged from defeated AI bots. With sharp eyes and steady hands, they make sure nothing slips through their sights.
