@@ -54,7 +54,6 @@
 
   * [Path](Path)
   * [Map Area](Map-Area)
-  * [Terrain Diversification](Terrain-Diversification)
   * [Test Plan](maptest)
 </details>
 
