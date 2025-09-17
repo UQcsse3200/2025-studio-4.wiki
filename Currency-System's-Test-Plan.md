@@ -31,7 +31,7 @@ In order to ensure the currency system and the game run safely, we will validate
 - Ensure methods `createCurrency` and `createMetalScrap` with expected values and positions.
 
 ### `GameStateSystemTest`
-- Verify that getter, setter, and update method all work as intended.
+- Verify that the `getStars`, `setStars`, and `updateStars` methods all work as intended.
 
 ## Behavioral testing
 
