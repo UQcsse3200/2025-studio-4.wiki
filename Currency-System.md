@@ -23,6 +23,8 @@ A component that tracks all the currencies collected by the player. It maintains
 - Method `addCurrencyEntity` adds the currency entity to the list if it is not already present.
 - Method `getCurrencyList` returns the current list of currency entities.
 - Method `collectCurrency` increments the counter and triggers to update UI.
+- Method `canAffordAndSpendCurrency` deducts the player's currencies according to the cost map if the player can afford it; otherwise, it returns false and leaves the currencies unchanged.
+- Method `refundCurrency` refunds a portion of the cost according to the specified refund rate. 
 
 ## `CurrencyFactory`
 A utility class for creating currency entities. It combines `CurrencyComponent`, `CollectibleComponent`, and rendering into a complete `Entity`. For example, `createMetalScrap` produces a metal scrap entity with default values.
