@@ -259,6 +259,7 @@ public void cancelPlacement() {
 # Tower Types
 
 ### **Bone Tower**  
+<img width="300" height="300" alt="bone_tower" src="https://github.com/UQcsse3200/2025-studio-4/blob/9e622e891b7fdfbbbf61f84f1d309dd24ae356db/source/core/assets/images/bone.png" />
 The Bone Tower is a sturdy, reliable defender made from ancient fossilized bones. It may not be the strongest, but its steady damage and decent range make it perfect for holding choke points and supporting other towers. Its projectiles are jagged bones hurled with deadly precision at approaching enemies.
 - **Damage:** 5  
 - **Range:** 3.0 units  
@@ -269,11 +270,10 @@ The Bone Tower is a sturdy, reliable defender made from ancient fossilized bones
 - **Role & Traits:** Balanced all-rounder; dependable early-game tower.  
 **Lore:** Crafted by ancient tribes, Bone Towers channel the primal energy of the land. Their flying bone projectiles carry the spirits of long-dead guardians, sending a chilling warning to any who dare approach.
 
-<img width="300" height="300" alt="bone_tower" src="https://github.com/UQcsse3200/2025-studio-4/blob/base-tower-entity/source/core/assets/images/bone.png" />
-
 ---
 
 ### **Dino Tower**  
+<img width="300" height="300" alt="bone_tower" src="https://github.com/UQcsse3200/2025-studio-4/blob/9e622e891b7fdfbbbf61f84f1d309dd24ae356db/source/core/assets/images/dino.png" />
 The Dino Tower channels the raw power of prehistoric predators. Its short range forces it to fight up close, but its fiery projectiles can take down even the toughest enemies in seconds. This tower is perfect for high-risk, high-reward positions where enemies cluster together.
 
 - **Damage:** 8  
@@ -285,11 +285,10 @@ The Dino Tower channels the raw power of prehistoric predators. Its short range 
 - **Role & Traits:** Close-range powerhouse; ideal for taking down tough enemies quickly. 
 **Lore:** Forged from the bones and scales of ancient beasts, Dino Towers launch fireballs that scorch everything in their path. Their ferocious roars echo across the battlefield, intimidating foes before they even reach your defenses.
 
-<img width="300" height="300" alt="dino_tower" src="https://github.com/UQcsse3200/2025-studio-4/blob/base-tower-entity/source/core/assets/images/dino.png" />
-
 ---
 
 ### **Cavemen Tower**  
+<img width="300" height="300" alt="bone_tower" src="https://github.com/UQcsse3200/2025-studio-4/blob/9e622e891b7fdfbbbf61f84f1d309dd24ae356db/source/core/assets/images/cavemen.png" />
 The Cavemen Tower is a long-range sniper manned by resourceful hunters. Though its damage is modest, it picks off enemies from a distance using firearms scavenged from fallen AI bots. It excels at softening enemies before they reach the front lines.
 
 - **Damage:** 3  
@@ -300,8 +299,6 @@ The Cavemen Tower is a long-range sniper manned by resourceful hunters. Though i
 - **Metal Scrap Cost:** 750
 - **Role & Traits:** Sniper/support; excellent for controlling wide areas and picking off enemies early.
 **Lore:** Cavemen Towers are staffed by expert marksmen armed with guns salvaged from defeated AI bots. With sharp eyes and steady hands, they make sure nothing slips through their sights.
-
-<img width="300" height="300" alt="cavemen_tower" src="https://github.com/UQcsse3200/2025-studio-4/blob/9e622e891b7fdfbbbf61f84f1d309dd24ae356db/source/core/assets/images/bone.png" />
 
 # UML Diagram
 <img width="1228" height="1134" alt="image" src="https://github.com/user-attachments/assets/7f902519-4735-4921-be85-04f932ee5b21" />
