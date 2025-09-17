@@ -8,7 +8,7 @@ The **Homebase** is the central objective of the game and the primary structure 
 * Positioned at predetermined coordinates, cannot be moved.
 * Acts as the **final defense point**: if its HP reaches **zero**, the game ends immediately.
 * **Homebase uses basement.png**
-<img width="1000" height="1000" alt="homebase" src="https://github.com/user-attachments/assets/cdc9d7cd-5f98-44d8-b7ce-4c6e66730b76" />
+<img width="500" height="500" alt="homebase" src="https://github.com/user-attachments/assets/cdc9d7cd-5f98-44d8-b7ce-4c6e66730b76" />
 
 
 ### Enemy Targeting
