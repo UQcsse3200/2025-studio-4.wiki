@@ -4,7 +4,6 @@
 
 **Automatic Terrain Diversification:**
 
-* **Desert Blocks**: 3 random 5×5 areas
 * **Snow Blocks**: 2 random 7×7 areas
 * **Smart Placement**: Avoids overwriting paths and placement areas
 
