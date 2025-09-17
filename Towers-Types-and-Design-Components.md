@@ -60,9 +60,76 @@ public static Entity createBoneTower(CurrencyType currencyType) {
 ```
 
 ## Tower Attacking
-Attacking logic is implemented in TowerComponent. Each frame, the tower updates its attack timer based on delta time. When the cooldown is finished, the tower searches for the first valid enemy in range. A valid enemy is an entity that has a CombatStatsComponent, is not a projectile, and belongs to the NPC physics layer. If an enemy is found, the tower rotates its head (if present) to face the target and fires a projectile using the ProjectileFactory. The projectile’s speed, lifetime, texture, and damage are defined by the tower’s TowerStatsComponent. After firing, the attack timer is reset. Towers fire at one enemy per update cycle, ensuring controlled attack timing.
+Attacking logic is implemented in TowerComponent. Each frame, the tower updates its attack timer based on delta time. 
+```java
+float dt = Gdx.graphics != null ? Gdx.graphics.getDeltaTime() : (1f / 60f);
+stats.updateAttackTimer(dt);
+```
+When the cooldown is finished, the tower searches for the first valid enemy in range. 
+```java
+if (stats.canAttack()) { // cooldown finished
+    Vector2 myCenter = entity.getCenterPosition();
+    Entity target = null;
+    float range = stats.getRange();
 
-***
+    for (Entity other : ServiceLocator.getEntityService().getEntitiesCopy()) {
+        if (other == entity || !isEnemyTarget(other)) continue;
+
+        CombatStatsComponent targetStats = other.getComponent(CombatStatsComponent.class);
+        if (targetStats == null) continue;
+
+        Vector2 toOther = other.getCenterPosition().cpy().sub(myCenter);
+        if (toOther.len() <= range) {
+            target = other;
+            break; // first valid enemy found
+        }
+    }
+```
+
+A valid enemy is an entity that has a CombatStatsComponent, is not a projectile, and belongs to the NPC physics layer. 
+```java
+private static boolean isEnemyTarget(Entity e) {
+    if (e.getComponent(ProjectileComponent.class) != null) return false;
+    if (e.getComponent(CombatStatsComponent.class) == null) return false;
+
+    HitboxComponent hb = e.getComponent(HitboxComponent.class);
+    if (hb == null || hb.getFixture() == null || hb.getFixture().getFilterData() == null) return false;
+    short cat = hb.getFixture().getFilterData().categoryBits;
+    return PhysicsLayer.contains(PhysicsLayer.NPC, cat);
+}
+```
+
+
+If an enemy is found, the tower rotates its head (if present) to face the target and fires a projectile using the ProjectileFactory. The projectile’s speed, lifetime, texture, and damage are defined by the tower’s TowerStatsComponent. 
+```java
+Vector2 dir = target.getCenterPosition().cpy().sub(myCenter);
+if (!dir.isZero(0.0001f)) {
+    dir.nor(); // normalize direction
+
+    if (headRenderer != null) {
+        headRenderer.setRotation(dir.angleDeg());
+    }
+```
+```java
+float towerRange = stats.getRange();
+float baseProjectileSpeed = stats.getProjectileSpeed() != 0f ? stats.getProjectileSpeed() : 400f;
+float speed = baseProjectileSpeed;
+float life = towerRange / speed; // projectile lifetime
+
+String tex = stats.getProjectileTexture() != null ? stats.getProjectileTexture() : "images/bullet.png";
+int damage = (int) stats.getDamage();
+
+Entity bullet = ProjectileFactory.createBullet(tex, myCenter, dir.x * speed, dir.y * speed, life, damage);
+var es = ServiceLocator.getEntityService();
+if (es != null) {
+    Gdx.app.postRunnable(() -> es.register(bullet));
+}
+```
+
+After firing, the attack timer is reset. Towers fire at one enemy per update cycle, ensuring controlled attack timing.
+```java
+stats.resetAttackTimer();
+```
 
 ## Tower Placement 
 Tower placement is handled by SimplePlacementController with MapHighlighter providing visual feedback to the player.
@@ -71,17 +138,83 @@ Tower placement is handled by SimplePlacementController with MapHighlighter prov
 - Tower type selection is done using game events (startPlacement[towername]).
 - The controller makes a ghost tower (TowerFactory) that serves as the tower preview. The ghost tower does not exist (is not functional to attack).
 - Placement mode is activated and the system waits until the mouse button is pressed before anchoring the tower.
+```java
+@Override
+public void create() {
+    entity.getEvents().addListener("startPlacementBone", this::armBone);
+    entity.getEvents().addListener("startPlacementDino", this::armDino);
+    entity.getEvents().addListener("startPlacementCavemen", this::armCavemen);
+}
+private void armBone() { startPlacement("bone"); }
+private void armDino() { startPlacement("dino"); }
+private void armCavemen() { startPlacement("cavemen"); }
+
+private void startPlacement(String type) {
+    pendingType = type;
+    placementActive = true;
+    needRelease = true;
+    selectedCurrencyType = CurrencyType.METAL_SCRAP;
+
+    if ("dino".equalsIgnoreCase(type)) ghostTower = TowerFactory.createDinoTower(selectedCurrencyType);
+    else if ("cavemen".equalsIgnoreCase(type)) ghostTower = TowerFactory.createCavemenTower(selectedCurrencyType);
+    else ghostTower = TowerFactory.createBoneTower(selectedCurrencyType);
+
+    TowerComponent tc = ghostTower.getComponent(TowerComponent.class);
+    if (tc != null) tc.setActive(false); // ghost tower does not attack
+    ServiceLocator.getEntityService().register(ghostTower);
+}
+```
 
 2. Mouse Tracking and Snapping
 - The mouse position is converted from screen space to world space by the game camera.
 - The tower is snapped to the underlying terrain grid by the tile system.
 - The system checks whether the snapped position lies within bounds, i.e., does not exceed the map size.
+```java
+Vector3 mousePos3D = new Vector3(Gdx.input.getX(), Gdx.input.getY(), 0f);
+camera.unproject(mousePos3D);
+Vector2 mouseWorld = new Vector2(mousePos3D.x, mousePos3D.y);
+
+TerrainComponent terrain = findTerrain();
+GridPoint2 tile = new GridPoint2((int)(mouseWorld.x / terrain.getTileSize()), (int)(mouseWorld.y / terrain.getTileSize()));
+
+GridPoint2 mapBounds = terrain.getMapBounds(0);
+if (tile.x < 0 || tile.y < 0 || tile.x + towerWidth > mapBounds.x || tile.y + towerHeight > mapBounds.y) {
+    inBounds = false;
+} else {
+    snapPos = terrain.tileToWorldPosition(tile.x, tile.y);
+}
+ghostTower.setPosition(snapPos);
+```
+
 
 3. Validity Checks
 Several conditions are checked prior to placing the tower:
 - Path Restrictions – Towers cannot be placed on fixed paths (FIXED_PATH) utilized by enemy units.
+```java
+if (isTowerOnPath(tile, towerWidth, towerHeight)) return; // prevents placing on FIXED_PATH
+```
+
+```java
+private boolean isTowerOnPath(GridPoint2 tile, int towerWidth, int towerHeight) { ... }
+private boolean isOnPath(GridPoint2 tile) { ... }
+```
 - Overlap Check – Avoids the tower crashing into other already placed towers on the map.
+```java
+if (!isPositionFree(snapPos, towerWidth, towerHeight, terrain)) return;
+```
+
+```java
+private boolean isPositionFree(Vector2 candidate, int towerWidth, int towerHeight, TerrainComponent terrain) { ... }
+```
+
 - Player Currency – Checks whether the player has enough chosen currency to buy the tower.
+```java
+Entity player = findPlayerEntity();
+CurrencyManagerComponent currencyManager = player.getComponent(CurrencyManagerComponent.class);
+TowerCostComponent costComponent = newTower.getComponent(TowerCostComponent.class);
+int cost = costComponent.getCostForCurrency(selectedCurrencyType);
+if (!currencyManager.canAffordAndSpendSingleCurrency(selectedCurrencyType, cost)) return;
+```
 
 4. Placing the Tower
 At the time of the player click and after all the checks for validity:
@@ -90,9 +223,34 @@ At the time of the player click and after all the checks for validity:
 - If the new tower is a rotating head, the head entity is set correctly.
 - The new head and tower are registered in the entity service so they exist in-game.
 - Placement mode is disabled, and the ghost tower is removed.
+```java
+if (ghostTower != null) { ghostTower.dispose(); ghostTower = null; }
+
+newTower.setPosition(snapPos);
+TowerComponent tc = newTower.getComponent(TowerComponent.class);
+if (tc != null && tc.hasHead()) {
+    tc.getHeadEntity().setPosition(snapPos.x, snapPos.y - 0.01f);
+}
+
+ServiceLocator.getEntityService().register(newTower);
+if (tc != null && tc.hasHead()) {
+    ServiceLocator.getEntityService().register(tc.getHeadEntity());
+}
+placementActive = false;
+
+```
+
 
 5. Cancelling Placement
 - The player can always cancel placement, which kills the ghost tower and removes placement flags by clicking the tower icon in the hotbar again.
+```java
+public void cancelPlacement() {
+    if (ghostTower != null) { ghostTower.dispose(); ghostTower = null; }
+    placementActive = false;
+    needRelease = false;
+    System.out.println(">>> placement OFF");
+}
+```
 
 ## Tower Upgrades
 - This functionality is implemented in TowerUpgradeMenu and has 3 buttons each with a different cost and allowing you to increase the damage, range or speed of the selected tower.
