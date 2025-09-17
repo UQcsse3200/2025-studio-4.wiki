@@ -61,6 +61,7 @@ A highly advanced implant once designed to enhance human intelligence, now repur
 
 # UML Diagram
 <img width="991" height="906" alt="Currency drawio" src="https://github.com/user-attachments/assets/1d568f33-53a6-4759-a725-912bda8c87ea" />
+
 * `Component`: The superclass for all components in the game.
 
 
