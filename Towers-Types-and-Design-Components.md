@@ -1,5 +1,5 @@
 # Introduction
-The TowerFactory class contains functions for creating different tower with different components, in this document we will go over the creation and behaviour of all towers.
+The TowerFactory class is responsible for creating tower entities in the game. It acts as a centralized factory where all tower definitions are loaded from configuration and constructed with the required components.
 
 # Key Features
 - Placement: Ability to Buy towers from the hotbar(store) and place onto a desired location on the map
@@ -9,21 +9,54 @@ The TowerFactory class contains functions for creating different tower with diff
 
 # Usage
 ## Tower Creation
-The TowerFactory class is responsible for creating different types of towers (Bone, Dino, Cavemen).
-- Each tower is built by attaching the following components:
-- TowerComponent → Defines the tower’s type and tile size (e.g. 2x2).
-- TowerStatsComponent → Stores the tower’s combat stats: damage, range, and cooldown.
-- TowerCostComponent → Defines the resource cost to build the tower.
-- TextureRenderComponent → Handles the tower’s sprite/texture on the screen.
+The TowerFactory class is responsible for creating different types of towers (Bone, Dino, Cavemen). Each tower is built by attaching the following components:
+
+TowerComponent("bone", 2, 2)
+- Identifies this entity as a Bone Tower.
+- Defines its grid size (2x2 tiles) for placement logic.
+- Manages special features like linking the rotating head.
+
+TowerCostComponent(costMap)
+- Stores the resource cost to build the tower.
+- In this case, it uses a Map<CurrencyType, Integer>, so towers can support multiple resource types (e.g., METAL_SCRAP, WOOD).
+- The selected currency is stored for purchase validation.
+
+TowerStatsComponent(...)
+- Holds combat stats of the tower:
+- Damage (how much it hits for)
+- Range (attack radius)
+- Cooldown (time between shots)
+- ProjectileSpeed (how fast projectiles travel)
+- ProjectileLife (how long projectiles exist before despawning)
+- ProjectileTexture (sprite used for the projectile).
+
+TextureRenderComponent("images/towers/rock1.png")
+- Renders the base/body texture of the tower (the stationary part that sits on the ground).
+
 ```java
-public static Entity createBoneTower() {
-    TowerConfig.TowerStats stats = towers.boneTower;
-    return new Entity()
-            .addComponent(new TowerComponent("bone", 2, 2))
-            .addComponent(new TowerCostComponent(CurrencyComponent.CurrencyType.METAL_SCRAP, stats.cost))
-            .addComponent(new TowerStatsComponent(1, stats.damage, stats.range, stats.cooldown))
-            .addComponent(new TextureRenderComponent("images/bone.png"));
-}
+public static Entity createBoneTower(CurrencyType currencyType) {
+        TowerConfig.TowerStats stats = towers.boneTower;
+
+        Map<CurrencyType, Integer> costMap = new HashMap<>();
+        costMap.put(currencyType, stats.metalScrapCost); // wrap cost in a map
+
+        Entity base = new Entity()
+                .addComponent(new TowerComponent("bone", 2, 2))
+                .addComponent(new TowerCostComponent(costMap)) // pass map
+                .addComponent(new TowerStatsComponent(1, stats.damage, stats.range, stats.cooldown,
+                        stats.projectileSpeed, stats.projectileLife, stats.projectileTexture))
+                .addComponent(new TextureRenderComponent("images/towers/rock1.png"));
+
+        base.getComponent(TowerComponent.class).setSelectedPurchaseCurrency(currencyType);
+
+        RotatingTextureRenderComponent headRender = new RotatingTextureRenderComponent("images/bone.png");
+        Entity head = new Entity().addComponent(headRender);
+
+        base.getComponent(TowerComponent.class)
+                .withHead(head, headRender, new Vector2(0f, 0f), 0.01f);
+
+        return base;
+    }
 ```
 ## Tower Attacking
 Attack Logic is implemented in TowerComponent. Every frame, a tower checks if its attack cooldown is ready. If so, it searches for the nearest enemy within range. When an enemy is found, the tower deals damage to it and resets its cooldown(given it has a CombatStatsComponent). Towers only attack one enemy per update cycle.
