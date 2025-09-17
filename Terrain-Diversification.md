@@ -26,7 +26,7 @@
 ### Barrier Generation 
 
 * Generate barriers at specified coordinates
-* Support multiple types (e.g., rocks, dark obstacles)
+* Support multiple types (e.g.river,snow,snowtrees, crystal obstacles)
 * Block tower placement by registering as invalid tiles
 * Styled with dark/negative assets for consistency
 
