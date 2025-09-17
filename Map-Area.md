@@ -99,6 +99,7 @@ public Vector2 tileToWorldPosition(int x, int y) {
 **Coordinate Ranges**:
 - **Map Coordinates**: (0,0) to (31,31)
 - **World Units**: (0,0) to (15.5, 15.5) [32 tiles × 0.5 units/tile]
+<img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/9680e500-d8b3-4154-920a-61c31d38c4fd" />
 
 ## Scaling and Alignment System
 
