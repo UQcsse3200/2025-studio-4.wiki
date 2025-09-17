@@ -124,7 +124,8 @@ private static final float WALL_WIDTH = 0.1f; // Boundary walls
 "images/path_keypoint.png"  // Waypoint markers
 "images/basement.png"        // Objective homeBase
 ```
-
+# UML Diagram
+<img width="1532" height="827" alt="image" src="https://github.com/user-attachments/assets/d7726e6b-e02a-4dac-9489-e638cd0ba2c9" />
 
 ### Planned Features
 - Dynamic path generation algorithms
