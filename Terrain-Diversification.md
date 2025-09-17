@@ -119,6 +119,7 @@ for (int[] range : redCircledArea) {
     }
 }
 ```
+<img width="738" height="733" alt="image" src="https://github.com/user-attachments/assets/e520d4dd-d133-4c6b-a673-d55f97523fa5" />
 
 ### Snow Tree Management
 
