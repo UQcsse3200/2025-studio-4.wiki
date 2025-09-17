@@ -83,15 +83,14 @@ The system automatically generates tower placement zones around the enemy path.
 - Areas are clearly marked for player guidance
 - Prevents towers from blocking enemy movement
 
-### 4. Home base Spawning System 💎
+### 4. Home base Spawning System 
 
 Strategic objectives are automatically placed at key locations.
 
 **Features:**
 - **Default Location**: End of enemy path (31, 6)
 - **Collision Prevention**: Tracks occupied tiles to prevent overlap
-- **Flexible Positioning**: Supports custom crystal placement
-- **Visual Feedback**: Uses crystal textures for clear identification
+- **Visual Feedback**: Obvious attack effect,Obvious sound effects of being attacked
 
 ## Technical Implementation
 
