@@ -10,22 +10,21 @@ The **Opening Cutscene** is the first screen players encounter when launching th
 * Uses Opening_Cutscene_Screen.png as primary background with multiple fallback options.
 
 **Visual Sequence & Animation**
-* Logo Introduction: Game logo fades in over 1 second, displayed for 3 seconds total.
-* Title Presentation: "Box Forest Defense" title and subtitle fade in with 1-second transition.
-* Story Narration: Immersive story text appears with 1.5-second fade, explaining the mystical Box Forest setting.
-*  Instruction Display: Gameplay instructions and controls fade in over 1 second.
-* Version Information: Technical details appear alongside instructions.
-* Automatic Transition: Complete sequence lasts 12 seconds before transitioning to main menu.
+* **Logo Introduction:** Game logo fades in over 1 second, displayed for 3 seconds total.
+* **Title Presentation:** "Box Forest Defense" title and subtitle fade in with 1-second transition.
+* **Story Narration:** Immersive story text appears with 1.5-second fade, explaining the mystical Box Forest setting.
+* **Instruction Display:** Gameplay instructions and controls fade in over 1 second.
+* **Version Information:** Technical details appear alongside instructions.
+* **Automatic Transition:** Complete sequence lasts 12 seconds before transitioning to main menu.
 
 **Background Customization**
-* Multiple Background Options: Six different background images available for variety.
-* Dynamic Selection: Background can be changed programmatically via withBackground() method.
-* Fallback System: Defaults to Opening_Cutscene_Screen.png if invalid index provided.
-* Asset Management: All backgrounds preloaded through ResourceService for smooth transitions.
+* **Multiple Background Options:** Six different background images available for variety.
+* **Dynamic Selection:** Background can be changed programmatically via withBackground() method.
+* **Fallback System:** Defaults to Opening_Cutscene_Screen.png if invalid index provided.
+* **Asset Management:** All backgrounds preloaded through ResourceService for smooth transitions.
 
-**↓↓  Here’s a live demo link↓↓**
+**↓↓  Here’s a live demo  ↓↓**
 
-https://github.com/user-attachments/assets/c7dba68b-a57d-4054-b36e-9ad6f5cdcafc
 
 
 ### Usage Guidelines
