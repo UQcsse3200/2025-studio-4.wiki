@@ -51,9 +51,13 @@
 
 <details>
   <summary>Map/Path Design</summary>
-
-  * [Game Screens](Game-Screens)
-  * [Game Area](Game-Areas)
+  * [Path](Path)
+  * [Map Area](Map-Area)
+     * [Homebase](homearea)
+  * [Terrain Diversification](Terrain-Diversification)
+  * [Test Plan](maptest)
+    * [Test Plan for Sprint 1](map1test)
+    * [Test Plan for Sprint 2](map2test)
 </details>
 
 [Concurrency & Threading](Concurrency-&-Threading)
