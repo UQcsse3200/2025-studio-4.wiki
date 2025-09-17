@@ -97,5 +97,4 @@ public void registerSnowTreeCoords(int[][] coords) {
 ```
 # UML Diagram
 <img width="1000" height="662" alt="image" src="https://github.com/user-attachments/assets/2315b0e5-29f8-4021-8aa9-5a469eb09a27" />
-<img width="1000" height="601" alt="屏幕截图 2025-09-18 010335" src="https://github.com/user-attachments/assets/90e6e54d-a63d-4df4-8961-80516a3f83bc" />
 
