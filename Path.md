@@ -127,16 +127,4 @@ private static final float WALL_WIDTH = 0.1f; // Boundary walls
 # UML Diagram
 <img width="1000" height="530" alt="image" src="https://github.com/user-attachments/assets/8b8cd53e-4761-45cf-8161-55c0c8790aa9" />
 
-### Planned Features
-- Dynamic path generation algorithms
-- Multiple difficulty path configurations
-- Advanced biome interaction systems
-- Tower upgrade mechanics integration
-- Multiplayer synchronized editing
-
-### Extension Points
-- Custom tile type registration
-- Pluggable pathfinding algorithms
-- Configurable placement validation rules
-- Dynamic terrain modification system
 
