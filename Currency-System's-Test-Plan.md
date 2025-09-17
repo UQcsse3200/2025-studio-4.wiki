@@ -49,4 +49,8 @@ In order to ensure the currency system and the game run safely, we will validate
 ## Testing Videos
 ### Currency counter increments when collecting metal scraps working as expected.
 ![2025-09-02 15-56-56](https://github.com/user-attachments/assets/162af182-94a2-4a35-a99f-836435705e20)
+### Deduct currency when building towers
 ![2025-09-17 21-11-57(1)](https://github.com/user-attachments/assets/788f592f-8f55-493c-a2f3-332d9660c97c)
+### Stars counter working and reset when we press new game 
+![2025-09-17 21-21-21](https://github.com/user-attachments/assets/e14e8a74-80a4-4398-ab50-0ffcf46e4157)
+
