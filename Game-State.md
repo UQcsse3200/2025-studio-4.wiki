@@ -13,5 +13,5 @@ Includes methods:
 
 Add new properties to the game state by adding appropriate fields and methods. Methods include getters, setters and update methods.
 
-#UML Diagram
+# UML Diagram
 <img width="276" height="368" alt="image" src="https://github.com/user-attachments/assets/4817475b-cab9-4b58-886c-edf9122c302d" />
