@@ -16,16 +16,16 @@ Type: Orthographic (tile-based)
 Size: 30 columns × 30 rows (total 900 tiles)
 
 Tile size: TILE_SIZE pixels (e.g., 32 or 64)
-- World width: 30 * TILE_SIZE
-- World height: 30 * TILE_SIZE
+- World width: 32 * TILE_SIZE
+- World height: 32 * TILE_SIZE
 
 ### Coordinate System
 
 Origin at the bottom-left tile.
 A tile’s integer coordinate is (x, y) where:
 
-- x ∈ [0, 29] (left → right)
-- y ∈ [0, 29] (bottom → top)
+- x ∈ [0, 31] (left → right)
+- y ∈ [0, 31] (bottom → top)
 
 The world-space position of a tile is:
 - worldX = x * TILE_SIZE
