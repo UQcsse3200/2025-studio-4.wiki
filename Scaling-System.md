@@ -1,4 +1,4 @@
-## Scaling and Alignment System
+## Scaling System
 
 ### 1. Camera Positioning
 
