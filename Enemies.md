@@ -19,7 +19,6 @@ Lore: Grunts are mass-produced cyber-soldiers, outfitted with low-cost exosuits 
 *	Resistance:
 
 <img width="200" height="200" alt="base_enemy" src="https://github.com/user-attachments/assets/ed2d61ff-1607-49b8-9da8-b5b444f88266" />
-![sprite-animatio1n](https://github.com/user-attachments/assets/2154da9c-95db-4fe1-99fc-afb3453bdb08)
 
 
 ### Tank Enemy
@@ -131,6 +130,7 @@ Each enemy texture was created by generative AI models with free copyright acces
 <img width="1000" height="185" alt="Divider Spritesheet" src="https://github.com/user-attachments/assets/6a30931c-4c09-424e-b07a-8fb034f3fce5" />
 <img width="819" height="307" alt="Tank Spritesheet" src="https://github.com/user-attachments/assets/22b917ab-d7a0-46dc-ac19-c49b22e17879" />
 <img width="819" height="307" alt="Drone Spritesheet" src="https://github.com/user-attachments/assets/64f8c740-b58d-4179-8d53-e97005de7a5a" />
+<img width="1000" height="280" alt="Boss Spritesheet-min" src="https://github.com/user-attachments/assets/8c57e070-261c-4838-bebd-c979eec87a9c" />
 
 
 ### ChaseTask
