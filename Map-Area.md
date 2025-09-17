@@ -129,4 +129,5 @@ public enum TerrainType {
 - Unified creation interface
 - Flexible renderer configuration
 
-## File Structure
+# UML Diagram
+<img width="992" height="912" alt="image" src="https://github.com/user-attachments/assets/288265e5-d4ed-4a3d-80ab-670fdcc4f582" />
