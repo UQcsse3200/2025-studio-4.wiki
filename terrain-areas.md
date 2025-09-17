@@ -61,5 +61,4 @@ for (int[] range : redCircledArea) {
 <img width="738" height="733" alt="image" src="https://github.com/user-attachments/assets/e520d4dd-d133-4c6b-a673-d55f97523fa5" />
 
 # UML Diagram
-<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/9f71c8ba-0f5f-4919-ba6c-4b990b24b04b" />
 <img width="1000" height="631" alt="屏幕截图 2025-09-18 011113" src="https://github.com/user-attachments/assets/c889664a-83fe-4f55-9b38-fb6f796a9163" />
