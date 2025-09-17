@@ -94,7 +94,8 @@ At the time of the player click and after all the checks for validity:
 5. Cancelling Placement
 - The player can always cancel placement, which kills the ghost tower and removes placement flags by clicking the tower icon in the hotbar again.
 
-
+## Tower Upgrades
+- This functionality is implemented in TowerUpgradeMenu and has 3 buttons each with a different cost and allowing you to increase the damage, range or speed of the selected tower.
 
 
 # Tower Types
