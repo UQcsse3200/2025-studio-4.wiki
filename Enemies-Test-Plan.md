@@ -145,6 +145,7 @@ Steps:
 4. Observe visually that enemies are positioned with spacing and no overlaps.
 
 ## Validation
-See the gif below to observe the enemies following the path on the map:  
+See the gif below to observe the enemies following the path on the map and the currency increasing with each enemy killed (note: the file size requirements of github lead to this gif being extremely comrpessed):  
 
-![pathfinding](https://github.com/user-attachments/assets/8cac04a6-1a94-4003-b127-eab40c3d5815)
+![Screen Recording 2025-09-17 at 10 06 49](https://github.com/user-attachments/assets/1ffe79b9-eb4e-4f00-b42e-9424f1a623e9)
+
