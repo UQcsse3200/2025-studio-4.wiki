@@ -20,7 +20,7 @@ TowerComponent("bone", 2, 2)
 
 TowerCostComponent(costMap)
 - Stores the resource cost to build the tower.
-- In this case, it uses a Map<CurrencyType, Integer>, so towers can support multiple resource types (e.g., METAL_SCRAP, WOOD).
+- In this case, it uses a Map<CurrencyType, Integer>, so towers can support multiple resource types (e.g., METAL_SCRAP, TITANIUM).
 - The selected currency is stored for purchase validation.
 
 TowerStatsComponent(...)
