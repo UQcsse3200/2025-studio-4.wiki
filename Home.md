@@ -19,6 +19,7 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [Input Handling Overview](Input-Handling-Overview)
   * [Using the Input System](Using-the-Input-System)
 * [UI](UI): Rendering UI elements on the game screen.
+  * [[Player Name Input]]
 * [Animations](Animations): Adding animations to entities.
 * [Audio](Audio-System): Playing audio.
 * [AI](AI): Adding AI to entities.
