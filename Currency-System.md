@@ -1,6 +1,7 @@
 # Description
 
 # Key Components
+The **Currency System** introduces collectible resources that players can gather and spend on building, upgrading, and unlocking game features. It uses an ECS-based design with components for managing currencies, handling collection, and updating the UI. Three types of currencies exist: **Metal Scrap (common)**, **Titanium Core (rare)**, and **Neurochip (epic)**. A factory ensures consistent entity creation, while event-driven updates keep the UI in sync.
 
 ## `CurrencyComponent`
 A component that stores the type and value of a currency item. Each `CurrencyComponent`is associated with exactly one `CurrencyType`. For example, a metal scrap worth 1 unit would be represented here.
