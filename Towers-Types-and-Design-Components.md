@@ -4,8 +4,10 @@ The TowerFactory class is responsible for creating tower entities in the game. I
 # Key Features
 - Placement: Ability to Buy towers from the hotbar(store) and place onto a desired location on the map
 - Targetting and Attack: If an enemy walks into the range of a tower, it will start taking damge based on the towers stats
-- Stats: Each tower has a specific stat: range, damage, cooldown
-- Size: Each tower will have a size which will  
+- Stats: Each tower has a specific stat: range, damage, cooldown, cost, projectile speed, projectile life
+- Size: Each tower will have a size (number of tiles it takes up)
+- Upgrades: There are 3 upgrade paths for a tower, one for the damage, one for the attack speed and one for the range
+
 
 # Usage
 ## Tower Creation
