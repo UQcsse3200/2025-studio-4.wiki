@@ -22,6 +22,8 @@ In order to ensure the currency system and the game run safely, we will validate
 - Ensure method `getCurrencyList` returns correct list.
 - Ensure method `collectCurrency` successfully increments counter and triggers to update UI.
 - Ensure method `canAffordAndSpendCurrency` correctly deducts currencies by the given cost map and returns true if the player can afford, otherwise does not deduct anything and returns false.
+- Ensure method `dropCurrency` updates the player’s balance and triggers UI changes when enemies drop currencies.
+- Ensure method `refundCurrency` refunds the correct portion of the original cost based on the refund rate.
 
 ### `CollectibleComponentTest`  
 - Verify that currencies can only be collected when the user clicks within the defined radius, and not otherwise.  
