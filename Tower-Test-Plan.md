@@ -101,7 +101,7 @@ This test plan covers the core tower features for the tower defense game. Testin
 
 ### Example Visual Check for above tiles:
 
-<video src="https://github.com/user-attachments/assets/0845a2aa-de83-4628-af05-02f4be4a29ac" controls width="600"></video>
+![Screen Recording 2025-09-17 at 10 06 49](https://github.com/user-attachments/assets/0845a2aa-de83-4628-af05-02f4be4a29ac)
 
 As seen above all test cases are working:
 - Towers only allowed to be placed on valid towers
