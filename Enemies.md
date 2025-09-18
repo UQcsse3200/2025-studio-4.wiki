@@ -1,6 +1,42 @@
 # Overview
 The Enemies system manages spawning, enemy types, textures, damage, pathing logic, and wave mechanics, with enemy waves threatening the player base and being countered by heroes and towers. Enemies follow map checkpoints via a chase task to simulate path-following, and on death they drop in‑game currency and score points. All enemy textures and animations were created using generative AI models with free‑copyright access.
 
+# Key Components
+
+## `CombatStatsComponent`
+A component that defines the combat-related stats of an enemy, such as health, damage, resistance, and weakness. These can be all changed using the getters and setters provided.
+- health: The total health of the enemy.
+- damage: The damage dealt by the enemy.
+- resistance: The damage type the enemy is resistant to.
+- weakness: The damage type the enemy is weak against.
+
+## `WaypointComponent`
+A component that manages the movement of an enemy along a series of waypoints. It tracks the current waypoint and updates the enemy's target as it progresses.
+- waypoints: A list of waypoints the enemy follows.
+- currentWaypointIndex: The index of the current waypoint.
+- speed: The movement speed of the enemy.
+
+- setCurrentWaypointIndex: Updates the current waypoint index.
+- getNextWaypoint: Retrieves the next waypoint in the list.
+- hasMoreWaypoints: Returns true if there are more waypoints to follow.
+
+## `Clickable`
+A component that makes the enemy interactable by the player. It defines the clickable area around the enemy.  
+- clickRadius: The radius within which the enemy can be clicked.
+
+## `DroneEnemyFactory`
+An example of one of the enemy factory classes. It is used for easy and consistent enemy creation.
+- createDroneEnemy: Creates a drone enemy with the specified waypoints, player reference, and difficulty level.
+- updateChaseTarget: Updates the target entity the drone is chasing.
+- updateSpeed: Updates the movement speed of the drone.
+- destroyEnemy: Handles the destruction of the drone, including dropping currency and awarding points.
+
+## `DifficultyScaling`
+The Difficulty enum is used to scale enemy stats (e.g., health and damage) based on the selected difficulty level (EASY, MEDIUM, HARD).
+
+## Example Initialization of Drone in ForestGameArea
+<img width="704" height="118" alt="dronespawn" src="https://github.com/user-attachments/assets/fa4742cc-197b-4dbf-8069-1e82676b427f" />
+
 ## Enemy Types
 Enemies come in a variety of difference speeds, damages, and healths. Some enemies have special abilities, weaknesses and/or resistances.
 
