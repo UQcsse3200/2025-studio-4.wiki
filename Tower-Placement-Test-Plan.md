@@ -92,6 +92,15 @@ This test plan covers the core tower features for the tower defense game. Testin
   - placementActive and needRelease flags are false.
   - Player can reattempt tower placement.
 
-### Example Visual Check, only valid tiles are green and allowed to be placed on
+### 1.9 Tower upgrade test
+- **Objective:** Validate that tower upgrades works
+- **Test Method:**  
+  - Select tower that has already been placed
+  - For each upgrade path press upgrade button 
+- **Expected Outcome:**
+  - Currency should be reduced from player for the specific upgrade cost
+  - Given the specific upgrade path (damage, speed or range) the towers' stats should be increased respectively
+
+### Example Visual Check for above tiles:
 
 <img alt="image" src="https://github.com/user-attachments/assets/37016883-4d94-449f-b461-7280904d5658" />
