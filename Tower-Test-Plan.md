@@ -1,5 +1,3 @@
-# Test Plan – 
-
 ## Overview
 This test plan covers the core tower features for the tower defense game. Testing includes unit tests, integration tests, and visual/manual checks to ensure correct functionality of the tower system.
 
