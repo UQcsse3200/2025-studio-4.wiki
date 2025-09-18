@@ -17,7 +17,7 @@ This test plan focuses on the ability to switch the weapon, upgrade the hero and
 > - **upgradeAtMaxLevel_shouldNotDeductAndShouldFailEvent:** Ensures there is no change in currency balance if the hero is already at max level
 > - **upgradeWhenNotEnoughFunds_shouldNotDeductAndShouldFailEvent:** Ensures that there is no change in hero damage stats or currency balance if the currency balance is less than the cost to upgrade the hero
 # 2. Non-testable Features
-# 2.1 HeroOneShortFormSwitchComponent
+## 2.1 HeroOneShortFormSwitchComponent
 - To demonstrate hero weapon switching, when the player switches the hero’s weapon the on-screen hero sprite and the projectile (bullet) sprite both change to the corresponding textures. It has been verified in gameplay that the hero’s texture updates immediately and the newly fired bullets use the new projectile texture.
-# 2.2 HeroClickableComponent
+## 2.2 HeroClickableComponent
 - To demonstrate the hero UI design, once the hero is placed on the map a prompt is displayed reminding the player to press keys 1, 2, or 3 to switch weapons. In addition, when the player left-clicks on the hero, the UI displays the hero’s current damage and level on screen.
