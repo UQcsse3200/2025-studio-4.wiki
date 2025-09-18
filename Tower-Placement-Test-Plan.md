@@ -61,7 +61,7 @@ This test plan covers the core tower features for the tower defense game. Testin
 - **Expected Outcome:**
   - Head entity rotates toward the target direction.
   - Projectile is fired in the rotated direction.
-**video example**
+
 ### 1.6 Tower Stats Test
 - **Objective:** Ensure towers respect their stats.
 - **Test Method:**  
@@ -102,5 +102,10 @@ This test plan covers the core tower features for the tower defense game. Testin
   - Given the specific upgrade path (damage, speed or range) the towers' stats should be increased respectively
 
 ### Example Visual Check for above tiles:
-
-<img alt="image" src="https://github.com/user-attachments/assets/37016883-4d94-449f-b461-7280904d5658" />
+https://github.com/user-attachments/assets/bd1d866b-1c2d-466a-87f5-268d6f50cfdd
+As seen above all test cases are working:
+- Towers only allowed to be placed on valid towers
+- Currency corrrectly deducted when placing and upgrading towers
+- Towers stats increased when upgraded
+- All towers are indepedant of each other
+- Animation is working as expected as the towers rotate and shoot projectiles
