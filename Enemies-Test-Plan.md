@@ -167,6 +167,11 @@ See the example of the Junit testing for checking the stats of enemies with diff
 Unit tests results (available under the pull request to main) can be used to validate that passing of all other tests.
 
 
+
+See the gif below for point/score functionality when playing the game. Points are added when enemy killed:
+![Untitled](https://github.com/user-attachments/assets/ff05982b-4009-4343-b37b-87e23987597b)
+
+
 See examples below for JUnit testing of the points functionality. 
 
 PlayerScoreComponent class points testing:
