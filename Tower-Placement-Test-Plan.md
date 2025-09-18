@@ -102,7 +102,9 @@ This test plan covers the core tower features for the tower defense game. Testin
   - Given the specific upgrade path (damage, speed or range) the towers' stats should be increased respectively
 
 ### Example Visual Check for above tiles:
-https://github.com/user-attachments/assets/bd1d866b-1c2d-466a-87f5-268d6f50cfdd
+
+<video src="https://github.com/user-attachments/assets/0845a2aa-de83-4628-af05-02f4be4a29ac" controls width="600"></video>
+
 As seen above all test cases are working:
 - Towers only allowed to be placed on valid towers
 - Currency corrrectly deducted when placing and upgrading towers
