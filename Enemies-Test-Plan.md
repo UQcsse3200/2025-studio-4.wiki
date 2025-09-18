@@ -166,6 +166,7 @@ See the example of the Junit testing for checking the stats of enemies with diff
 
 Unit tests results (available under the pull request to main) can be used to validate that passing of all other tests.
 
+
 See examples below for JUnit testing of the points functionality. 
 
 PlayerScoreComponent class points testing:
