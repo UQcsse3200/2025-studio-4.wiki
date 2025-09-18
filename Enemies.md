@@ -5,36 +5,36 @@ The Enemies system manages spawning, enemy types, textures, damage, pathing logi
 
 ## `CombatStatsComponent`
 A component that defines the combat-related stats of an enemy, such as health, damage, resistance, and weakness. These can be all changed using the getters and setters provided.
-- Field 'health': The total health of the enemy.
-- Field 'damage': The damage dealt by the enemy.
-- Field 'resistance': The damage type the enemy is resistant to.
-- Field 'weakness': The damage type the enemy is weak against.
+- Field `health`: The total health of the enemy.
+- Field `damage`: The damage dealt by the enemy.
+- Field `resistance`: The damage type the enemy is resistant to.
+- Field `weakness`: The damage type the enemy is weak against.
 
 ## `WaypointComponent`
 A component that manages the movement of an enemy along a series of waypoints. It tracks the current waypoint and updates the enemy's target as it progresses.
-- Field 'waypoints': A list of waypoints the enemy follows.
-- Field 'currentWaypointIndex': The index of the current waypoint.
-- Field 'speed': The movement speed of the enemy.
+- Field `waypoints`: A list of waypoints the enemy follows.
+- Field `currentWaypointIndex`: The index of the current waypoint.
+- Field `speed`: The movement speed of the enemy.
 
-- Method 'setCurrentWaypointIndex': Updates the current waypoint index.
-- Method 'getNextWaypoint': Retrieves the next waypoint in the list.
-- Method 'hasMoreWaypoints': Returns true if there are more waypoints to follow.
+- Method `setCurrentWaypointIndex`: Updates the current waypoint index.
+- Method `getNextWaypoint`: Retrieves the next waypoint in the list.
+- Method `hasMoreWaypoints`: Returns true if there are more waypoints to follow.
 
 ## `Clickable`
 A component that makes the enemy interactable by the player. It defines the clickable area around the enemy.  
-- Field 'clickRadius': The radius within which the enemy can be clicked.
+- Field `clickRadius`: The radius within which the enemy can be clicked.
 
 ## `DroneEnemyFactory`
 An example of one of the enemy factory classes. It is used for easy and consistent enemy creation.
-- Method 'createDroneEnemy': Creates a drone enemy with the specified waypoints, player reference, and difficulty level.
-- Method 'updateChaseTarget': Updates the target entity the drone is chasing.
-- Method 'updateSpeed': Updates the movement speed of the drone.
-- Method 'destroyEnemy': Handles the destruction of the drone, including dropping currency and awarding points.
+- Method `createDroneEnemy`: Creates a drone enemy with the specified waypoints, player reference, and difficulty level.
+- Method `updateChaseTarget`: Updates the target entity the drone is chasing.
+- Method `updateSpeed`: Updates the movement speed of the drone.
+- Method `destroyEnemy`: Handles the destruction of the drone, including dropping currency and awarding points.
 
 ## `DifficultyScaling`
 The Difficulty enum is used to scale enemy stats (e.g., health and damage) based on the selected difficulty level (EASY, MEDIUM, HARD).
 
-## Example Initialization of Drone in ForestGameArea
+## Example Initialization of Drone in `ForestGameArea`
 <img width="1056" height="177" alt="dronespawn" src="https://github.com/user-attachments/assets/fa4742cc-197b-4dbf-8069-1e82676b427f" />
 
 ## Enemy Types
