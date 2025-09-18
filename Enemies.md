@@ -35,7 +35,7 @@ An example of one of the enemy factory classes. It is used for easy and consiste
 The Difficulty enum is used to scale enemy stats (e.g., health and damage) based on the selected difficulty level (EASY, MEDIUM, HARD).
 
 ## Example Initialization of Drone in ForestGameArea
-<img width="704" height="118" alt="dronespawn" src="https://github.com/user-attachments/assets/fa4742cc-197b-4dbf-8069-1e82676b427f" />
+<img width="1056" height="177" alt="dronespawn" src="https://github.com/user-attachments/assets/fa4742cc-197b-4dbf-8069-1e82676b427f" />
 
 ## Enemy Types
 Enemies come in a variety of difference speeds, damages, and healths. Some enemies have special abilities, weaknesses and/or resistances.
