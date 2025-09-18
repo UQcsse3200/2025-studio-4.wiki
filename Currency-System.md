@@ -31,7 +31,7 @@ A component that tracks all the currencies collected by the player. It maintains
 - Method `updateAllCurrencyUI` updates UI rendering for all currency types.
 
 ## `CurrencyFactory`
-A utility class for creating currency entities. It combines `CurrencyComponent`, `CollectibleComponent`, and rendering into a complete `Entity`. For example, `createMetalScrap` produces a metal scrap entity with default values.
+A utility class for creating currency entities. It combines `CurrencyComponent`, `CollectibleComponent`, and rendering into a complete `Entity`.
 
 - Method `createCurrency` creates a new currency entity with the given parameters and returns a fully initialized currency entity.
 
