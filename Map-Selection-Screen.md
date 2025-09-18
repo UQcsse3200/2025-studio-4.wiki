@@ -10,21 +10,19 @@ components/mainmenu/MapSelectionDisplay.java — renders title, thumbnail, and b
 
 components/mainmenu/MapSelectionActions.java — handles Play / Back (and optional Prev/Next) events.
 
-## Player Flow
+## Player Flow (UML Diagrams)
 
-Main Menu → New Game
+UML Diagram
 
-Map Selection
+<img width="1528" height="868" alt="image" src="https://github.com/user-attachments/assets/10b7e01a-85a7-45e1-b948-e6ca02bbcce9" />
 
-Title: Select Map
+Sequence Diagram – New Game → Map Selection
 
-Large thumbnail (fallback if needed)
+<img width="1126" height="443" alt="image" src="https://github.com/user-attachments/assets/b396f25c-0bce-4a92-a843-d77cc3309818" />
 
-Name: Map 1 (Default) when no maps exist
+Sequence Diagram – Back to Main Menu
 
-Back (bottom-left) • Play (bottom-right) • Prev/Next when >1 map
-
-Play → MAIN_GAME with selected mapId (or null for default)
+<img width="711" height="297" alt="image" src="https://github.com/user-attachments/assets/999d563b-fa43-4f9d-aec5-108fbdd8088f" />
 
 ## Wiring
 
