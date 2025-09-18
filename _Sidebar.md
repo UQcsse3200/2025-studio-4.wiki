@@ -57,10 +57,19 @@
   * [Test Plan](maptest)
 </details>
 
+<details>
+  <summary>Ranking</summary>
+   [Name system] https://github.com/UQcsse3200/2025-studio-4/wiki/Ranking-System-Fixed(-Player-Name-Input-System)
+    
+   [Point system] https://github.com/UQcsse3200/2025-studio-4/wiki/Game-Over-&-Leaderboard-Integration
+</details>
+
 [Concurrency & Threading](Concurrency-&-Threading)
 
 [Settings](Settings)
 
+
 ## Troubleshooting
 
 [MacOS Setup Guide](MacOS-Setup-Guide)
+
