@@ -155,6 +155,52 @@ Steps:
 2. Instantiate an enemy with a specified difficulty.
 3. Assert that the health, attack, resistances, weaknesses, and speed stats are correct.
 
+## Sprint 3
+### Test Case 1:
+Objective:
+
+Steps:
+1. 
+2. 
+3. 
+4. 
+
+### Test Case 2:
+Objective:
+
+Steps:
+1. 
+2. 
+3. 
+4. 
+
+### Test Case 3:
+Objective:
+
+Steps:
+1. 
+2. 
+3. 
+4. 
+
+### Test Case 4:
+Objective:
+
+Steps:
+1. 
+2. 
+3. 
+4. 
+
+### Test Case 5:
+Objective:
+
+Steps:
+1. 
+2. 
+3. 
+4. 
+
 ## Validation
 See the gif below to observe the enemies following the path on the map and the currency increasing with each enemy killed (note: the file size requirements of github lead to this gif being extremely comrpessed):  
 
