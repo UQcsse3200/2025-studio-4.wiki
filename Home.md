@@ -36,6 +36,7 @@ You can use the navigation bar on the right to find the page you're looking for.
     * [Homebase](homearea)
     * [Barrier function](Barrier-function)
     * [Terrain areas](terrain-areas)
+    * [Special Speed Zones](Speed-Zones)
     * [Scaling System](Scaling-System)
   * [Test Plan](maptest)
     * [Test Plan for Sprint 1](map1test)
