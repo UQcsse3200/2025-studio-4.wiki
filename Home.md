@@ -39,17 +39,13 @@ You can use the navigation bar on the right to find the page you're looking for.
     * [Terrain areas](terrain-areas)
     * [Special Speed Zones](Speed-Zones)
     * [Scaling System](Scaling-System)
-<details>
-  <summary>Input Handling</summary>
-
-  * [Input Handling Overview](Input-Handling-Overview)
-  * [Using the Input System](Using-the-Input-System)
-</details>
-
-  * [Test Plan](maptest)
+  <details>
+  <summary>  * [Test Plan](maptest)</summary>
     * [Test Plan for Sprint 1](map1test)
     * [Test Plan for Sprint 2](map2test)
     * [Test Plan for Sprint 3](map3test)
+  </details>
+
   * [Map Selection Screen](Map-Selection-Screen)
 * [Concurrency & Threading](Concurrency-&-Threading): General-purpose multi-threading through the Job System.
 * [Settings](Settings): The Settings Screen.
