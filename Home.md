@@ -34,7 +34,7 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [**Path**](Path)
     * [Multiple paths](Multiple-paths)
   - <details>
-      <summary>[**Map Design**]</summary>
+      <summary><strong>Map Design</strong></summary>
 
       - [Map1-Icebox](Icebox)  
       - [Map2-Ascent](Ascent)  
