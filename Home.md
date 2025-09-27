@@ -41,9 +41,11 @@ You can use the navigation bar on the right to find the page you're looking for.
     * [Scaling System](Scaling-System)
 <details>
 <summary>[Test Plan](maptest)</summary>
- * [Test Plan for Sprint 1](map1test)
- * [Test Plan for Sprint 2](map2test)
- * [Test Plan for Sprint 3](map3test)
+
+- [Test Plan for Sprint 1](map1test)
+- [Test Plan for Sprint 2](map2test)
+- [Test Plan for Sprint 3](map3test)
+
 </details>
 
   * [Map Selection Screen](Map-Selection-Screen)
