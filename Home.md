@@ -31,16 +31,23 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [Game Area](Game-Areas)
   * [Game Screens Test](Game-Screens-Test)
 * Map/Path Design
-  * [Path](Path)
+  * [**Path**](Path)
     * [Multiple paths](Multiple-paths)
-  * [Map Area](Map-Area)
+  - <details>
+      <summary>[**Map Design**]</summary>
+
+      - [Map1-Icebox](Icebox)  
+      - [Map2-Ascent](Ascent)  
+
+    </details>
+  * [**Map Area**](Map-Area)
     * [Homebase](homearea)
     * [Barrier function](Barrier-function)
     * [Terrain areas](terrain-areas)
     * [Special Speed Zones](Speed-Zones)
     * [Scaling System](Scaling-System)
   - <details>
-      <summary>[Map Test Plan]</summary>
+      <summary>**Map Test Plan**</summary>
 
       - [Test Plan for Sprint 1](map1test)  
       - [Test Plan for Sprint 2](map2test)  
