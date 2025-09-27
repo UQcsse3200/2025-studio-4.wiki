@@ -40,7 +40,7 @@ You can use the navigation bar on the right to find the page you're looking for.
     * [Special Speed Zones](Speed-Zones)
     * [Scaling System](Scaling-System)
   - <details>
-      <summary>[Test Plan](maptest)</summary>
+      <summary>[Map Test Plan]</summary>
 
       - [Test Plan for Sprint 1](map1test)  
       - [Test Plan for Sprint 2](map2test)  
