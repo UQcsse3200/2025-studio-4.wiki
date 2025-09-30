@@ -210,6 +210,7 @@ Unit tests results (available under the pull request to main) can be used to val
 
 
 
-See the gif below for point/score functionality when playing the game. Points are added when enemy killed:
+See the gif below for point/score functionality when playing the game. Points are added when enemy killed:  
+
 ![Untitled](https://github.com/user-attachments/assets/ff05982b-4009-4343-b37b-87e23987597b)
 
