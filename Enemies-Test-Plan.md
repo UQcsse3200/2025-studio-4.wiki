@@ -206,27 +206,10 @@ See the gif below to observe the enemies following the path on the map and the c
 
 ![Screen Recording 2025-09-17 at 10 06 49](https://github.com/user-attachments/assets/1ffe79b9-eb4e-4f00-b42e-9424f1a623e9)
 
-See the example of the Junit testing for checking the stats of enemies with different difficulties:
-
-<img width="522" height="226" alt="snapshot" src="https://github.com/user-attachments/assets/1acd602e-7592-4b73-8275-c25c3ef419e1" />
-
 Unit tests results (available under the pull request to main) can be used to validate that passing of all other tests.
 
 
 
 See the gif below for point/score functionality when playing the game. Points are added when enemy killed:
 ![Untitled](https://github.com/user-attachments/assets/ff05982b-4009-4343-b37b-87e23987597b)
-
-
-See examples below for JUnit testing of the points functionality. 
-
-PlayerScoreComponent class points testing:
-<img width="738" height="718" alt="Screenshot 2025-09-18 at 4 50 16 am" src="https://github.com/user-attachments/assets/1241fad9-7f25-4bbc-96ba-251c275c338b" />
-<img width="766" height="352" alt="Screenshot 2025-09-18 at 4 50 54 am" src="https://github.com/user-attachments/assets/ae3935af-9125-4dd8-82d5-e12940b3ec02" />
-
-PlayerFactory class points testing:
-<img width="746" height="528" alt="Screenshot 2025-09-18 at 4 53 18 am" src="https://github.com/user-attachments/assets/14324d44-9eb1-4d73-9cb2-fe17c5f5948d" />
-
-BossEnemyFactory class points testing below (testing for other enemy factory classes follows an identical approach):
-<img width="715" height="357" alt="Screenshot 2025-09-18 at 4 51 39 am" src="https://github.com/user-attachments/assets/3e107fb3-c806-4def-aa77-fddf45242c2d" />
 
