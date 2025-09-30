@@ -155,7 +155,7 @@ Steps:
 2. Instantiate an enemy with a specified difficulty.
 3. Assert that the health, attack, resistances, weaknesses, and speed stats are correct.
 
-## Sprint 4
+## Sprint 3
 ### Test Case 1:
 Objective:
 
@@ -201,7 +201,7 @@ Steps:
 3. 
 4. 
 
-## Sprint 3
+## Sprint 4
 ### Test Case 1:
 Objective:
 
