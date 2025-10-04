@@ -75,18 +75,42 @@ Common StatTypes include:
 * **LORE** – Descriptive text or backstory.
 * **TEXTURE_PATH** – Path to the image used for the card or icon.
 * **LOCKED** – Indicates whether the card is currently unlocked or locked.
+
+<img width="128" height="128" alt="sword" src="https://github.com/user-attachments/assets/7fe34aaf-388d-450d-9d77-2ca3da29abc4" />
+
 * **DAMAGE** – Attack damage for towers or enemies.
+
+<img width="128" height="128" alt="bullseye_target" src="https://github.com/user-attachments/assets/337013ff-b379-4bd2-a866-0e05643d6443" />
+
 * **RANGE** – Attack range for towers.
+
+<img width="128" height="128" alt="hourglass" src="https://github.com/user-attachments/assets/7fcc4694-c0bb-4c96-9ce7-36cf15348165" />
+
 * **COOLDOWN** – Time between attacks for towers.
+
+<img width="128" height="128" alt="arrow" src="https://github.com/user-attachments/assets/f6b072fc-9ce4-461d-908a-ff48b5177a94" />
+
 * **PROJECTILE_SPEED** – Speed of the tower’s projectile.
 * **PROJECTILE_LIFE** – Lifetime of a projectile.
+
+<img width="128" height="128" alt="heart" src="https://github.com/user-attachments/assets/2765dc77-c53a-48cf-a536-2eafaa7d4956" />
+
 * **HEALTH** – Enemy health points.
+
+<img width="128" height="128" alt="shoe" src="https://github.com/user-attachments/assets/672f2a2b-94dd-429d-88b7-c9bcf873d9fa" />
+
 * **SPEED** – Enemy movement speed.
 * **TRAITS** – Special characteristics or abilities.
 * **ROLE** – Combat role of an enemy.
 * **CURRENCY** – Currency dropped by an enemy.
 * **POINTS** – Score points awarded for defeating an enemy.
+
+<img width="128" height="128" alt="cracked_skull" src="https://github.com/user-attachments/assets/b2629f61-5aa1-49b6-8963-ac097a1cb3f9" />
+
 * **WEAKNESS** – Damage types the enemy is vulnerable to.
+
+<img width="128" height="128" alt="shield" src="https://github.com/user-attachments/assets/9efbe149-2a6f-48ba-af5f-8bbac2edde6e" />
+
 * **RESISTANCE** – Damage types the enemy resists.
 * **METAL_SCRAP_COST / TITANIUM_CORE_COST / NEUROCHIP_COST** – Resource costs for towers.
 * **SOUND** – Sound associated with a currency card.
