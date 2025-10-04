@@ -43,7 +43,8 @@ In order to ensure the deck feature (including `CurrencyBookDeckComponent`, `Ene
 
 ## Testing Videos
 ### Selecting a tower deck displays its image and stats correctly
-Insert video
+Link: https://www.youtube.com/watch?v=VzQNWqxk_R8
+[![Selecting a tower deck displays its image and stats correctly](https://img.youtube.com/vi/VzQNWqxk_R8/0.jpg)](https://www.youtube.com/watch?v=VzQNWqxk_R8)
 
 ### Selecting an enemy deck updates the right panel stats
 Link: https://www.youtube.com/watch?v=OvQhFV_vgjY
