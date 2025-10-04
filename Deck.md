@@ -65,21 +65,33 @@ Displays currency-related information for the player and links to the currency c
 
 ---
 
-## `BookDisplay`
+## StatTypes
 
-A UI component responsible for rendering a collection of `DeckComponent` cards. Features:
+In the Deck System, each `DeckComponent` stores its data as a map of **StatType → String**. `StatType` is an enumeration that represents the type of information a card holds, ensuring consistent rendering across towers, enemies, and currencies.
 
-* **Dynamic right panel**: Displays the selected card’s image, name, lore, and stats
-* **Left content list**: Shows buttons representing each card in the book
-* **Event-driven updates**: Changes the right panel content when a card button is clicked
-* **Responsive scaling**: Automatically adjusts layout based on screen size
-* **Trimmed lore text**: Limits the number of displayed words for readability
+Common StatTypes include:
 
-Key methods include:
+* **NAME** – The name of the tower, enemy, or currency.
+* **LORE** – Descriptive text or backstory.
+* **TEXTURE_PATH** – Path to the image used for the card or icon.
+* **LOCKED** – Indicates whether the card is currently unlocked or locked.
+* **DAMAGE** – Attack damage for towers or enemies.
+* **RANGE** – Attack range for towers.
+* **COOLDOWN** – Time between attacks for towers.
+* **PROJECTILE_SPEED** – Speed of the tower’s projectile.
+* **PROJECTILE_LIFE** – Lifetime of a projectile.
+* **HEALTH** – Enemy health points.
+* **SPEED** – Enemy movement speed.
+* **TRAITS** – Special characteristics or abilities.
+* **ROLE** – Combat role of an enemy.
+* **CURRENCY** – Currency dropped by an enemy.
+* **POINTS** – Score points awarded for defeating an enemy.
+* **WEAKNESS** – Damage types the enemy is vulnerable to.
+* **RESISTANCE** – Damage types the enemy resists.
+* **METAL_SCRAP_COST / TITANIUM_CORE_COST / NEUROCHIP_COST** – Resource costs for towers.
+* **SOUND** – Sound associated with a currency card.
 
-* `renderRightDeck(DeckComponent deck)`: Updates the right panel with selected deck information
-* `trimWords(String text, int maxWords)`: Shortens lore to a maximum word count
-* `createCustomButtonStyle(String texturePath, boolean canClick)`: Generates button styles for cards
+StatTypes allow the Deck System to **standardize information** across different card types, making it easy to render, interact with, and update cards in the UI. Every `DeckComponent` defines which stat types it supports, and the UI uses this to display the card correctly.
 
 ---
 
