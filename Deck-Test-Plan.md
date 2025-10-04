@@ -46,4 +46,7 @@ In order to ensure the deck feature (including `CurrencyBookDeckComponent`, `Ene
 Insert video
 
 ### Selecting an enemy deck updates the right panel stats
-Insert video
+Link: https://www.youtube.com/watch?v=OvQhFV_vgjY
+[![Selecting an enemy deck updates the right panel stats](https://img.youtube.com/vi/OvQhFV_vgjY/0.jpg)](https://www.youtube.com/watch?v=OvQhFV_vgjY)
+
+
