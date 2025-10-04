@@ -168,14 +168,3 @@ Insert UML here
 * `DeckComponent`: Base class for all deck cards.
 * `TowerBookDeckComponent`, `EnemyBookDeckComponent`, `CurrencyBookDeckComponent`: Specialized deck types.
 * `BookDisplay`: Renders all deck cards and manages UI interactions.
-
----
-
-# Test Plan
-
-* Verify that each deck type loads correctly from config files.
-* Check that `BookDisplay` updates the right panel when a deck button is clicked.
-* Ensure lore text is trimmed correctly based on deck type.
-* Confirm that locked decks show the correct locked image and cannot be selected.
-* Validate that tower, enemy, and currency stats are correctly displayed and formatted.
-* Test responsiveness on different screen resolutions.
