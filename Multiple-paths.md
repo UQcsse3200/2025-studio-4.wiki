@@ -54,3 +54,6 @@ Places the waypoint texture on the `path-layer`, making the route obvious during
 - Path connection and Bresenham implementation: `source/core/src/main/com/csse3200/game/areas2/MapTwo/MapEditor2.java:245`, `:286`
 - Invalid placement aggregation: `source/core/src/main/com/csse3200/game/areas2/MapTwo/MapEditor2.java:371`
 - Waypoint rendering: `source/core/src/main/com/csse3200/game/areas2/MapTwo/MapEditor2.java:232`
+
+# UML Diagram
+<img width="600" height="829" alt="屏幕截图 2025-10-06 181047" src="https://github.com/user-attachments/assets/7398750f-d2a6-4fd2-8d8e-93fad3bd1f50" />
