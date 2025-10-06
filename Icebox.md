@@ -45,4 +45,5 @@ Map1 is the default level showcased in the `MapSelectionDisplay` menu and maps d
 - Obstacles: `images/crystal.png` (crystal), `images/snowtree.png` (snow tree)
 - Audio: `sounds/BGM_03_mp3.mp3` as background music, `sounds/homebase_hit_sound.mp3` as the event sound effect
 
-
+# UML Diagram
+<img width="831" height="551" alt="image" src="https://github.com/user-attachments/assets/e2dbce53-6d55-43a1-aa50-8037768187f2" />
