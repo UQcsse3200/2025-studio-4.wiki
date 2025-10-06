@@ -7,10 +7,9 @@ In order to ensure the deck feature (including `CurrencyBookDeckComponent`, `Ene
 ### Testing Metrics
 | Component | Code Coverage (Sonarcloud) |
 | :--- | :--: |
-| DeckComponent | xxx% |
-| CurrencyBookDeckComponent | xx% |
-| EnemyBookDeckComponent | xx% |
-| TowerBookDeckComponent | xx% |
+| CurrencyBookDeckComponent | 100% |
+| EnemyBookDeckComponent | 100% |
+| TowerBookDeckComponent | 100% |
 
 ### `DeckComponentTest`
 - Verify that `getStats` returns the correct mapping of `StatType → value`.  
