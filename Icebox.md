@@ -10,12 +10,15 @@ Map1 is the default level showcased in the `MapSelectionDisplay` menu and maps d
 4. **Spawn the player base**: `spawnPlayer()` creates a base entity with a scale factor of 2.0 via `PlayerFactory.createPlayer`, anchors it at tile `(30, 6)`, and guarantees a `CurrencyManagerComponent` is attached.
 5. **Initialize the map editor**: Immediately after the base is created, a `MapEditor` instance runs `generateEnemyPath()`, adding a path layer, key points, and snow exclusions to the terrain while populating `waypointList` for enemy AI.
 6. **Place static obstacles**: `registerBarrierAndSpawn` and `registerSnowTreeAndSpawn` spawn crystal barriers and snow trees at predefined coordinates and relay those coordinates to the `MapEditor` so they are treated as blocked tiles.
-7. **Drive waves and interactions**: When automatic waves are enabled, `startEnemyWave()` triggers after a two-second delay. `MapHighlighter`, `HeroPlacementComponent`, and `TowerUpgradeMenu` manage tower and hero placement as well as upgrades.
 
 ## Map Size and Coordinate System
 - **Tile size**: `TerrainFactory` fixes the map at 32×32 tiles with `tileWorldSize = 0.5`, so the playable area spans 16×16 world units.
 - **Origin**: The grid origin `(0,0)` sits at the bottom-left, matching LibGDX standards; `terrain.tileToWorldPosition()` multiplies grid coordinates by `tileWorldSize` in orthogonal mode.
 - **Boundary walls**: Four static walls with a thickness of 0.1 world units are generated automatically along the map edges to keep entities inside the play space.
+<img width="1000" height="1000" alt="修改图片风格" src="https://github.com/user-attachments/assets/18812ffb-a717-4351-9075-1ab0b8ab306f" />
+<img width="1000" height="1000" alt="homebase1" src="https://github.com/user-attachments/assets/b6da9416-6806-46b9-92f1-94c4b4b9f1f9" />
+
+
 
 ## Static Obstacle Layout
 - **Crystal barriers** (`ObstacleFactory.createBarrier`, using `images/crystal.png`):
@@ -42,8 +45,4 @@ Map1 is the default level showcased in the `MapSelectionDisplay` menu and maps d
 - Obstacles: `images/crystal.png` (crystal), `images/snowtree.png` (snow tree)
 - Audio: `sounds/BGM_03_mp3.mp3` as background music, `sounds/homebase_hit_sound.mp3` as the event sound effect
 
-## Extension and Debugging Tips
-- **Resize the map**: To expand Map1, update `MAP_SIZE` in `TerrainFactory` and adjust the `mmap` artwork plus obstacle coordinates accordingly.
-- **Modify the path**: Override `fixedPath` inside `MapEditor.generateEnemyPath()` or introduce procedural logic while keeping `keyWaypoints` ordered so AI components can follow the route.
-- **Customize obstacles**: Add or remove coordinates in `registerBarrierAndSpawn`/`registerSnowTreeAndSpawn`, or create new factories in `ObstacleFactory` for additional obstacle types.
-- **Diagnose placement issues**: Use the console messages from `MapEditor` (e.g., the "InvalidTiles" logs) or temporarily visualize the blocked regions through `MapHighlighter` to confirm placement rules.
+
