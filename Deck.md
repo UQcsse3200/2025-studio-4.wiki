@@ -10,6 +10,73 @@ Three main types of decks exist:
 
 The Deck System uses an **event-driven architecture** to update the UI when the player selects a card, keeping the display synchronized with underlying data.
 
+<html>
+<body>
+<hr>
+<h2>How It Works in Game</h2>
+<p>The <strong>Deck System</strong> is integrated into gameplay and the UI, allowing real-time inspection of towers, enemies, and currencies.</p>
+<h3>In-Game Interaction</h3>
+<ul>
+<li>
+<p>When the player <strong>clicks on a tower or enemy</strong> during gameplay, the corresponding <strong>deck information</strong> (stats, lore, image, etc.) appears on the <strong>right-hand panel</strong> of the screen.</p>
+</li>
+<li>
+<p>This helps players understand each unit’s strengths, weaknesses, and stats for better decision-making during battles.</p>
+</li>
+<li>
+<p>Clicking on <strong>empty areas of the map</strong> or <strong>UI background</strong> hides the currently displayed deck, returning the view to normal gameplay.</p>
+</li>
+</ul>
+<p>This creates a smooth and interactive connection between in-game entities and their underlying data.</p>
+<hr>
+
+<html>
+<body>
+
+<h2>Dynamic Deck Rendering (<code inline="">DeckDisplay</code>)</h2>
+<p>The <code inline="">DeckDisplay</code> dynamically renders the in-game UI from each deck’s <code inline="">Map&lt;StatType, String&gt;</code>.<br>
+It provides a flexible and data-driven way to display tower or enemy stats without hardcoding UI elements.</p>
+<p>When a tower or enemy is selected:</p>
+<ol>
+<li>
+<p><code inline="">DeckDisplay</code> retrieves the deck’s stat map via <code inline="">getStats()</code>.</p>
+</li>
+<li>
+<p>It <strong>loops through all entries</strong> in the map.</p>
+</li>
+<li>
+<p>For each entry, it creates the appropriate <strong>UI element</strong>:</p>
+<ul>
+<li>
+<p>An image for <code inline="">TEXTURE_PATH</code></p>
+</li>
+<li>
+<p>A large title label for <code inline="">NAME</code></p>
+</li>
+<li>
+<p>Icon and value labels for numeric stats (e.g., <code inline="">DAMAGE</code>, <code inline="">RANGE</code>, <code inline="">HEALTH</code>, <code inline="">SPEED</code>)</p>
+</li>
+</ul>
+</li>
+<li>
+<p>The UI layout <strong>adapts automatically</strong> when new <code inline="">StatType</code>s are added — no additional rendering code is needed.</p>
+</li>
+</ol>
+<p>This makes the system <strong>fully data-driven</strong>: whenever a new stat type is added to a deck or JSON config, it’s automatically displayed in the game’s UI.</p>
+<hr>
+<h3>Usage Summary</h3>
+
+Action | Result
+-- | --
+Click on a tower or enemy in-game | Displays its deck with name, image, and stats on the right panel
+Click on empty space | Hides the currently displayed deck
+Update an entity’s stats | Deck refreshes automatically
+Add new stat type in config | Instantly rendered by DeckDisplay through map-based rendering
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
 ---
 
 # Key Components
