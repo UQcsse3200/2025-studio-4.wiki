@@ -15,8 +15,8 @@ Map1 is the default level showcased in the `MapSelectionDisplay` menu and maps d
 - **Tile size**: `TerrainFactory` fixes the map at 32×32 tiles with `tileWorldSize = 0.5`, so the playable area spans 16×16 world units.
 - **Origin**: The grid origin `(0,0)` sits at the bottom-left, matching LibGDX standards; `terrain.tileToWorldPosition()` multiplies grid coordinates by `tileWorldSize` in orthogonal mode.
 - **Boundary walls**: Four static walls with a thickness of 0.1 world units are generated automatically along the map edges to keep entities inside the play space.
-<img width="800" height="800" alt="修改图片风格" src="https://github.com/user-attachments/assets/18812ffb-a717-4351-9075-1ab0b8ab306f" />
-<img width="800" height="800" alt="homebase1" src="https://github.com/user-attachments/assets/b6da9416-6806-46b9-92f1-94c4b4b9f1f9" />
+<img width="600" height="600" alt="修改图片风格" src="https://github.com/user-attachments/assets/18812ffb-a717-4351-9075-1ab0b8ab306f" />
+<img width="600" height="600" alt="homebase1" src="https://github.com/user-attachments/assets/b6da9416-6806-46b9-92f1-94c4b4b9f1f9" />
 
 
 
