@@ -37,3 +37,5 @@ Map2 is the second selectable level and is implemented by the `ForestGameArea2` 
 - Home base sprite: `images/homebase2.png`
 - Audio: `sounds/homebase_hit_sound.mp3` as the event sound effect
 
+# UML Diagram
+<img width="1002" height="1070" alt="image" src="https://github.com/user-attachments/assets/493b7edc-73b8-4f0a-ae52-0b7460676f42" />
