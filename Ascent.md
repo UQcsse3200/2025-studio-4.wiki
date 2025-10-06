@@ -16,6 +16,9 @@ Map2 is the second selectable level and is implemented by the `ForestGameArea2` 
 - **Tile size**: `TerrainFactory2` defines `MAP_SIZE = 39 × 39` with `tileWorldSize = 0.5`
 - **Origin**: Grid `(0, 0)` is the bottom-left tile. `terrain.tileToWorldPosition()` multiplies grid coordinates by `tileWorldSize` in orthogonal mode, matching LibGDX conventions.
 - **Boundary walls**: Four `ObstacleFactory.createWall` entities are auto-generated along the perimeter with a wall thickness of 0.1 world units to prevent entities from leaving the map.
+<img width="600" height="600" alt="mmap2" src="https://github.com/user-attachments/assets/d3645421-ce66-411e-9b5d-bedd946b28a2" />
+<img width="600" height="600" alt="homebase2" src="https://github.com/user-attachments/assets/6f1a2582-bcd7-4887-a3a1-9dc3cfe5944b" />
+
 
 ## Enemy Path and Waves
 - **Waypoint chains**: The primary chain runs `(5,0) → (5,10) → (10,10) → (15,14) → (15,25) → (5,25) → (5,32)`, while the extended branch adds `(28,6) → (33,12) → (33,21) → (28,27) → (18,27)` before rejoining at `(15,25)`. `MapEditor2` connects every adjacent pair with Bresenham-style straight lines, paints the resulting path layer, and leaves key points highlighted with `path_keypoint.png`.
