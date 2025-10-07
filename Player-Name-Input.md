@@ -8,6 +8,8 @@ The dialog follows the `SimpleUI` style, provides input validation, and supports
 ## User Story
 - As a player, I want to enter my name before the game starts so that my progress, scores, and leaderboard entries are associated with me.
 
+---
+
 ## UX Spec
 - **Entry point:** Automatically appears after the opening cutscene finishes (or from *Main Menu → New Game* in future).
 - **Component:** `NameInputDialog`
@@ -29,6 +31,8 @@ The dialog follows the `SimpleUI` style, provides input validation, and supports
   - Too long → “Name must be less than 20 characters”
   - Invalid characters → “Name can only contain letters, numbers, and spaces”
 
+---
+
 ## Behaviour / Flow
 1. Game finishes opening cutscene.  
 2. `OpeningCutsceneScreen` calls `showNameInputDialog()`.  
@@ -42,104 +46,25 @@ The dialog follows the `SimpleUI` style, provides input validation, and supports
    - The dialog closes and keeps the default name `"Player"`.
 6. Other systems (e.g., `LeaderboardService`) access the player name from `PlayerNameService`.
 
-## Dependencies
-- **UI Styling:** `SimpleUI` (fonts, button styles, drawables)
-- **Services:**
-  - `ServiceLocator` — global registration
-  - `PlayerNameService` — stores and retrieves player name
-- **Game Flow:**
-  - `OpeningCutsceneScreen` — shows the dialog after the cutscene
-  - `InMemoryLeaderboardService` — retrieves player name for leaderboard display
+---
 
-## Integration Example
-> ⚠️ **Do not use blocking or threaded input.**
->
-> The name dialog runs inside LibGDX's main render loop.  
-> Avoid using `Thread.sleep()` or creating parallel threads for delays or waiting for input.  
-> Instead, handle timing and state within the `update()` loop or callback events.
+## Implementation Details
 
-For example:
-```java
-@Override
-public void update() {
-    if (!dialogShown && cutsceneFinished) {
-        showNameInputDialog();
-        dialogShown = true;
-    }
-}
-
-### Example: Name Validation Logic
-
-The following code shows how the player's input is validated before saving:
+`NameInputDialog` is a subclass of LibGDX’s `Dialog` and is built using Scene2D UI components.  
+It uses a `TextField` for input, `Label` for error messages, and `TextButton`s for confirm/cancel actions.  
+The dialog automatically centers itself on the current stage and focuses the text field when shown.
 
 ```java
-private void confirmName() {
-    String name = nameField.getText().trim();
+public class NameInputDialog extends Dialog {
+  private TextField nameField;
+  private TextButton confirmButton;
+  private Label errorLabel;
+  private PlayerNameService playerNameService;
 
-    if (name.isEmpty()) {
-        showError("Please enter a name");
-        return;
-    }
-
-    if (name.length() < 2 || name.length() > 20) {
-        showError("Name must be 2–20 characters long");
-        return;
-    }
-
-    if (!name.matches("^[a-zA-Z0-9\\s]+$")) {
-        showError("Name can only contain letters, numbers, and spaces");
-        return;
-    }
-
-    playerNameService.setPlayerName(name);
-    logger.info("Player name confirmed: {}", name);
-    hide();
-}
-
-### OpeningCutsceneScreen
-```java
-private void showNameInputDialog() {
-  if (ServiceLocator.getPlayerNameService() == null) {
-    ServiceLocator.registerPlayerNameService(new PlayerNameService());
+  public NameInputDialog(String title, WindowStyle style, NameInputCallback callback) {
+      super(title, style);
+      this.playerNameService = ServiceLocator.getPlayerNameService();
+      this.callback = callback;
+      createContent();
   }
-
-  NameInputDialog dialog = new NameInputDialog(
-      "Player Name",
-      SimpleUI.windowStyle(),
-      new NameInputDialog.NameInputCallback() {
-        @Override
-        public void onNameConfirmed(String name) {
-          ServiceLocator.getPlayerNameService().setPlayerName(name);
-          logger.info("Player name confirmed: {}", name);
-          // Continue to next screen
-        }
-
-        @Override
-        public void onNameCancelled() {
-          logger.debug("Player name input cancelled");
-        }
-      });
-
-  dialog.show(stage);
-}
-### Example: Display NameInputDialog After Cutscene
-
-```java
-class NamePromptComponent extends Component {
-    private boolean shown = false;
-
-    @Override
-    public void update() {
-        if (!shown && cutsceneFinished()) {
-            new NameInputDialog("Player Name", SimpleUI.windowStyle(), name -> {
-                ServiceLocator.getPlayerNameService().setPlayerName(name);
-                System.out.println("Name saved: " + name);
-            }).show(ServiceLocator.getStage());
-            shown = true;
-        }
-    }
-
-    private boolean cutsceneFinished() {
-        return ServiceLocator.getTimeSource().getTime() > 5000L; // Example delay
-    }
 }
