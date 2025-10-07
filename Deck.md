@@ -230,7 +230,7 @@ StatTypes allow the Deck System to **standardize information** across different 
 
 # UML Diagram
 
-<img width="1038" height="799" alt="deck-uml" src="https://github.com/user-attachments/assets/a0aa4c05-8ca8-4965-ab0c-f78c09b7b27b" />
+<img width="1007" height="500" alt="deck-uml" src="https://github.com/user-attachments/assets/6e5be23a-3187-433d-bebc-2891c1d8cdf1" />
 
 * `DeckComponent`: Base class for all deck cards.
 * `TowerBookDeckComponent`, `EnemyBookDeckComponent`, `CurrencyBookDeckComponent`: Specialized deck types.
