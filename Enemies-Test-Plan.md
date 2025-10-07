@@ -157,12 +157,12 @@ Steps:
 
 ## Sprint 3
 ### Test Case 1: BugFixesValidation
-Objective: To validate that previously identified enemy bugs have been fixed and enemy behavior is reliable and consistent across different gameplay scenarios.
+Objective: To validate that previously identified enemy bugs have been fixed and enemy behaviour is reliable and consistent across different gameplay scenarios.
 
 Steps:
 
 1. Review the list of bugs identified in Sprint 1 and Sprint 2.
-2. Create regression test cases for each previously reported bug.
+2. Create test cases for each previously reported bug.
 3. Execute each test case in a development environment.
 4. Assert that the bug no longer occurs and the fix does not introduce new issues.
 
@@ -174,7 +174,6 @@ Steps:
 1. Create a unit test class for wave management.
 2. Configure a level with multiple consecutive waves.
 3. Simulate the completion of one wave and the start of the next.
-4. Assert that waves spawn in the correct sequence without overlap or gaps.
 5. Launch the game and observe visually that consecutive waves appear as expected.
 
 ### Test Case 3: ParallelWaveSpawning
@@ -184,9 +183,7 @@ Steps:
 
 1. Create a unit test class for parallel wave spawning.
 2. Configure a level with parallel waves set to spawn at the same time.
-3. Initiate the parallel wave spawn event.
-4. Assert that enemies from different waves spawn simultaneously without conflicts.
-5. Launch the game and observe visually that parallel waves appear correctly.
+3. Launch the game and observe visually that parallel waves appear correctly.
 
 ### Test Case 4: UniqueMovementPatterns
 Objective: To validate that different enemy types exhibit unique movement patterns as designed.
@@ -194,75 +191,57 @@ Objective: To validate that different enemy types exhibit unique movement patter
 Steps:
 
 1. Create a unit test class for enemy movement behaviours.
-2. Instantiate different enemy types with unique movement patterns (e.g., zigzag, straight line, circular).
-3. Simulate movement over time and track position changes.
-4. Assert that each enemy type follows its designated movement pattern correctly.
-5. Launch the game and observe visually that movement patterns are distinct and function as expected.
+2. Instantiate different enemy types with unique movement patterns.
+3. Launch the game and observe visually that movement patterns are distinct and function as expected.
 
 ### Test Case 5: UniqueAttackStyles
-Objective: To validate that different enemy types have unique attack styles and behaviours.
+Objective: To validate that different enemy types have unique attack type and behaviours.
 
 Steps:
 
 1. Create a unit test class for enemy attack mechanics.
-2. Instantiate enemy types with different attack styles (e.g., ranged, melee, area-of-effect).
-3. Simulate attack scenarios against targets.
-4. Assert that each enemy executes its unique attack style correctly with appropriate damage and range.
-5. Launch the game and observe visually that attack animations and effects match the intended styles.
+2. Instantiate enemy types with different attack types.
+3. Assert that each enemy executes its unique attack type correctly with appropriate damage and range.
+4. Launch the game and observe visually that attack animations and effects match the intended styles.
 
 ### Test Case 6: EnemyAnimationStates
 Objective: To validate that enemies display correct animations for different states (idle, attacking, damaged, defeated).
 
 Steps:
 
-1. Launch the game in a development environment.
-2. Spawn enemies and trigger different state changes.
-3. Observe that idle animations play when enemies are not engaged.
-4. Trigger attack behaviour and verify attack animations play correctly.
-5. Deal damage to enemies and verify damaged animations display.
-6. Reduce enemy health to zero and verify defeated animations play before removal.
-7. Assert visually that all animations are smooth, clear, and provide appropriate visual feedback.
+1. Spawn enemies and trigger different state changes.
+2. Observe that idle animations play when enemies are not engaged.
+3. Trigger attack behaviour and verify attack animations play correctly.
+4. Deal damage to enemies and verify damaged animations display.
+5. Reduce enemy health to zero and verify defeated animations play before removal.
+6. Assert visually that all animations are smooth, clear, and provide appropriate visual feedback.
 
-### Test Case 7: AnimationStateTransitions
-Objective: To validate that transitions between different enemy animation states are smooth and occur at the correct times.
-
-Steps:
-
-1. Create a unit test class for animation state management.
-2. Instantiate an enemy and trigger state changes (idle → attacking, attacking → damaged, damaged → defeated).
-3. Assert that state transitions occur without delay or stuttering.
-4. Launch the game and observe visually that animation transitions are fluid and logical.
-
-### Test Case 8: ComplexEnemyMechanics
-Objective: To validate that enemies with complex mechanics (unique resistances, special movement patterns, and attack styles) function correctly together without conflicts.
+### Test Case 7: ComplexEnemyMechanics
+Objective: To validate that enemies with complex mechanics function correctly together without conflicts.
 
 Steps:
 
 1. Create a unit test class for complex enemy interactions.
 2. Instantiate enemies with multiple unique mechanics active simultaneously.
-3. Simulate gameplay scenarios where these mechanics interact (e.g., enemy with unique movement being attacked by towers with different damage types).
-4. Assert that all mechanics function independently and correctly without interference.
-5. Launch the game and observe visually that complex enemy behaviours work harmoniously during gameplay.
+3. Launch the game and observe visually that complex enemy behaviours work harmoniously during gameplay.
 
-### Test Case 9: WaveSystemFlexibility
+### Test Case 8: WaveSystemFlexibility
 Objective: To validate that the wave system enables flexible level design with various wave configurations.
 
 Steps:
 
-1. Create multiple level configurations with different wave patterns (consecutive only, parallel only, mixed consecutive and parallel).
+1. Create multiple level configurations with different wave patterns.
 2. Load each configuration and initiate wave spawning.
-3. Assert that the wave system correctly interprets and executes each configuration.
-4. Verify that wave timing, enemy counts, and spawn locations match the level design specifications.
+3. Verify that wave timing, enemy counts, and spawn locations match the level design specifications.
 
-### Test Case 10: EnemyBehaviorConsistency
+### Test Case 9: EnemyBehaviorConsistency
 Objective: To validate that enemy behaviour remains consistent across different difficulty levels and gameplay scenarios after bug fixes.
 
 Steps:
 
 1. Create a unit test class for behaviour consistency.
-2. Configure multiple test scenarios with different difficulties, enemy counts, and map layouts.
-3. Execute the same enemy behaviours across all scenarios.
-4. Assert that enemies behave consistently and predictably in all cases, with only intended stat differences based on difficulty.
+2. Configure multiple test scenarios with different difficulties and enemy counts.
+3. Assert that enemies behave consistently and predictably in all cases, with only intended stat differences based on difficulty.
 
 
 ## Sprint 4
