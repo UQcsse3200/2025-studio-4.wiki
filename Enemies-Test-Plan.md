@@ -308,6 +308,7 @@ See the gif below for point/score functionality when playing the game. Points ar
 ![Untitled](https://github.com/user-attachments/assets/ff05982b-4009-4343-b37b-87e23987597b)
 
 ### Sprint 3
-See below the fixed textures for the boss enemy and the base enemies with animations: 
+See below the fixed texture for the boss enemy such that it is not a "black box" and the base enemies no longer suffering from overlapping textures: 
+  
 <img width="750" height="451" alt="Screenshot 2025-10-07 at 14 56 25" src="https://github.com/user-attachments/assets/e30dc0cb-c27d-4784-b100-e7972e160d2b" />
 
