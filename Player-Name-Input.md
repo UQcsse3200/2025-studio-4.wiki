@@ -1,146 +1,302 @@
-# Player Name Input
-
-
-## Overview
-A modal dialog for capturing the player's display name before starting a new game.  
-This system integrates with `PlayerNameService` via the `ServiceLocator` and is used across the game for displaying player names in leaderboards and other UI elements.  
-The dialog follows the `SimpleUI` style, provides input validation, and supports keyboard shortcuts (`Enter` to confirm).
+# Player Name Input (Component Version)
 
 ---
 
-## User Story
-- As a player, I want to enter my name before the game starts so that my progress, scores, and leaderboard entries are associated with me.
+##  Overview
+A **UIComponent-based player name input screen**, shown in the **Main Menu** before starting the game.  
+It replaces the old `PlayerNameInputDialog` and provides a cleaner ECS-style integration with automatic service registration and event triggering.
 
 ---
 
-## UX Spec
-- **Entry point:** Automatically appears after the opening cutscene finishes (or from *Main Menu → New Game* in future).
-- **Component:** `NameInputDialog`
-- **Layout:**
-  - Title: “Enter Your Name”
-  - TextField (placeholder: “Enter your name…”, max length 20)
-  - Buttons: `Confirm` (primary), `Cancel` (secondary)
-  - Inline error label in red under the text field
-- **Keyboard:**
-  - `Enter`: confirm name
-  - Auto-focus on the TextField when dialog is shown
-- **Validation:**
-  - Name cannot be empty
-  - Length: 2–20 characters
-  - Only letters, numbers, and spaces are allowed (`^[a-zA-Z0-9\\s]+$`)
-- **Error States:**
-  - Empty → “Please enter a name”
-  - Too short → “Name must be at least 2 characters”
-  - Too long → “Name must be less than 20 characters”
-  - Invalid characters → “Name can only contain letters, numbers, and spaces”
+##  User Story
+> As a player, I want to enter my name before starting the game  
+> so that my score and leaderboard entries are associated with me.
 
 ---
 
-## Behaviour / Flow
-1. Game finishes opening cutscene.  
-2. `OpeningCutsceneScreen` calls `showNameInputDialog()`.  
-3. `NameInputDialog` is shown:
-   - Player types in name.
-   - Input is validated in real time when pressing **Enter** or clicking **Confirm**.
-4. On confirmation:
-   - The name is saved in `PlayerNameService` via `ServiceLocator`.
-   - The dialog closes and the game continues.
-5. On cancel:
-   - The dialog closes and keeps the default name `"Player"`.
-6. Other systems (e.g., `LeaderboardService`) access the player name from `PlayerNameService`.
+##  Design Summary
+
+| Aspect | Description |
+|--------|--------------|
+| **Component** | `PlayerNameInputComponent` |
+| **Type** | `UIComponent` (attached to MainMenu entity) |
+| **Purpose** | Capture player’s display name, register `PlayerNameService`, and notify game start |
+| **Replacement** | Replaces `PlayerNameInputDialog` (Dialog-based old UI) |
+| **Style** | Uses `flat-earth-ui.json` skin |
+| **Flow** | Display → Input name → Save → Trigger `"playerNameConfirmed"` |
 
 ---
 
-## Implementation Details
+##  UI Layout Spec
 
-`NameInputDialog` is a subclass of LibGDX’s `Dialog` and is built using Scene2D UI components.  
-It uses a `TextField` for input, `Label` for error messages, and `TextButton`s for confirm/cancel actions.  
-The dialog automatically centers itself on the current stage and focuses the text field when shown.
+| Element | Description |
+|----------|--------------|
+| **Title** | “Enter Your Name” (white, title style) |
+| **Instruction** | “Please enter your name for the leaderboard” (light gray) |
+| **Input Field** | `TextField`, placeholder `"Your Name"`, max 20 chars |
+| **Button** | `"Start Game"` — confirms input |
+| **Default Name** | `"Player"` if field left empty |
+| **Keyboard Focus** | Auto-focus on `nameField` when shown |
+| **Error Handling** | Simplified — only replaces empty input with default name |
+
+---
+
+##  Behaviour / Flow
+
+1. The Main Menu screen initializes the `PlayerNameInputComponent`.
+2. Component checks if `PlayerNameService` exists — if not, registers `PlayerNameServiceImpl`.
+3. Displays name input UI (title, instruction, text field, and button).
+4. When player clicks **Start Game**:
+   - Reads and trims input text.
+   - If empty → sets name to `"Player"`.
+   - Saves it via `PlayerNameService.setPlayerName(name)`.
+   - Triggers ECS event `"playerNameConfirmed"`.
+5. Main Menu (or Game Controller) listens for this event to transition into the game.
+
+---
+
+##  Example: Core Logic
 
 ```java
-public class NameInputDialog extends Dialog {
-  private TextField nameField;
-  private TextButton confirmButton;
-  private Label errorLabel;
-  private PlayerNameService playerNameService;
+private void handleNameConfirm() {
+    String playerName = nameField.getText().trim();
 
-  public NameInputDialog(String title, WindowStyle style, NameInputCallback callback) {
-      super(title, style);
-      this.playerNameService = ServiceLocator.getPlayerNameService();
-      this.callback = callback;
-      createContent();
-  }
+    if (playerName.isEmpty()) {
+        playerName = "Player";
+        logger.info("No name entered, using default: {}", playerName);
+    }
+
+    ServiceLocator.getPlayerNameService().setPlayerName(playerName);
+    logger.info("Player name set to: {}", playerName);
+
+    // Notify the game logic that player name has been confirmed
+    entity.getEvents().trigger("playerNameConfirmed", playerName);
 }
 ```
 
+---
 
-## Example: Validation Logic
-
-Below is the validation and confirmation logic in `confirmName()`.
+##  Example: Service Registration
 
 ```java
-private void confirmName() {
-    String name = nameField.getText().trim();
-
-    if (name.isEmpty()) {
-        showError("Please enter a name");
-        return;
-    }
-
-    if (name.length() < 2) {
-        showError("Name must be at least 2 characters");
-        return;
-    }
-
-    if (name.length() > 20) {
-        showError("Name must be less than 20 characters");
-        return;
-    }
-
-    if (!name.matches("^[a-zA-Z0-9\\s]+$")) {
-        showError("Name can only contain letters, numbers, and spaces");
-        return;
-    }
-
-    // Input valid — save and close
-    playerNameService.setPlayerName(name);
-    logger.info("Player name confirmed: {}", name);
-    hide();
-
-    if (callback != null) {
-        callback.onNameConfirmed(name);
-    }
+if (ServiceLocator.getPlayerNameService() == null) {
+    ServiceLocator.registerPlayerNameService(new PlayerNameServiceImpl());
 }
 ```
 
-## Example: ECS Integration
+> Ensures the service exists globally before the component starts.  
+> Prevents `NullPointerException` when other systems access the player name.
 
-⚠️ Avoid using threads or sleep delays to control when to show the dialog.
-Instead, use ECS-style updates to track timing and trigger the dialog once a condition is met.
-Key Idea:
-Use update() to check conditions per frame.
-This avoids blocking the main thread and keeps the game responsive.
+---
+
+##  Example: UI Structure
+
 ```java
-class NamePromptComponent extends Component {
-    private boolean shown = false;
+table = new Table();
+table.setFillParent(true);
 
-    @Override
-    public void update() {
-        if (!shown && cutsceneFinished()) {
-            new NameInputDialog(
-                "Player Name",
-                SimpleUI.windowStyle(),
-                name -> {
-                    ServiceLocator.getPlayerNameService().setPlayerName(name);
-                    logger.info("Name saved: {}", name);
-                }
-            ).show(ServiceLocator.getStage());
-            shown = true;
-        }
+table.add(titleLabel).padBottom(20).row();
+table.add(instructionLabel).padBottom(15).row();
+table.add(nameField).width(300).height(40).padBottom(20).row();
+table.add(confirmButton).width(200).height(50);
+```
+
+> Uses LibGDX `Table` layout to center and align UI elements vertically.
+
+---
+
+## 🧭 Integration Example (MainMenuScreen)
+
+```java
+entity.getEvents().addListener("playerNameConfirmed", (String name) -> {
+    logger.info("Starting game with player: {}", name);
+    screenManager.pushScreen("game", "fade");
+});
+```
+
+> Listens for `"playerNameConfirmed"` and transitions into the main game scene.
+
+---
+
+##  Comparison with Old Dialog Version
+
+| Aspect | Old `PlayerNameInputDialog` | New `PlayerNameInputComponent` |
+|--------|-----------------------------|--------------------------------|
+| **Type** | Dialog (popup window) | UIComponent (ECS-driven) |
+| **Trigger** | Shown by code (`new Dialog().show()`) | Added to main menu entity |
+| **Input Validation** | Full (error label, red border) | Simplified (default name fallback) |
+| **Service Handling** | Assumes service exists | Registers `PlayerNameServiceImpl` if missing |
+| **Integration** | Callback-based | ECS event system |
+| **Style** | `SimpleUI.windowStyle()` | `flat-earth-ui.json` |
+| **Use Case** | Any scene / popup | Main menu scene only |
+
+---
+
+## 🧭 Developer Notes
+
+- Keep the **Dialog version** only if you plan to support **renaming** or **editing name** during gameplay.
+- For startup flow, always prefer `PlayerNameInputComponent` — it integrates cleanly with ECS.
+- Ensure `PlayerNameServiceImpl` is registered before leaderboard or score logic runs.
+- Component can be shown/hidden via:
+  ```java
+  component.show();
+  component.hide();
+  ```
+
+---
+
+##  Summary
+
+This component provides a **clean, ECS-friendly player name entry** integrated into the main menu.  
+It simplifies setup, ensures service availability, and standardizes how the player name is stored and broadcast to the rest of the game.
+#  Player Name Input (Component Version)
+
+---
+
+##  Overview
+A **UIComponent-based player name input screen**, shown in the **Main Menu** before starting the game.  
+It replaces the old `PlayerNameInputDialog` and provides a cleaner ECS-style integration with automatic service registration and event triggering.
+
+---
+
+##  User Story
+> As a player, I want to enter my name before starting the game  
+> so that my score and leaderboard entries are associated with me.
+
+---
+
+##  Design Summary
+
+| Aspect | Description |
+|--------|--------------|
+| **Component** | `PlayerNameInputComponent` |
+| **Type** | `UIComponent` (attached to MainMenu entity) |
+| **Purpose** | Capture player’s display name, register `PlayerNameService`, and notify game start |
+| **Replacement** | Replaces `PlayerNameInputDialog` (Dialog-based old UI) |
+| **Style** | Uses `flat-earth-ui.json` skin |
+| **Flow** | Display → Input name → Save → Trigger `"playerNameConfirmed"` |
+
+---
+
+##  UI Layout Spec
+
+| Element | Description |
+|----------|--------------|
+| **Title** | “Enter Your Name” (white, title style) |
+| **Instruction** | “Please enter your name for the leaderboard” (light gray) |
+| **Input Field** | `TextField`, placeholder `"Your Name"`, max 20 chars |
+| **Button** | `"Start Game"` — confirms input |
+| **Default Name** | `"Player"` if field left empty |
+| **Keyboard Focus** | Auto-focus on `nameField` when shown |
+| **Error Handling** | Simplified — only replaces empty input with default name |
+
+---
+
+##  Behaviour / Flow
+
+1. The Main Menu screen initializes the `PlayerNameInputComponent`.
+2. Component checks if `PlayerNameService` exists — if not, registers `PlayerNameServiceImpl`.
+3. Displays name input UI (title, instruction, text field, and button).
+4. When player clicks **Start Game**:
+   - Reads and trims input text.
+   - If empty → sets name to `"Player"`.
+   - Saves it via `PlayerNameService.setPlayerName(name)`.
+   - Triggers ECS event `"playerNameConfirmed"`.
+5. Main Menu (or Game Controller) listens for this event to transition into the game.
+
+---
+
+##  Example: Core Logic
+
+```java
+private void handleNameConfirm() {
+    String playerName = nameField.getText().trim();
+
+    if (playerName.isEmpty()) {
+        playerName = "Player";
+        logger.info("No name entered, using default: {}", playerName);
     }
 
-    private boolean cutsceneFinished() {
-        return ServiceLocator.getTimeSource().getTime() > 5000L; // Example condition
-    }
+    ServiceLocator.getPlayerNameService().setPlayerName(playerName);
+    logger.info("Player name set to: {}", playerName);
+
+    // Notify the game logic that player name has been confirmed
+    entity.getEvents().trigger("playerNameConfirmed", playerName);
 }
 ```
+
+---
+
+## Example: Service Registration
+
+```java
+if (ServiceLocator.getPlayerNameService() == null) {
+    ServiceLocator.registerPlayerNameService(new PlayerNameServiceImpl());
+}
+```
+
+> Ensures the service exists globally before the component starts.  
+> Prevents `NullPointerException` when other systems access the player name.
+
+---
+
+## Example: UI Structure
+
+```java
+table = new Table();
+table.setFillParent(true);
+
+table.add(titleLabel).padBottom(20).row();
+table.add(instructionLabel).padBottom(15).row();
+table.add(nameField).width(300).height(40).padBottom(20).row();
+table.add(confirmButton).width(200).height(50);
+```
+
+> Uses LibGDX `Table` layout to center and align UI elements vertically.
+
+---
+
+##  Integration Example (MainMenuScreen)
+
+```java
+entity.getEvents().addListener("playerNameConfirmed", (String name) -> {
+    logger.info("Starting game with player: {}", name);
+    screenManager.pushScreen("game", "fade");
+});
+```
+
+> Listens for `"playerNameConfirmed"` and transitions into the main game scene.
+
+---
+
+##  Comparison with Old Dialog Version
+
+| Aspect | Old `PlayerNameInputDialog` | New `PlayerNameInputComponent` |
+|--------|-----------------------------|--------------------------------|
+| **Type** | Dialog (popup window) | UIComponent (ECS-driven) |
+| **Trigger** | Shown by code (`new Dialog().show()`) | Added to main menu entity |
+| **Input Validation** | Full (error label, red border) | Simplified (default name fallback) |
+| **Service Handling** | Assumes service exists | Registers `PlayerNameServiceImpl` if missing |
+| **Integration** | Callback-based | ECS event system |
+| **Style** | `SimpleUI.windowStyle()` | `flat-earth-ui.json` |
+| **Use Case** | Any scene / popup | Main menu scene only |
+
+---
+
+##  Developer Notes
+
+- Keep the **Dialog version** only if you plan to support **renaming** or **editing name** during gameplay.
+- For startup flow, always prefer `PlayerNameInputComponent` — it integrates cleanly with ECS.
+- Ensure `PlayerNameServiceImpl` is registered before leaderboard or score logic runs.
+- Component can be shown/hidden via:
+  ```java
+  component.show();
+  component.hide();
+  ```
+
+---
+
+##  Summary
+
+This component provides a **clean, ECS-friendly player name entry** integrated into the main menu.  
+It simplifies setup, ensures service availability, and standardizes how the player name is stored and broadcast to the rest of the game.
