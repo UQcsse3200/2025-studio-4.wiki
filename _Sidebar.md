@@ -59,8 +59,8 @@
 
 <details>
   <summary>Ranking</summary>
-   [Game Over & Leaderboard Integration]
- 
+   [Game Over](Game-Over)
+ </details>
 
 [Concurrency & Threading](Concurrency-&-Threading)
 
