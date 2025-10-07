@@ -161,6 +161,8 @@ Developers can simply call this method when developing new maps, ensuring to spe
 
 <img width="143" height="199" alt="image" src="https://github.com/user-attachments/assets/2650bc15-e0c9-4374-b559-7fd672f8b04b" />
 
+To create waves, developers simply need to set a rule similar to how the win condition is set that will trigger the next wave of enemies to spawn once the current wave has been defeated. Varying rest periods can be implemented in as the map designer desires. For parallel waves, the logic needs to be repeated and a separate spawn point specified with its relative coordinates.
+
 ### Modify Enemies
 All enemy types are developed from a base enemy class, for any class wide changes to how enemies work, this is where they should be made:
 
