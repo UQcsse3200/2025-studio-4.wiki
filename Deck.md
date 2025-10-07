@@ -234,4 +234,4 @@ StatTypes allow the Deck System to **standardize information** across different 
 
 * `DeckComponent`: Base class for all deck cards.
 * `TowerBookDeckComponent`, `EnemyBookDeckComponent`, `CurrencyBookDeckComponent`: Specialized deck types.
-* `BookDisplay`: Renders all deck cards and manages UI interactions.
+* `DeckDisplay`: Renders all deck cards and manages UI interactions.
