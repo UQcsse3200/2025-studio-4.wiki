@@ -52,6 +52,49 @@ The dialog follows the `SimpleUI` style, provides input validation, and supports
   - `InMemoryLeaderboardService` — retrieves player name for leaderboard display
 
 ## Integration Example
+> ⚠️ **Do not use blocking or threaded input.**
+>
+> The name dialog runs inside LibGDX's main render loop.  
+> Avoid using `Thread.sleep()` or creating parallel threads for delays or waiting for input.  
+> Instead, handle timing and state within the `update()` loop or callback events.
+
+For example:
+```java
+@Override
+public void update() {
+    if (!dialogShown && cutsceneFinished) {
+        showNameInputDialog();
+        dialogShown = true;
+    }
+}
+
+### Example: Name Validation Logic
+
+The following code shows how the player's input is validated before saving:
+
+```java
+private void confirmName() {
+    String name = nameField.getText().trim();
+
+    if (name.isEmpty()) {
+        showError("Please enter a name");
+        return;
+    }
+
+    if (name.length() < 2 || name.length() > 20) {
+        showError("Name must be 2–20 characters long");
+        return;
+    }
+
+    if (!name.matches("^[a-zA-Z0-9\\s]+$")) {
+        showError("Name can only contain letters, numbers, and spaces");
+        return;
+    }
+
+    playerNameService.setPlayerName(name);
+    logger.info("Player name confirmed: {}", name);
+    hide();
+}
 
 ### OpeningCutsceneScreen
 ```java
@@ -78,4 +121,25 @@ private void showNameInputDialog() {
       });
 
   dialog.show(stage);
+}
+### Example: Display NameInputDialog After Cutscene
+
+```java
+class NamePromptComponent extends Component {
+    private boolean shown = false;
+
+    @Override
+    public void update() {
+        if (!shown && cutsceneFinished()) {
+            new NameInputDialog("Player Name", SimpleUI.windowStyle(), name -> {
+                ServiceLocator.getPlayerNameService().setPlayerName(name);
+                System.out.println("Name saved: " + name);
+            }).show(ServiceLocator.getStage());
+            shown = true;
+        }
+    }
+
+    private boolean cutsceneFinished() {
+        return ServiceLocator.getTimeSource().getTime() > 5000L; // Example delay
+    }
 }
