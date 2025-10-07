@@ -245,6 +245,8 @@ Steps:
 
 
 ## Sprint 4
+The test plan for sprint 4 is subject to consultation with all development teams in the sprint review meeting post sprint 3. Therefore, the sprint 4 test plan is left blank, but will likely consist of tests that determine the user friendliness and refinement of the current product.
+
 ### Test Case 1:
 Objective:
 
