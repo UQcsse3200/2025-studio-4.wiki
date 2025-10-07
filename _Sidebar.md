@@ -59,8 +59,12 @@
 
 <details>
   <summary>Ranking</summary>
-   [Game Over](Game-Over)
- </details>
+
+  [Player Name Input](Player-Name-Input)  
+  [Game Over](Game-Over)
+
+</details>
+
 
 [Concurrency & Threading](Concurrency-&-Threading)
 
