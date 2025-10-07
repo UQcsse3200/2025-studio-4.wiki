@@ -1,9 +1,18 @@
 # Player Name Input
 
+> **Owner:** Team 7 (Ranking & Player System)  
+> **Status:** Completed / Integrated  
+> **Last Updated:** October 2025  
+> **Linked PR:** #342 — Added `PlayerNameService` and `NameInputDialog`
+
+---
+
 ## Overview
 A modal dialog for capturing the player's display name before starting a new game.  
 This system integrates with `PlayerNameService` via the `ServiceLocator` and is used across the game for displaying player names in leaderboards and other UI elements.  
 The dialog follows the `SimpleUI` style, provides input validation, and supports keyboard shortcuts (`Enter` to confirm).
+
+---
 
 ## User Story
 - As a player, I want to enter my name before the game starts so that my progress, scores, and leaderboard entries are associated with me.
