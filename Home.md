@@ -54,7 +54,7 @@ You can use the navigation bar on the right to find the page you're looking for.
     </details>
 
   * [Map Selection Screen](Map-Selection-Screen)
-* [Ranking System]
+* Ranking System
   * [[Player Name Input]]
   * [[Player Name Input Test]]
   * [[Game Over]]
