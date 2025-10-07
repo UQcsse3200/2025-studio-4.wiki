@@ -1,6 +1,6 @@
 # Description
 
-The **Deck System** introduces a flexible way to display and manage detailed information about towers, enemies, and currencies within the game. It leverages ECS-based design, with components representing individual cards (`DeckComponent` subclasses), display rendering (`BookDisplay`, `DeckDisplay`), and interactive UI logic. Each deck presents information such as stats, lore, images, and resource costs in a structured and visually consistent way.
+The **Deck System** introduces a flexible way to display and manage detailed information about towers, enemies, and currencies within the game. It leverages ECS-based design, with components representing individual cards (`DeckComponent` subclasses), display rendering (`DeckDisplay`), and interactive UI logic. Each deck presents information such as stats, lore, images, and resource costs in a structured and visually consistent way.
 
 Three main types of decks exist:
 
