@@ -1,11 +1,5 @@
 # Player Name Input
 
-> **Owner:** Team 7 (Ranking & Player System)  
-> **Status:** Completed / Integrated  
-> **Last Updated:** October 2025  
-> **Linked PR:** #342 — Added `PlayerNameService` and `NameInputDialog`
-
----
 
 ## Overview
 A modal dialog for capturing the player's display name before starting a new game.  
@@ -77,3 +71,76 @@ public class NameInputDialog extends Dialog {
       createContent();
   }
 }
+```
+
+
+## Example: Validation Logic
+
+Below is the validation and confirmation logic in `confirmName()`.
+
+```java
+private void confirmName() {
+    String name = nameField.getText().trim();
+
+    if (name.isEmpty()) {
+        showError("Please enter a name");
+        return;
+    }
+
+    if (name.length() < 2) {
+        showError("Name must be at least 2 characters");
+        return;
+    }
+
+    if (name.length() > 20) {
+        showError("Name must be less than 20 characters");
+        return;
+    }
+
+    if (!name.matches("^[a-zA-Z0-9\\s]+$")) {
+        showError("Name can only contain letters, numbers, and spaces");
+        return;
+    }
+
+    // Input valid — save and close
+    playerNameService.setPlayerName(name);
+    logger.info("Player name confirmed: {}", name);
+    hide();
+
+    if (callback != null) {
+        callback.onNameConfirmed(name);
+    }
+}
+```
+
+## Example: ECS Integration
+
+⚠️ Avoid using threads or sleep delays to control when to show the dialog.
+Instead, use ECS-style updates to track timing and trigger the dialog once a condition is met.
+Key Idea:
+Use update() to check conditions per frame.
+This avoids blocking the main thread and keeps the game responsive.
+```java
+class NamePromptComponent extends Component {
+    private boolean shown = false;
+
+    @Override
+    public void update() {
+        if (!shown && cutsceneFinished()) {
+            new NameInputDialog(
+                "Player Name",
+                SimpleUI.windowStyle(),
+                name -> {
+                    ServiceLocator.getPlayerNameService().setPlayerName(name);
+                    logger.info("Name saved: {}", name);
+                }
+            ).show(ServiceLocator.getStage());
+            shown = true;
+        }
+    }
+
+    private boolean cutsceneFinished() {
+        return ServiceLocator.getTimeSource().getTime() > 5000L; // Example condition
+    }
+}
+```
