@@ -156,3 +156,7 @@ The following short video demonstrates the integrated **Name System**, **Player 
 4. Pagination and refresh interactions are shown in real time.  
 5. Smooth UI transitions between menu → leaderboard → close.  
 
+
+
+https://github.com/user-attachments/assets/4df4b664-e89d-41eb-8aea-11ac49694a87
+
