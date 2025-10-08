@@ -17,6 +17,10 @@ This test plan covers the core tower features for the tower defense game. Testin
   - Ghost tower is removed after placement.
 
 
+https://github.com/user-attachments/assets/793ab918-b09a-48ee-b170-8d28cc0cac8c
+
+
+
 ### 1.2 Tower Validity Checks
 - **Objective:** Ensure towers cannot be placed on invalid tiles or overlapping other towers. 
 - **Test Method:**  
@@ -25,6 +29,9 @@ This test plan covers the core tower features for the tower defense game. Testin
 - **Expected Outcome:** 
   - Placement is rejected if on path or overlapping
   - placementActive remains true, and ghost tower remains for repositioning.
+
+https://github.com/user-attachments/assets/f1eaaca1-c3d1-40fc-8e08-a393cf5eb4c9
+
 
 
 ### 1.3 Tower Currency Check
@@ -35,6 +42,9 @@ This test plan covers the core tower features for the tower defense game. Testin
 - **Expected Outcome:**
   - Tower is not placed
   - Player currency remains unchanged
+
+https://github.com/user-attachments/assets/c99b4ad3-51dc-498c-9fda-ffdc24df7dc5
+
 
 
 ### 1.4 Tower Attack Functionality
