@@ -101,7 +101,6 @@ Speed-based waypoints enable fine-grained pacing and difficulty tuning by **slow
 * Crowd control design (slows, choke points) ineffective.
 * Timing-critical defenses (e.g., projectile cadence) misaligned.
 
-*image*
 
 **After (Validated):**
 
@@ -109,7 +108,6 @@ Speed-based waypoints enable fine-grained pacing and difficulty tuning by **slow
 * Speed reverts when leaving the zone (handled by the absence of `SpeedWaypointComponent`).
 * Encounter pacing matches design expectations.
 
-*image*
 
 ## Root Cause (When This Breaks)
 
