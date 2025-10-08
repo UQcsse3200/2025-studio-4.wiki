@@ -10,6 +10,15 @@ The provided game contains support for user settings, which are accessible throu
 - SoundEffect sliders
 - UI Scaling for UI components
 
+## Usage Guidelines
+For Players : 
+- Adjust Music Volume slider to control background music level.
+- Adjust Sound Volume slider to control sound effects level.
+- Adjust UI components scaling using the Ui slider
+- Increase or decrease FPS
+- Changes apply immediately - no need to restart the game.
+- Settings are automatically saved and restored next time you play.
+
 ## Common Questions
 **I changed my resolution and now I can't see the game! How do I get back?**
 
