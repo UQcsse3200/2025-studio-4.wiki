@@ -61,8 +61,6 @@ In multi-lane tower defense layouts, a reliable second enemy lane is essential f
 
 # EnemySpeedWaypointTestVIS — Speed Waypoint Slowdown Verification
 
-*lutianyi edited this page · 1 revision*
-
 ## Overview
 
 Speed-based waypoints enable fine-grained pacing and difficulty tuning by **slowing enemies within localized zones**. This visual test validates that a **Grunt** entering a `SpeedWaypointComponent` zone correctly **reduces movement speed** and that the waypoint’s speed modifier integrates with the enemy’s `WaypointComponent`.
