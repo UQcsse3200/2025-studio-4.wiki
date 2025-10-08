@@ -124,6 +124,23 @@ Lore: The works of a mad scientist gone crazy by AI, the concept of the Divider 
 <img width="85" height="80" alt="output-onlinepngtools" src="https://github.com/user-attachments/assets/0eb5521b-7836-4c85-8fdb-8d5af0d3be03" />
 <img width="85" height="80" alt="output-onlinepngtools" src="https://github.com/user-attachments/assets/0eb5521b-7836-4c85-8fdb-8d5af0d3be03" />
 
+### Speeder Enemy
+
+The Speeder is a boss-tier assault unit that begins sluggish but builds unstoppable momentum over time. Its acceleration is gradual, but once it gains speed, few defences can react fast enough to stop it. Early in its approach, it’s vulnerable — but if ignored, it becomes a deadly force capable of overwhelming even fortified bases.
+* Health: Very High
+* Damage: Very High
+* Speed: Starts Very Slow → Accelerates to Very Fast
+* Special Traits: Gradual acceleration; becomes harder to target or slow down once at top speed.
+* Tactical Role: Endurance boss — tests players’ ability to neutralize threats before they gain momentum. Prioritize burst or slowing effects early to prevent a devastating charge.
+
+Lore: Engineered from experimental hover technology, Speeders are remnants of high-speed transport drones corrupted by rogue AI warlords. Their propulsion cores hum with unstable plasma, growing hotter and faster as they move. Many defenders have learned the hard way — what starts as a lumbering hulk can end as a blinding missile of destruction.
+* Currency: Very High
+* Points: Very High
+* Weakness: Early-phase attacks, slowing or freezing effects, high burst damage before acceleration.
+* Resistance: Sustained damage over time, weak crowd control once fully accelerated.
+
+**texture is pending**
+
 ***
 
 ## Advanced Enemy Strategies
