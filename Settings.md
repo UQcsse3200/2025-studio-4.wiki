@@ -25,6 +25,6 @@ The purpose of the settings menu is to let you adjust your graphics to keep the 
 - Difficulty Options
 - Language Settings
 - Audio (Music and Game sound effect) sliders
-
+- Speed up and slow down the gameplay using the UI settings, this will allow players to choose their pace of play.
 
 
