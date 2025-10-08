@@ -126,5 +126,7 @@ With `SpeedWaypointComponent(0.5f)` present, the grunt’s `WaypointComponent` r
 * `MapEditor2Test.generateEnemyPath_createsSecondPath`
 * `EnemySpeedWaypointTest.gruntEnemySlowsDownAtSpeedWaypoint`
 
-# Sprint 3 Unit test
+# Sprint 3 Visible test
+[Sprint 3 - Enemy path visible test](https://github.com/UQcsse3200/2025-studio-4/wiki/map3testVIS1)
+[Sprint 3 - Tower placement visible test](https://github.com/UQcsse3200/2025-studio-4/wiki/map3testVIS2)
 
