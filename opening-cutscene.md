@@ -25,7 +25,7 @@ The **Opening Cutscene** is the first screen players encounter when launching th
 
 **↓↓  Here’s a live demo  ↓↓**
 
-https://github.com/user-attachments/assets/09ac0f49-f4e9-409f-85f9-097892031991
+https://github.com/user-attachments/assets/2e863116-926d-465b-b9fb-334e1509648c
 
 
 
