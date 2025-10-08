@@ -3,7 +3,6 @@
 ## Overview  
 The **Speed Change Waypoint System** extends the waypoint mechanism to introduce **speed modifiers** (acceleration and deceleration zones) along the enemy path.  
 This system **decouples speed logic** from the primary path waypoints, keeping visual rendering and movement control cleanly separated.  
-It replaces the older mixed implementation where speed and path nodes were interleaved.
 
 ---
 
