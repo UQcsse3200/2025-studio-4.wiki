@@ -32,4 +32,10 @@
 
 https://github.com/user-attachments/assets/1c6962a3-6d27-4fa7-9ced-07a3d4292101
 
+**Summary**
 
+The hidden path system likely maintains:
+* Pathfinding waypoints/nodes (invisible to player)
+* Enemy navigation logic unchanged
+* Collision detection for path boundaries
+* Visual layer separation (path overlay vs. game terrain)
