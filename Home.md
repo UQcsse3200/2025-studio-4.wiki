@@ -51,7 +51,7 @@ You can use the navigation bar on the right to find the page you're looking for.
       - [Test Plan for Sprint 2](map2test)  
       - [Test Plan for Sprint 3](map3test)
         - [Sprint 3 - Visible test 1](map3testVIS1)
-        - [Sprint 3 - Visible test 2](map3testVIS2)
+        - [Sprint 3 - Tower placement Visible test](map3testVIS2)
 
     </details>
 
