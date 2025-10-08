@@ -14,12 +14,12 @@ In order to ensure the book feature (including `BookComponent`, `MainBookDisplay
 
 ## Testing Videos
 ### Go to main book page then go to enemy book and select an enemy deck to see the stats updates in the right side of the book 
-Link: https://www.youtube.com/watch?v=VzQNWqxk_R8
-[![Selecting a tower deck displays its image and stats correctly](https://img.youtube.com/vi/VzQNWqxk_R8/0.jpg)](https://www.youtube.com/watch?v=VzQNWqxk_R8)
+Link: https://youtu.be/mCPXeTvQsAE
+[![Selecting a tower deck displays its image and stats correctly](https://img.youtube.com/vi/VzQNWqxk_R8/0.jpg)](https://youtu.be/mCPXeTvQsAE)
 
-### Go to main book page then go to currency book and select a currency deck to see the stats updates in the right side of the book 
-Link: https://www.youtube.com/watch?v=VzQNWqxk_R8
-[![Selecting a tower deck displays its image and stats correctly](https://img.youtube.com/vi/VzQNWqxk_R8/0.jpg)](https://www.youtube.com/watch?v=VzQNWqxk_R8)
+### Navigate to enemy book, select a currency deck to see the stats updates in the right side of the book 
+Link: 
+[![Selecting a tower deck displays its image and stats correctly](https://img.youtube.com/vi/VzQNWqxk_R8/0.jpg)](https://youtu.be/mCPXeTvQsAE)
 
 ### Go to main book page then go to tower book and select a tower deck to see the stats updates in the right side of the book 
 Link: https://www.youtube.com/watch?v=OvQhFV_vgjY
