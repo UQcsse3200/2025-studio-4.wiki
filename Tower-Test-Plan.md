@@ -151,9 +151,6 @@ https://github.com/user-attachments/assets/cae334bd-64ce-4bf6-a9a9-f46b69d5304e
 
 ---
 
-### Example Visual Check for all above tiles:
-https://github.com/user-attachments/assets/0845a2aa-de83-4628-af05-02f4be4a29ac
-
 As seen above all test cases are working:
 - Towers only allowed to be placed on valid towers
 - Currency corrrectly deducted when placing and upgrading towers
