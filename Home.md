@@ -58,11 +58,12 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [Map Selection Screen](Map-Selection-Screen)
 * Ranking System
   * [[Player Name Input]]
-  * [[Player Name Input Test]]
   * [[Leaderboard System]]
   * [[Point System]]
+  * [[Achievement System]]
   * Ranking Test
     * [[test plan of name system and ranking system]]
+    * [[Player Name Input Test]]
 * [Concurrency & Threading](Concurrency-&-Threading): General-purpose multi-threading through the Job System.
 * [Settings](Settings): The Settings Screen.
 * [Pause Menu](Pause-Menu)
