@@ -59,3 +59,6 @@ The system is stable, visually clear, and ready for integration into the final g
 
 🎥 **Demo Video**:  
 *A short in-game clip showing the Achievement System in action (see below).*
+
+https://github.com/user-attachments/assets/927e89ec-54b3-4bfb-b207-bd856cd78275
+
