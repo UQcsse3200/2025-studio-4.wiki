@@ -1,15 +1,19 @@
 # Point System & Leaderboard Integration
 
 ##  Overview
-The **Point System** defines how player performance is tracked, calculated, and stored within the game session.  
-It connects multiple layers — from in-game events to leaderboard submission — providing a unified flow for **score calculation, ranking, and persistence**.
 
-This module integrates tightly with both gameplay and UI flow:
-- Tracks player kills, remaining health, towers, and time.
-- Calculates **real-time** and **final** scores.
-- Automatically submits scores to the **Leaderboard** after each match (Victory or Game Over).
-- Prevents duplicate submissions per session.
-- Preserves leaderboard data across playthroughs during the same session.
+This module documents the **integration layer** between the game’s core **Point System** (developed by another team) and our team’s **Leaderboard UI System**. 
+While the core calculation logic (score, bonuses, kill tracking, etc.) is handled by the **GameScoreService**, 
+our responsibility focuses on how that computed score is **retrieved, displayed, and managed** within the **Leaderboard interface**.
+---
+
+###  Our Team’s Responsibilities
+
+✅ Retrieve final score and player data from **GameSessionManager** and **GameScoreService**.  
+✅ Submit the final score to the **LeaderboardService** once per session (Victory or Game Over).  
+✅ Display the submitted score, player name, and timestamp in the **Leaderboard UI**.  
+✅ Ensure the leaderboard view updates correctly and prevents duplicate submissions.  
+✅ Integrate leaderboard popup with achievements and ranking display.
 
 ### 🎮 Example — In-Game Leaderboard Integration
 
@@ -28,114 +32,68 @@ When a player finishes a match, the final score is calculated and automatically 
 <img width="400" height="600" alt="微信图片_2025-10-08_184409_703" src="https://github.com/user-attachments/assets/9a5f06f6-fa41-4f66-a6ef-922b826e017e" />
 
 ## Core Components
-### 1. GameScoreService
+### 1. GameSessionManager Integration
 
-Responsible for managing the core logic of point calculation.
-
-
-✳️ Key Functions
-
-* startNewGame() – Reset score and mark game in progress.
-
-* getCurrentGameScore() – Collects real-time score from PlayerScoreComponent.
-
-* calculateFinalScore(boolean isVictory) – Combines base score with performance bonuses:
-
-   * Kills → getEnemiesKilled()
-
-   * Health → getRemainingHealth()
-
-   * Towers remaining → getTowersRemaining()
-
-   * Time bonus & No-damage bonus
-
-* endGame() – Finalize and cache the score.
-
-### 2. SessionLeaderboardService
-
-
-A temporary in-memory leaderboard that saves ranking data to
-temp/session_leaderboard.json and cleans up after program shutdown.
-
-✳️ Key Features
-
-* Automatically loads previous session data.
-
-* Registers a JVM shutdown hook to delete temp files safely.
-
-* Submits player scores via:
+Receives the final score from the Point System and triggers leaderboard submission.
 ```java
-submitScore(long score);
+var scoreService = ServiceLocator.getGameScoreService();
+long finalScore = scoreService.calculateFinalScore(isVictory);
+ServiceLocator.getLeaderboardService().submitScore(finalScore);
 ```
-* Sorts leaderboard entries by descending score and reassigns ranks.
+* Ensures one submission per session (submitScoreIfNotSubmitted).
 
-* Integrates with PlayerNameService to display player names.
+* Logs successful submissions and handles default scores if the score service is unavailable.
 
-* Logs full submission info:
-```java
-Score 2300 submitted for player Player-001 (rank 3)
-```
+### 2. Leaderboard UI Display (Team 7)
 
-### 3. GameSessionManager
-Prevents duplicate submissions during one playthrough:
-```java
-sessionManager.submitScoreIfNotSubmitted(boolean isVictory);
-```
+Our team designed and implemented the Leaderboard popup UI that:
 
-* Marks session as submitted once a score is recorded.
+* Displays player rank, name, score, and timestamp.
 
-* Ensures only one submission per game session.
+* Integrates with Achievements section below the leaderboard.
 
-### 4. Game Over / Victory: Key Implementation
+* Provides pagination (Prev / Next) and responsive scaling for different resolutions.
 
-Both end-game screens automatically trigger score submission and rely on GameSessionManager to prevent duplicate uploads.
 
-✅ Trigger Submission on Screen Load
-```java
-@Override
-public void create() {
-  // ... setup UI or elements
-  submitCurrentScore(/* isVictory= */ false); // For Game Over
-}
-```
-Victory screen just passes true:
-```java
-submitCurrentScore(true);
-```
-Submission Logic (Duplicate Prevention + Score Upload)
-```java
-private void submitCurrentScore(boolean isVictory) {
-  try {
-    var sessionManager = ServiceLocator.getGameSessionManager();
-    if (sessionManager == null) {
-      logger.error("Game session manager not available");
-      return;
-    }
+## 🧩 Collaboration Overview
 
-    // Prevent duplicate submission within the same session
-    boolean submitted = sessionManager.submitScoreIfNotSubmitted(isVictory);
-    if (submitted) {
-      logger.info("Successfully submitted {} score to leaderboard",
-          isVictory ? "victory" : "game over");
-    } else {
-      logger.info("Score already submitted for this session, skipping duplicate submission");
-    }
-  } catch (Exception e) {
-    logger.error("Failed to submit {} score to leaderboard",
-        isVictory ? "victory" : "game over", e);
-  }
-}
-```
-### 5.MainGameScreen
+While our team (Team 7 — **Ranking & Leaderboard System**) primarily focused on **score display and leaderboard UI**,  
+successful integration required close collaboration with other development teams responsible for score calculation and session management.
 
-Handles service initialization:
-```java
-if (ServiceLocator.getLeaderboardService() == null) {
-    ServiceLocator.registerLeaderboardService(
-        new SessionLeaderboardService("player-001"));
-}
-```
+This collaboration ensured that the **final score flow** — from in-game combat events to leaderboard display — was seamless and accurate.
 
+---
+
+## 🔗 Integration Workflow
+After the enemy is killed, the Enemy Team triggers bonus points, which are calculated by the Point System and submitted by the Session Manager; Subsequently, the Leaderboard UI developed by our team displays the ranking results, and the Achievement System synchronously updates the achievement progress.
+The overall data flow spans multiple team boundaries:
+
+<img width="400" height="600" alt="f4fe70259a881308867b149bb8db1308" src="https://github.com/user-attachments/assets/68314127-5254-4870-9751-4ccbeff6feeb" />
+
+
+## 🛠️ Collaboration Points
+
+| Collaborating Point | Module / API Used | Integration Description |
+|--------------------|------------------|--------------------------|
+| **Point System** | `GameScoreService.calculateFinalScore()` | Retrieves computed score after game ends. Ensures accurate point calculation based on kills, health, towers, etc. |
+| **Game Session** | `GameSessionManager.submitScoreIfNotSubmitted()` | Prevents duplicate score uploads per playthrough. Used to confirm valid score submission. |
+| **Achievement System** | `AchievementService` (badge sync) | Displays earned achievements in the same popup below leaderboard. |
+| **UI Framework Team** | `SimpleUI`, `DialogService` | Provides reusable UI window components for Leaderboard and Achievement display. |
+
+
+💬 Team Communication Highlights
+
+Throughout this sprint, our collaboration included:
+
+Weekly syncs with Point System Team to confirm score data format and update timing.
+
+Integration testing sessions to ensure leaderboard refresh after Game Over and Victory events.
+
+Joint debugging of asynchronous score submissions between GameScoreService and LeaderboardService.
+
+Shared documentation updates to align data models for player name, avatar, and score time format.
+
+---
 ## Summary
 
 This Point System module forms the foundation of all game scoring and leaderboard interactions.
