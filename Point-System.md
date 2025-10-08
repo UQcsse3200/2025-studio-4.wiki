@@ -15,10 +15,13 @@ This module integrates tightly with both gameplay and UI flow:
 
 ##  Architecture Overview
 
+<img width="400" height="600" alt="微信图片_2025-10-08_184409_703" src="https://github.com/user-attachments/assets/9a5f06f6-fa41-4f66-a6ef-922b826e017e" />
+
 ## Core Components
 ### 1. GameScoreService
 
 Responsible for managing the core logic of point calculation.
+
 
 ✳️ Key Functions
 
