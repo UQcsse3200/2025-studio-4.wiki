@@ -1,4 +1,4 @@
-# Book's Test Plan
+# Book Test Plan
 
 In order to ensure the book feature (including `BookComponent`, `MainBookDisplay`, and `BookDisplay`) and the game run safely, we will validate the following:
 
