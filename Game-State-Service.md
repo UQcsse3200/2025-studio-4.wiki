@@ -1,6 +1,6 @@
 # Description
 
-The Game State Service is a persistent service accessible from the ServiceLocator. The purpose of the service is to store information about the current game state and preserve it between screens. Game state includes the number of stars held by the player, the unlock state of towers, and the levels cleared by the player. The state will be reset on a new game.
+The Game State Service is a persistent service accessible via ServiceLocator. It stores information about the current game state and preserves it between screens. Game state includes the player’s total stars, hero unlocks, and levels cleared. The state resets when starting a new game.
 
 ## `GameStateService`
 Accessed through `ServiceLocator.getGameStateService()`.
