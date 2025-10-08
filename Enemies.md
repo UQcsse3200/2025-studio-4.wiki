@@ -220,6 +220,7 @@ Each enemy texture was created by generative AI models with free copyright acces
 <img width="819" height="307" alt="Tank Spritesheet" src="https://github.com/user-attachments/assets/22b917ab-d7a0-46dc-ac19-c49b22e17879" />
 <img width="819" height="307" alt="Drone Spritesheet" src="https://github.com/user-attachments/assets/64f8c740-b58d-4179-8d53-e97005de7a5a" />
 <img width="1000" height="280" alt="Boss Spritesheet-min" src="https://github.com/user-attachments/assets/8c57e070-261c-4838-bebd-c979eec87a9c" />
+<img width="1000" height="600" alt="Speedster_Spritesheet" src="https://github.com/user-attachments/assets/2bb2be7a-c896-4485-8a28-d569abd09e9f" />
 
 
 ### ChaseTask
