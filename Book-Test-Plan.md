@@ -2,6 +2,12 @@
 
 In order to ensure the book feature (including `BookComponent`, `MainBookDisplay`, and `BookDisplay`) and the game run safely, we will validate the following:
 
+## Unit testing
+### `BookComponentTest`
+- Verify that `EnemyConfig`, `TowerConfig` successfully load information from their respective JSON files.
+- Verify that `getTitle` returns the correct title corresponding to each `BookComponent`.  
+- Verify that `getDecks` returns the correct list of `DeckComponent` instances associated with the corresponding `BookComponent`.    
+
 ## Behavioral testing
 
 ### **Deck selection**
