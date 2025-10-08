@@ -305,6 +305,8 @@ The Cavemen Tower is a long-range sniper manned by resourceful hunters. Though i
 - **Role & Traits:** Sniper/support; excellent for controlling wide areas and picking off enemies early.
 - **Lore:** Cavemen Towers are staffed by expert marksmen armed with guns salvaged from defeated AI bots. With sharp eyes and steady hands, they make sure nothing slips through their sights.
 
+---
+
 ### **Pterodactyl Tower**
 <img width="300" height="300" alt="pteradactyl" src="https://github.com/user-attachments/assets/c6c9959c-220f-4509-9fda-7999e5092b57" />
 
@@ -318,6 +320,8 @@ The Pterodactyl Tower is a swift aerial defender that circles its nest in consta
 - **Titanium Core Cost:** 50
 - **Role & Traits:** Area defense; excels at hitting multiple targets within close proximity, providing consistent 360° coverage. Ideal for protecting key structures or chokepoints from fast-moving or numerous enemies.
 - **Lore:** Hatched from a relic nest of ancient beasts, the Pterodactyl Tower binds its fierce instincts to modern defense systems. Its wings never tire, and its piercing shrieks echo across the battlefield as it defends its territory with primal fury.
+
+---
 
 ### **Super Caveman Tower**
 <img width="300" height="300" alt="idle_1-3" src="https://github.com/user-attachments/assets/5e38df31-042b-4845-9ce2-cadddc7fed43" />
@@ -333,6 +337,8 @@ The Super Cavemen Tower is a hyper-powered hunter whose eyes blaze with deadly l
 - **Role & Traits:** Heavy damage/dealer; excels at eliminating high-priority targets and punishing clustered enemies with precision laser strikes.
 - **Lore:** Super Cavemen are the result of experimental enhancements on elite hunters. With eyes that burn with laser fury and muscles honed to perfection, they strike fear into all who dare approach their territory.
 
+---
+
 ### **Totem Tower**
 <img width="300" height="300" alt="idle_1-2" src="https://github.com/user-attachments/assets/30921a47-b9b9-49c2-ac3a-9127aa114437" />
 
@@ -346,6 +352,8 @@ The Totem Tower is a mystical artifact that radiates ancient energy across the b
 - **Titanium Core Cost:** 150
 - **Role & Traits:** Support/booster; excels at strengthening nearby towers, making it invaluable for amplifying overall defensive capabilities.
 - **Lore:** Totem Towers are relics of a forgotten civilization, imbued with ancient magic that resonates with nearby machinery. Their mystical aura inspires and empowers all who stand within its influence.
+
+---
 
 ### **Bank Tower**
 <img width="300" height="300" alt="idle_1" src="https://github.com/user-attachments/assets/1b6bbb58-b206-4a70-8063-8736656b539a" />
@@ -361,6 +369,7 @@ The Bank Tower is a strategic financial hub that generates a steady flow of curr
 - **Role & Traits:** Support/economy; excels at providing consistent resources, enabling players to expand and strengthen their defenses more efficiently.
 - **Lore:** Bank Towers are fortified vaults staffed by clever financiers. Their mechanisms mint currency from the battlefield itself, ensuring that wealth flows steadily to fund the defense of the realm.
 
+---
 
 # UML Diagram
 <img width="1228" height="1134" alt="image" src="https://github.com/user-attachments/assets/7f902519-4735-4921-be85-04f932ee5b21" />
