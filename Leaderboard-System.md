@@ -7,6 +7,11 @@ The **Leaderboard System** provides a structured way to display player rankings 
 It connects the game UI with backend ranking data and allows players to review their performance and compare scores with others.  
 This system integrates seamlessly with the existing `ServiceLocator` architecture, ensuring easy access to the leaderboard service across game components.
 
+###  In-Game Leaderboard UI
+<img width="650" height="402" alt="微信图片_20251008172721_752_243" src="https://github.com/user-attachments/assets/cd47529c-b21f-40f7-a2c8-e4494859af68" />
+
+*Figure: The in-game leaderboard popup showing player ranking, score, time, and achievement icons.*
+
 **Main Components**
 - `LeaderboardController`: Handles pagination and data fetching from `LeaderboardService`.
 - `LeaderboardPopup`: Displays the leaderboard in a modal dialog.
