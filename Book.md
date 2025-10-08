@@ -11,38 +11,21 @@ A component that displays a menu of books and provides navigation to each book c
 - Method `renderExitButton` creates the exit button to the main menu page.
 
 ## `BookComponent`
+A component that represents a book that contains multiple deck entries for different categories such as towers, enemies, and currencies. Each deck stores detailed stats or information for display in the book UI.
+There are three types of `BookComponent`:
+-`CurrencyBookComponent`: builds a currency book, loads information from currency.json and stores in the list of deck components.
+-`TowerBookComponent`: builds a tower book, loads information from tower.json and stores in the list of deck components.
+-`EnemyBookComponent`: builds a enemy book, loads information from enemy.json and stores in the list of deck components.
+- Method `getDecks` returns the list of deck components.
 
 ## `BookDisplay` and `BookDisplayActions`
 A component that displays one book category: Towers, Enemies, and Currencies.
 
 - Method `renderBackground` loads the image to fill the screen.
-- Method `renderContentList` constructs the left page of the book, which contains a list of clickable images. When an image is clicked, the details of the corresponding entry are displayed on the right page of the book.
+- Method `renderContentList` constructs the left page of the book, which contains a list of clickable images representing each entities of the category. When an image is clicked, the details of the corresponding entry are displayed on the right page of the book.
 - Method `renderRightDeck` updates the right page of the book to display information corresponding to the selected individual.
 - Method `renderExitButton` creates the exit button to the book menu page. 
 - Method `playSound` retrieves and plays a sound asset
-## `CurrencyManagerComponent`
-A component that tracks all the currencies collected by the player. It maintains a list of currency entities and a map of `CurrencyType → amount`. It listens for `collectCurrency`events and updates the player’s currency balance. It also triggers the `updateScrap` event to refresh the UI display.
-
-- Method `addCurrencyAmount` adds a specified amount of the given currency type.
-- Method `subtractCurrencyAmount` subtracts a specified amount of the given currency type.
-- Method `getCurrencyAmount` returns the current amount of the specified currency or 0 if none exists.
-- Method `addCurrencyEntity` adds the currency entity to the list if it is not already present.
-- Method `getCurrencyList` returns the current list of currency entities.
-- Method `collectCurrency` increments the counter and triggers to update UI.
-- Method `dropCurrency` updates currency amount on UI when enemy drop currency.
-- Method `canAffordAndSpendCurrency` deducts the player's currencies according to the cost map if the player can afford it; otherwise, it returns false and leaves the currencies unchanged.
-- Method `refundCurrency` refunds a portion of the cost according to the specified refund rate.
-- Method `updateCurrencyUI` updates UI rendering for a specific currency type.
-- Method `updateAllCurrencyUI` updates UI rendering for all currency types.
-
-## `CurrencyFactory`
-A utility class for creating currency entities. It combines `CurrencyComponent`, `CollectibleComponent`, and rendering into a complete `Entity`.
-
-- Method `createCurrency` creates a new currency entity with the given parameters and returns a fully initialized currency entity.
-
-## `CurrencyType `(enumeration)
-An enum representing the different types of currency in the game, currently it includes `METAL_SCRAP`.
-
 # Design Process
 - **Factory Pattern** → `CurrencyFactory` encapsulates creation logic, ensuring consistency and easier extension.
 
