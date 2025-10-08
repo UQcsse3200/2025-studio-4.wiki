@@ -1,5 +1,5 @@
 # Description
-The **Book System** introduces a guidebook that provides detailed information about towers, enemies, and currencies used in the main game. It follows an ECS-based design, where components handle the book’s display and interactive UI logic. Each book entry presents comprehensive details—such as stats, lore, images, and resource costs—for every type of tower, enemy, and currency in a structured and visually consistent manner.
+The **Book System** introduces a guidebook that provides detailed information about towers, enemies, and currencies used in the main game. It follows an ECS-based design, where components handle the book’s display and interactive UI logic. Each book entry presents comprehensive details-such as stats, lore, images, and resource costs-for every type of tower, enemy, and currency in a structured and visually consistent manner.
 
 # Key Components
 
