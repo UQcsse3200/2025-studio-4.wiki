@@ -30,20 +30,17 @@ Awards stars based on how much health the player or base has remaining at the en
 ## `Hero Unlocks & Selection`  
 Manages hero unlocks, purchases, and currently selected heroes.  
 - **Enum** `HeroType { HERO, ENGINEER }`: Defines available hero types.  
-- **Method** `setHeroUnlocked(HeroType hero)`: Marks a hero as unlocked.  
-- **Method** `isHeroUnlocked(HeroType hero)`: Returns whether the given hero is unlocked.  
+- **Method** `setHeroUnlocked(HeroType hero)`: Marks a hero as unlocked.   
 - **Method** `setSelectedHero(HeroType type)`: Sets the currently selected hero (must be unlocked).  
-- **Method** `HeroType getSelectedHero()`: Returns the currently selected hero.  
-- **Method** `boolean tryUnlockHero(HeroType hero, int cost, boolean autoSelect)`:  
-  Attempts to spend stars to unlock a hero and optionally select them if successful.  
+- **Method** `HeroType getSelectedHero()`: Returns the currently selected hero.
 
 # Hero Unlock Integration  
 Stars serve as the main **currency** for unlocking heroes.  
 `GameStateService` owns both unlock and selection state to ensure consistency across all game screens.  
 
 ### Typical Flow  
-1. Check if the hero is already unlocked using `isHeroUnlocked(hero)`.  
-2. Attempt to unlock via `tryUnlockHero(hero, cost, true)` or manually:  
+1. Check if the hero is already unlocked using `getHeroUnlocks()`.  
+2. Attempt to unlock via `setHeroUnlocked(hero)`:  
    - Check stars with `getStars()` or `spendStars(cost)`.  
    - Unlock with `setHeroUnlocked(hero)`.  
    - Select with `setSelectedHero(hero)`.  
