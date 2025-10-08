@@ -14,9 +14,9 @@ When the engineer is placed, the engineer can place three specialised towers, a 
 
 # UML Diagram
 ## Samurai
+<img width="926" height="1027" alt="image" src="https://github.com/user-attachments/assets/212d2d4e-f488-4371-8983-ea5e342635b3" />
 
 ## Engineer
 <img width="1572" height="658" alt="image" src="https://github.com/user-attachments/assets/c680d087-4254-462e-b2d9-4d6693ba76d3" />
-
 
 # Sequence Diagram
