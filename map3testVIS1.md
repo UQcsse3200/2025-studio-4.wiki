@@ -13,7 +13,7 @@
 * The pathway is replaced with beige/tan colored bridge segments with pink accents
 * The underlying route structure remains intact
 * Enemies would continue following the same logical path despite visual changes
-<img width="1280" height="828" alt="image" src="https://github.com/user-attachments/assets/faa31d8e-c6ec-437b-9e1b-9ab99e09dab9" />
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/e3af9fc5-18f9-4ec5-94be-93e2a1153495" />
 
 **Key Observations**
 **Visual Changes**
