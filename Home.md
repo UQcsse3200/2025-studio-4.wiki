@@ -63,7 +63,7 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [[Achievement System]]
   * Ranking Test
     * [[test plan of name system and ranking system]]
-    * [[Player Name Input Test]]
+    * [[Test plan of Point System]]
     * [[Test plan of Achievement System]]
 * [Concurrency & Threading](Concurrency-&-Threading): General-purpose multi-threading through the Job System.
 * [Settings](Settings): The Settings Screen.
