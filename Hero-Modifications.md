@@ -8,4 +8,15 @@ To add more diversity to the game, two new heroes have been created to be integr
 # Usage
 ## Samurai Hero
 When the samurai is placed, there are 3 attacks the hero can make. By pressing 1, the hero will jab, by pressing 2, the hero will slash and by pressing 3, the hero will spin attack. Usage can be seen in this video linked [here](https://youtube.com/shorts/nHiMgpgWz2k)
+
 ## Engineer Hero
+When the engineer is placed, the engineer can place three specialised towers, a wall, a 4-way turret and a currency tower. All towers must be placed on the enemies path. The wall does not attack the enemies, however, it has a small amount of health in order to slow the enemies down. The 4-way turret can shoot in 4 directions (up, right, down and left) and does so automatically. The currency tower also does not attack the towers, however, it provides a a small amount of extra currency to the wallet. 
+
+# UML Diagram
+## Samurai
+
+## Engineer
+<img width="1572" height="658" alt="image" src="https://github.com/user-attachments/assets/c680d087-4254-462e-b2d9-4d6693ba76d3" />
+
+
+# Sequence Diagram
