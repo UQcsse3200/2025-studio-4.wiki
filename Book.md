@@ -9,7 +9,7 @@ A component that displays a menu of books and provides navigation to each book c
 - Method `renderBackground` loads the image to fill the screen.
 - Method `renderContentList` builds the main button row (Enemies, Currencies, Towers). When click those button, it will trigger the event `goToEnemy`, `goToCurrency`, and `goToTower` and set screen to corresponding book page.
 - Method `renderExitButton` creates the exit button to the main menu page.
-
+---
 ## `BookComponent`
 A component that represents a book that contains multiple deck entries for different categories such as towers, enemies, and currencies. Each deck stores detailed stats or information for display in the book UI.
 There are three types of `BookComponent`:
@@ -17,7 +17,7 @@ There are three types of `BookComponent`:
 -`TowerBookComponent`: builds a tower book, loads information from tower.json and stores in the list of deck components.
 -`EnemyBookComponent`: builds a enemy book, loads information from enemy.json and stores in the list of deck components.
 - Method `getDecks` returns the list of deck components.
-
+---
 ## `BookDisplay` and `BookDisplayActions`
 A component that displays one book category: Towers, Enemies, and Currencies.
 
