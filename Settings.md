@@ -17,10 +17,6 @@ The purpose of the settings menu is to let you adjust your graphics to keep the 
 - Lowering the FPS cap to 30. This controls how fast the game tries to run.
 - Lowering your resolution (if running in fullscreen).
 
-
-## Assets
-- <a href=https://github.com/UQcsse3200/2025-studio-4/commit/c25f04b9ac343bb59cb2a8152263cd75771d82b3 style="color:blue;">New Setting Screen</a>
-
 ## UML Diagram
 
 This diagram depicts the workflow of thwe game's settings menus.
@@ -29,9 +25,8 @@ This diagram depicts the workflow of thwe game's settings menus.
 
 
 ## Additional Functionalities
-- Difficulty Options
-- Language Settings
-- Audio (Music and Game sound effect) sliders
-- Speed up and slow down the gameplay using the UI settings, this will allow players to choose their pace of play.
+- Music sliders
+- SoundEffect sliders
+- UI Scaling for gameplay and non-gameplay components
 
 
