@@ -57,7 +57,7 @@ You can use the navigation bar on the right to find the page you're looking for.
 * Ranking System
   * [[Player Name Input]]
   * [[Player Name Input Test]]
-  * [[Game Over]]
+  * [[Leaderboard]]
 * [Concurrency & Threading](Concurrency-&-Threading): General-purpose multi-threading through the Job System.
 * [Settings](Settings): The Settings Screen.
 * [Pause Menu](Pause-Menu)
