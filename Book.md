@@ -27,17 +27,13 @@ A component that displays one book category: Towers, Enemies, and Currencies.
 - Method `renderExitButton` creates the exit button to the book menu page. 
 - Method `playSound` retrieves and plays a sound asset
 # Design Process
-- **Factory Pattern** → `CurrencyFactory` encapsulates creation logic, ensuring consistency and easier extension.
+- **Encapsulation** → `BookDisplay` and `MainBookDisplay` isolate UI rendering details from the data logic, improving maintainability.
 
-- **Observer Pattern** → Event system decouples `collectCurrency` from UI updates.
-
-- **Component Pattern (ECS)** → Flexible entity composition with `CurrencyComponent`, `CollectibleComponent`, etc.
-
-- **MVC Separation** → Game logic (currency) is independent of UI rendering.
-
+- **MVC Separation** → `BookComponent` handles data, `BookDisplay` handles presentation, and `MainBookDisplayActions` manages control and navigation.
+- **Single Responsibility Principle** → Clear division between configuration loading, display rendering, and navigation logic.
 # UML Diagram
 <img width="2000" height="2200" alt="book-uml" src="https://github.com/user-attachments/assets/652a2d83-c9f1-49e0-937e-b7426450bdbc" />
 
 
 # Test Plan
-https://github.com/UQcsse3200/2025-studio-4/wiki/Currency-System's-Test-Plan
+https://github.com/UQcsse3200/2025-studio-4/wiki/Book-Test-Plan
