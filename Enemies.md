@@ -139,7 +139,7 @@ Lore: Engineered from experimental hover technology, Speeders are remnants of hi
 * Weakness: Early-phase attacks, slowing or freezing effects, high burst damage before acceleration.
 * Resistance: Sustained damage over time, weak crowd control once fully accelerated.
 
-**texture is pending**
+<img width="200" height="200" alt="die1" src="https://github.com/user-attachments/assets/50ce6e62-42e8-4a31-b972-17c7db7c271f" />
 
 ***
 
