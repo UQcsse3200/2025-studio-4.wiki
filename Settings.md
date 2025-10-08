@@ -21,6 +21,13 @@ The purpose of the settings menu is to let you adjust your graphics to keep the 
 ## Assets
 - <a href=https://github.com/UQcsse3200/2025-studio-4/commit/c25f04b9ac343bb59cb2a8152263cd75771d82b3 style="color:blue;">New Setting Screen</a>
 
+## UML Diagram
+
+This diagram depicts the workflow of thwe game's settings menus.
+
+<img width="588" height="2070" alt="image" src="https://github.com/user-attachments/assets/c0df0d6f-482e-484c-a5bb-aeb1cbb836da" />
+
+
 ## Additional Functionalities
 - Difficulty Options
 - Language Settings
