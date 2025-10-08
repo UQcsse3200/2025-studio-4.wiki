@@ -1,4 +1,3 @@
-# MapEditor2TestVIS — Second Path Generation Visible Test
 ## Overview
 
 In multi-lane tower defense layouts, a reliable second enemy lane is essential for difficulty scaling and path-based strategy. This visual test documents and validates the creation of the **second path** in **Map 2** by `MapEditor2.generateEnemyPath()`. The test ensures that both a vertical and a horizontal segment of the lane are generated and registered as **invalid placement tiles**, preventing tower placement on the enemy route while keeping buildable areas intact.
