@@ -5,8 +5,7 @@
 * The path creates a winding route from top-left to bottom areas
 * Visual indicators show the complete route enemies will follow
 * Path has distinctive glowing effects making it highly visible
-![image](https://github.com/user-attachments/assets/b859d442-e5f9-49cb-ad32-ce9cda7cfabd)
-
+<img width="800" height="789" alt="屏幕截图 2025-10-08 215546" src="https://github.com/user-attachments/assets/99bef6eb-6eef-49f8-a490-90221186fcbf" />
 **Image 2 - Path Hidden (After)**
 
 * The magenta path overlay has been removed/hidden
