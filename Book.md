@@ -1,20 +1,25 @@
 # Description
-The **Currency System** introduces collectible resources that players can gather and spend on building, upgrading, and unlocking game features. It uses an ECS-based design with components for managing currencies, handling collection, and updating the UI. Three types of currencies exist: **Metal Scrap (common)**, **Titanium Core (rare)**, and **Neurochip (epic)**. A factory ensures consistent entity creation, while event-driven updates keep the UI in sync.
+The **Book System** introduces a guidebook that provides detailed information about towers, enemies, and currencies used in the main game. It follows an ECS-based design, where components handle the book’s display and interactive UI logic. Each book entry presents comprehensive details—such as stats, lore, images, and resource costs—for every type of tower, enemy, and currency in a structured and visually consistent manner.
 
 # Key Components
 
-## `CurrencyComponent`
-A component that stores the type and value of a currency item. Each `CurrencyComponent`is associated with exactly one `CurrencyType`. For example, a metal scrap worth 1 unit would be represented here.
-- Method `getType` returns the type of this currency.
-- Method `getValue` returns the currency value.
+## `MainBookDisplay` and `MainBookDisplayActions`
+A component that displays a menu of books and provides navigation to each book category: Towers, Enemies, and Currencies.
 
-## `CollectibleComponent`
-A component that makes an entity collectible by the player. It checks for clicks near the entity and, if collected, triggers events such as `collectCurrency`so that the manager can update totals.
+- Method `renderBackground` loads the image to fill the screen.
+- Method `renderContentList` builds the main button row (Enemies, Currencies, Towers). When click those button, it will trigger the event `goToEnemy`, `goToCurrency`, and `goToTower` and set screen to corresponding book page.
+- Method `renderExitButton` creates the exit button to the main menu page.
 
-- Method `update` handles player interaction for collecting the entity.
-- Method `getCamera` gets the camera from the current Renderer.
-- Method `isCollected` returns true if the component has been collected, false otherwise.
+## `BookComponent`
 
+## `BookDisplay` and `BookDisplayActions`
+A component that displays one book category: Towers, Enemies, and Currencies.
+
+- Method `renderBackground` loads the image to fill the screen.
+- Method `renderContentList` constructs the left page of the book, which contains a list of clickable images. When an image is clicked, the details of the corresponding entry are displayed on the right page of the book.
+- Method `renderRightDeck` updates the right page of the book to display information corresponding to the selected individual.
+- Method `renderExitButton` creates the exit button to the book menu page. 
+- Method `playSound` retrieves and plays a sound asset
 ## `CurrencyManagerComponent`
 A component that tracks all the currencies collected by the player. It maintains a list of currency entities and a map of `CurrencyType → amount`. It listens for `collectCurrency`events and updates the player’s currency balance. It also triggers the `updateScrap` event to refresh the UI display.
 
