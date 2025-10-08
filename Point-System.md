@@ -11,6 +11,16 @@ This module integrates tightly with both gameplay and UI flow:
 - Prevents duplicate submissions per session.
 - Preserves leaderboard data across playthroughs during the same session.
 
+### 🎮 Example — In-Game Leaderboard Integration
+
+Below is the in-game leaderboard interface showing the connection between the **Point System** and the **Leaderboard UI**.  
+<img width="650" height="402" alt="微信图片_20251008172721_752_243" src="https://github.com/user-attachments/assets/1f5654f9-0800-4662-83bb-306a925a78ec" />
+
+When a player finishes a match, the final score is calculated and automatically submitted to the leaderboard.
+
+
+*Figure: The player's calculated score (3924) is displayed and synchronized with the leaderboard system.*
+
 ---
 
 ##  Architecture Overview
