@@ -78,3 +78,7 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [Game Story](game-story)
 * Level Select
   * [Level Select](level-select)
+* Game Over Cutscene
+  * [Game Over Cutscene](game-over-cutscene)
+* Game Victory Cutscene
+  * [Game Victory Cutscene](game-victory-cutscene)
