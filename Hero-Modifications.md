@@ -20,3 +20,5 @@ When the engineer is placed, the engineer can place three specialised towers, a 
 <img width="1572" height="658" alt="image" src="https://github.com/user-attachments/assets/c680d087-4254-462e-b2d9-4d6693ba76d3" />
 
 # Sequence Diagram
+## Currency Generation
+<img width="555" height="468" alt="image" src="https://github.com/user-attachments/assets/47a54371-fd6c-45a5-ba96-b05b8519b313" />
