@@ -371,6 +371,75 @@ The Bank Tower is a strategic financial hub that generates a steady flow of curr
 
 ---
 
+### **Raft Tower**
+
+<img width="300" height="300" alt="raft" src="https://github.com/user-attachments/assets/9e6c958c-85e4-4c8b-84d1-f1c5bae50243" />
+
+The Raft Tower is a sturdy Viking vessel that patrols the waters with a skilled archer aboard. From its floating platform, it unleashes a steady volley of arrows at approaching enemies, providing crucial coverage over aquatic terrain where other towers cannot stand.
+
+* **Damage:** 15
+* **Range:** 3.0 units
+* **Cooldown:** 1.5 seconds
+* **Projectile Speed:** 5.0 units/sec
+* **Projectile Life:** 2 seconds
+* **Titanium Core Cost:** 250
+* **Role & Traits:** Water-based attacker; reliable mid-range damage dealer ideal for defending waterways and bridging gaps in land-based defenses.
+* **Lore:** Raft Towers are crewed by fearless Viking archers who mastered both sea and bow. Their handmade ships drift silently across the water, striking down enemies before they can ever reach the shore.
+
+---
+
+### **Frozen Mammoth Skull Tower**
+
+<img width="300" height="300" alt="frozenmamoothskull" src="https://github.com/user-attachments/assets/86ba6da5-dd4b-4a93-b164-8c57d016c7fb" />
+
+The Frozen Mammoth Skull Tower harnesses the chilling power of an ancient giant preserved in ice. With each blast, it hurls shards of frozen energy that slow and weaken enemies caught in their path. Its icy aura makes it a formidable tool for controlling large groups and delaying enemy advances.
+
+* **Damage:** 22
+* **Range:** 4.0 units
+* **Cooldown:** 1.3 seconds
+* **Projectile Speed:** 6.0 units/sec
+* **Projectile Life:** 2 seconds
+* **Titanium Core Cost:** 300
+* **Role & Traits:** Crowd control/support; inflicts cold damage and slows enemies, making it ideal for managing heavy waves and buying time for stronger towers to strike.
+* **Lore:** The Frozen Mammoth Skull Tower channels the lingering spirit of a long-extinct titan. Its frosty breath echoes through the ages, freezing all who dare tread near its glacial domain.
+
+---
+
+### **Boulder Catapult Tower**
+
+<img width="361" height="256" alt="bouldercatapult" src="https://github.com/user-attachments/assets/6bc3173e-aa58-4c29-ae24-0e08469d19c3" />
+
+The Boulder Catapult Tower is a massive siege engine designed to crush anything in its path. With each launch, it hurls enormous boulders that shatter on impact, damaging and staggering multiple enemies in a single strike. Though its rate of fire is slow, each shot delivers devastating area damage that can turn the tide of battle.
+
+* **Damage:** 40
+* **Range:** 7.0 units
+* **Cooldown:** 2.0 seconds
+* **Projectile Speed:** 8.0 units/sec
+* **Projectile Life:** 2 seconds
+* **Titanium Core Cost:** 500
+* **Role & Traits:** Area damage/heavy artillery; excels at breaking clustered enemy formations and providing long-range bombardment. Best used to complement faster-firing support towers.
+* **Lore:** Constructed under the guidance of ancient village shamans, the Boulder Catapult Tower channels raw strength and earth’s fury. Each stone it launches carries the weight of the mountains themselves, crushing all who stand in its way.
+
+---
+
+### **Village Shaman Tower**
+
+<img width="260" height="537" alt="villageshaman" src="https://github.com/user-attachments/assets/35e3af00-bec2-4bd1-9103-f22cd5a7c3bd" />
+
+The Village Shaman Tower is a conduit of ancient mystical energy, wielding the raw power of nature itself. It fires bursts of magic that arc between enemies, chaining lightning across the battlefield to strike multiple foes at once. Its attacks are unpredictable yet devastating, making it a valuable asset against clustered waves.
+
+* **Damage:** 18
+* **Range:** 3.5 units
+* **Cooldown:** 1.0 second
+* **Projectile Speed:** 5.0 units/sec
+* **Projectile Life:** 2 seconds
+* **Neurochip Cost:** 350
+* **Role & Traits:** Magic/chain damage; excels at hitting multiple targets with a single cast, making it ideal for handling groups of lightly armored enemies.
+* **Lore:** The Village Shaman Tower draws its strength from ancient spirits and forgotten rituals. Guided by wisdom older than time, its chants summon lightning and energy from the skies, striking down enemies with divine precision.
+
+---
+
+
 # UML Diagram
 <img width="1228" height="1134" alt="image" src="https://github.com/user-attachments/assets/7f902519-4735-4921-be85-04f932ee5b21" />
 
