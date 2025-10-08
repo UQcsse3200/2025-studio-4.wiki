@@ -1,3 +1,7 @@
+**Introduction**
+
+In tower defense games, proper tile classification and placement mechanics are critical for strategic gameplay. This visual test documents the resolution of a blocking issue where the Raft Tower—a water-specific defensive structure—could not be placed on its intended water terrain tiles.The Raft Tower is designed as a specialized aquatic defense unit, costing 250 Metal Scrap, and serves a unique role in protecting water-based approaches and shorelines. However, a bug in the tile recognition system prevented the game from correctly identifying water areas as valid placement zones, rendering this tower effectively unusable despite being available in the build menu.This test validates the fix implementation by comparing the game state before and after the patch, demonstrating that all water tile variants (deep water, shallow water, and transitional zones) now correctly accept Raft Tower placement while maintaining appropriate restrictions on land-based terrain.
+
 **Test Comparison**
 **Before Fix**
 **Map Layout:**
