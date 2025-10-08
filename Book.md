@@ -1,6 +1,46 @@
 # Description
 The **Book System** introduces a guidebook that provides detailed information about towers, enemies, and currencies used in the main game. It follows an ECS-based design, where components handle the book’s display and interactive UI logic. Each book entry presents comprehensive details-such as stats, lore, images, and resource costs-for every type of tower, enemy, and currency in a structured and visually consistent manner.
 
+This feature introduces a **Book system** that allows players to explore in-game information about **Towers**, **Enemies**, and **Currencies**.
+
+From the **main menu**, players can click the **Book button** to open the **Book menu**, which displays three available books:
+
+* **Enemy Book**
+* **Tower Book**
+* **Currency Book**
+
+Selecting one of these books opens it, allowing players to browse through different **types** within that category (e.g., specific towers, enemy variants, or currency types).
+When a type is selected, the **right panel updates** to display its **image**, **description**, and **detailed stats**.
+
+The book section includes immersive **audio effects**:
+
+* Continuous **background music** throughout the book section, including the main book menu
+* **Book opening**, **book closing**, and **page flip** sound effects
+
+All book data including images, names, and stats is loaded from configurable JSON files located in:
+
+```
+assets/configs/
+```
+
+The corresponding files are:
+
+* `tower.json`
+* `enemy.json`
+* `currency.json`
+
+If you want to make certain types **locked**, simply add the key-value pair `"locked": true` to that type’s JSON entry:
+
+```json
+"droneEnemy": {
+      "name": "Drone",
+      ...
+      "locked": true
+    }
+```
+
+Locked entries will appear unavailable in the Book UI until unlocked through gameplay or updates.
+
 # Key Components
 
 ## `MainBookDisplay` and `MainBookDisplayActions`
