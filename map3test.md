@@ -29,4 +29,7 @@
 * Memory Challenge: Must remember path layout for tower placement
 * Strategic Planning: Requires better spatial awareness
 * Enemy Behavior: Enemies continue following invisible waypoints/nodes along original path
-![alt](url)https://github.com/user-attachments/assets/7272f210-758f-4de6-9d2e-417de808f73c
+
+https://github.com/user-attachments/assets/1c6962a3-6d27-4fa7-9ced-07a3d4292101
+
+
