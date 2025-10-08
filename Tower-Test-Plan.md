@@ -9,12 +9,15 @@ This test plan covers the core tower features for the tower defense game. Testin
 - **Objective:** Verify that towers spawn correctly at selected grid locations.
 - **Test Method:**  
   - Use SimplePlacementController to place a tower.
-  - Select tower type: Bone, Dino, or Cavemen.
+  - Select tower type.
   - Specify grid coordinates (x, y) for placement.
 - **Expected Outcome:** 
   - The tower is created and registered in EntityService.
   - Tower position matches the snapped grid tile coordinates.
   - Ghost tower is removed after placement.
+
+
+https://github.com/user-attachments/assets/36777623-c30f-4017-9842-887767345ecd
 
 
 
@@ -30,16 +33,21 @@ This test plan covers the core tower features for the tower defense game. Testin
   - placementActive remains true, and ghost tower remains for repositioning.
 
 
+https://github.com/user-attachments/assets/f6ef0173-c3d0-4dcb-813b-474fa81eea62
+
 ---
 
 ### 1.3 Tower Currency Check
 - **Objective:** Verify that a tower can only be placed if the player has enough currency. 
 - **Test Method:**  
   - Set player currency lower than tower cost.
-  - Attempt to place Bone/Dino/Cavemen tower.
+  - Attempt to place a tower.
 - **Expected Outcome:**
   - Tower is not placed
   - Player currency remains unchanged
+
+
+https://github.com/user-attachments/assets/05e7d550-39bd-4207-8ed9-e4527cbfd55d
 
 
 ---
@@ -57,6 +65,9 @@ This test plan covers the core tower features for the tower defense game. Testin
   - Attack timer resets after firing.
 
 
+https://github.com/user-attachments/assets/1603bd56-7355-415c-9f3e-21dc419a2e96
+
+
 ---
 
 ### 1.5 Tower Head Rotation
@@ -68,6 +79,9 @@ This test plan covers the core tower features for the tower defense game. Testin
 - **Expected Outcome:**
   - Head entity rotates toward the target direction.
   - Projectile is fired in the rotated direction.
+
+https://github.com/user-attachments/assets/35eafd0f-42d0-4c72-8923-7348ce6af80e
+
 
 
 ---
@@ -82,17 +96,26 @@ This test plan covers the core tower features for the tower defense game. Testin
   - Attack timer increments correctly between shots.
   - Check damage is matching the respective tower
 
+https://github.com/user-attachments/assets/18a341fc-dd40-45f0-89f9-8861c9b019d8
+
+
+
 ---
 
 ### 1.7 Multiple Towers Independent Test
 - **Objective:** Ensure multiple towers operate independently.
 - **Test Method:**  
-  - Place Bone, Dino, and Cavemen towers on different tiles.
+  - Place towers on different tiles.
   - Spawn multiple enemies in different positions.
 - **Expected Outcome:**
   - Each tower attacks only enemies in its range.
   - Each tower’s projectiles have correct type, speed, and lifetime.
   - Towers maintain independent attack timers.
+
+
+https://github.com/user-attachments/assets/5668246c-c36c-4b6b-acf2-a2f6ff2f2721
+
+
 
 ---
 
@@ -106,6 +129,11 @@ This test plan covers the core tower features for the tower defense game. Testin
   - placementActive and needRelease flags are false.
   - Player can reattempt tower placement.
 
+
+https://github.com/user-attachments/assets/f9969b1c-3e81-471f-8c90-e827adefdacb
+
+
+
 ---
 
 ### 1.9 Tower upgrade test
@@ -117,9 +145,13 @@ This test plan covers the core tower features for the tower defense game. Testin
   - Currency should be reduced from player for the specific upgrade cost
   - Given the specific upgrade path (damage, speed or range) the towers' stats should be increased respectively
 
+
+https://github.com/user-attachments/assets/cae334bd-64ce-4bf6-a9a9-f46b69d5304e
+
+
 ---
 
-### Example Visual Check for above tiles:
+### Example Visual Check for all above tiles:
 https://github.com/user-attachments/assets/0845a2aa-de83-4628-af05-02f4be4a29ac
 
 As seen above all test cases are working:
