@@ -19,23 +19,6 @@ Placement Zones:
 
 <img width="1280" height="828" alt="image" src="https://github.com/user-attachments/assets/1895e4a3-a314-4b17-b158-6ae940a6d567" />
 
-**Technical Details**
-
-**What Was Fixed**
-
-[Placement System]
-├── Water Tile Recognition ✅ FIXED
-│   ├── Cyan water tiles now recognized
-│   ├── Green water tiles now recognized  
-│   └── Beige shallow water now recognized
-│
-├── Tile Layer Detection ✅ FIXED
-│   └── Proper water layer identification
-│
-└── Collision Logic ✅ UPDATED
-    ├── Water = Placeable for Raft Tower
-    └── Land = Non-placeable for Raft Tower
-
 **Root Cause**
 
 * Issue: Water area tiles were not properly flagged as valid placement zones for Raft Tower
