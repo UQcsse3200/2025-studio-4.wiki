@@ -35,25 +35,8 @@ A component that displays one book category: Towers, Enemies, and Currencies.
 
 - **MVC Separation** → Game logic (currency) is independent of UI rendering.
 
-# Currency Types
-
-## Metal Scrap (Common)
-A basic and plentiful resource, scavenged from the battlefield. Useful for early upgrades and essential constructions.
-<img width="512" height="512" alt="metal-scrap-currency" src="https://github.com/user-attachments/assets/b8d6f550-61ef-4ac5-ba90-e39d52dd5781" />
-
-## Titanium Core (Rare)
-A rare and valuable resource, often obtained from tougher enemies. Needed for powerful upgrades and advanced technology.
-<img width="512" height="512" alt="titanium_core" src="https://github.com/user-attachments/assets/b4a68c9f-f87d-4a75-bcbf-118564b214c4" />
-
-## Neurochip (Epic)
-A highly advanced implant once designed to enhance human intelligence, now repurposed by AI to control and outsmart its creators. Extremely rare and vital for high-level upgrades.
-
-<img width="512" height="512" alt="neurochip" src="https://github.com/user-attachments/assets/d2006f1d-04ee-4cd2-ab9f-e202f1a7cb39" />
-
 # UML Diagram
-<img width="993" height="1023" alt="Currency drawio" src="https://github.com/user-attachments/assets/b0e7c843-e12f-4054-9f77-fda7472d2afa" />
-
-* `Component`: The superclass for all components in the game.
+<img width="2000" height="2200" alt="book-uml" src="https://github.com/user-attachments/assets/652a2d83-c9f1-49e0-937e-b7426450bdbc" />
 
 
 # Test Plan
