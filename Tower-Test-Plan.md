@@ -17,9 +17,8 @@ This test plan covers the core tower features for the tower defense game. Testin
   - Ghost tower is removed after placement.
 
 
-https://github.com/user-attachments/assets/793ab918-b09a-48ee-b170-8d28cc0cac8c
 
-
+---
 
 ### 1.2 Tower Validity Checks
 - **Objective:** Ensure towers cannot be placed on invalid tiles or overlapping other towers. 
@@ -30,9 +29,8 @@ https://github.com/user-attachments/assets/793ab918-b09a-48ee-b170-8d28cc0cac8c
   - Placement is rejected if on path or overlapping
   - placementActive remains true, and ghost tower remains for repositioning.
 
-https://github.com/user-attachments/assets/f1eaaca1-c3d1-40fc-8e08-a393cf5eb4c9
 
-
+---
 
 ### 1.3 Tower Currency Check
 - **Objective:** Verify that a tower can only be placed if the player has enough currency. 
@@ -43,9 +41,8 @@ https://github.com/user-attachments/assets/f1eaaca1-c3d1-40fc-8e08-a393cf5eb4c9
   - Tower is not placed
   - Player currency remains unchanged
 
-https://github.com/user-attachments/assets/c99b4ad3-51dc-498c-9fda-ffdc24df7dc5
 
-
+---
 
 ### 1.4 Tower Attack Functionality
 - **Objective:** Confirm that towers attack enemies correctly.
@@ -60,6 +57,8 @@ https://github.com/user-attachments/assets/c99b4ad3-51dc-498c-9fda-ffdc24df7dc5
   - Attack timer resets after firing.
 
 
+---
+
 ### 1.5 Tower Head Rotation
 - **Objective:** Ensure that towers with heads rotate to face targets correctly. 
 - **Test Method:**  
@@ -69,6 +68,9 @@ https://github.com/user-attachments/assets/c99b4ad3-51dc-498c-9fda-ffdc24df7dc5
 - **Expected Outcome:**
   - Head entity rotates toward the target direction.
   - Projectile is fired in the rotated direction.
+
+
+---
 
 ### 1.6 Tower Stats Test
 - **Objective:** Ensure towers respect their stats.
@@ -80,6 +82,8 @@ https://github.com/user-attachments/assets/c99b4ad3-51dc-498c-9fda-ffdc24df7dc5
   - Attack timer increments correctly between shots.
   - Check damage is matching the respective tower
 
+---
+
 ### 1.7 Multiple Towers Independent Test
 - **Objective:** Ensure multiple towers operate independently.
 - **Test Method:**  
@@ -89,6 +93,8 @@ https://github.com/user-attachments/assets/c99b4ad3-51dc-498c-9fda-ffdc24df7dc5
   - Each tower attacks only enemies in its range.
   - Each tower’s projectiles have correct type, speed, and lifetime.
   - Towers maintain independent attack timers.
+
+---
 
 ### 1.8 Ghost Tower Cancel Test
 - **Objective:** Validate that cancelling tower placement works.
@@ -100,6 +106,8 @@ https://github.com/user-attachments/assets/c99b4ad3-51dc-498c-9fda-ffdc24df7dc5
   - placementActive and needRelease flags are false.
   - Player can reattempt tower placement.
 
+---
+
 ### 1.9 Tower upgrade test
 - **Objective:** Validate that tower upgrades works
 - **Test Method:**  
@@ -108,6 +116,8 @@ https://github.com/user-attachments/assets/c99b4ad3-51dc-498c-9fda-ffdc24df7dc5
 - **Expected Outcome:**
   - Currency should be reduced from player for the specific upgrade cost
   - Given the specific upgrade path (damage, speed or range) the towers' stats should be increased respectively
+
+---
 
 ### Example Visual Check for above tiles:
 https://github.com/user-attachments/assets/0845a2aa-de83-4628-af05-02f4be4a29ac
