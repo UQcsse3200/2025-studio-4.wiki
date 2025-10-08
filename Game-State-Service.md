@@ -11,8 +11,8 @@ The Game State Service is a persistent service accessed via `ServiceLocator`. It
 - `void rewardStarsByHealth(double healthPercent)`: Grant stars based on % health remaining.
 -  `void setBase(Entity player)`: Register the current base entity (for health tracking).
 # Hero System
-- `enum HeroType { HERO, ENGINEER }`: type of heroes
-- `void setHeroUnlocked(HeroType hero)`: Mark a hero as unlocked.
+- `enum HeroType { HERO, ENGINEER }`: Define available hero types.
+- `void setHeroUnlocked(HeroType hero)`: Set hero as unlocked.
 - `void setSelectedHero(HeroType type)`: Set the active hero.
 - `HeroType getSelectedHero()`: Get the active hero.
 
