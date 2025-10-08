@@ -11,12 +11,14 @@ A component that displays a menu of books and provides navigation to each book c
 - Method `renderExitButton` creates the exit button to the main menu page.
 ---
 ## `BookComponent`
-A component that represents a book that contains multiple deck entries for different categories such as towers, enemies, and currencies. Each deck stores detailed stats or information for display in the book UI.
+A component that represents a book that contains multiple deck entries for different categories such as towers, enemies, and currencies. Each deck stores detailed stats or information for display in the book UI.<br>
 There are three types of `BookComponent`:
--`CurrencyBookComponent`: builds a currency book, loads information from currency.json and stores in the list of deck components.
--`TowerBookComponent`: builds a tower book, loads information from tower.json and stores in the list of deck components.
--`EnemyBookComponent`: builds a enemy book, loads information from enemy.json and stores in the list of deck components.
-- Method `getDecks` returns the list of deck components.
+- `CurrencyBookComponent`: builds a currency book, loads information from currency.json and stores in the list of deck components.
+- `TowerBookComponent`: builds a tower book, loads information from tower.json and stores in the list of deck components.
+- `EnemyBookComponent`: builds a enemy book, loads information from enemy.json and stores in the list of deck components.
+
+Method `getDecks` returns the list of `DeckComponent` instances.
+
 ---
 ## `BookDisplay` and `BookDisplayActions`
 A component that displays one book category: Towers, Enemies, and Currencies.
@@ -34,6 +36,10 @@ A component that displays one book category: Towers, Enemies, and Currencies.
 # UML Diagram
 <img width="2000" height="2200" alt="book-uml" src="https://github.com/user-attachments/assets/652a2d83-c9f1-49e0-937e-b7426450bdbc" />
 
+* `BookComponent`: Base class for all book category.
+* `TowerBookComponent`, `EnemyBookComponent`, `CurrencyBookComponent`: Specialized book types.
+* `BookDisplay`: Renders all decks corresponding to a specific book category and manages user interactions within the UI.
+* `MainBookDisplay`: Displays the main book menu and provides navigation between different book categories.
 
 # Test Plan
 https://github.com/UQcsse3200/2025-studio-4/wiki/Book-Test-Plan
