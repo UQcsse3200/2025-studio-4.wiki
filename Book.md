@@ -34,7 +34,7 @@ A component that displays one book category: Towers, Enemies, and Currencies.
 - **MVC Separation** → `BookComponent` handles data, `BookDisplay` handles presentation, and `MainBookDisplayActions` manages control and navigation.
 - **Single Responsibility Principle** → Clear division between configuration loading, display rendering, and navigation logic.
 # UML Diagram
-<img width="2000" height="2200" alt="book-uml" src="https://github.com/user-attachments/assets/652a2d83-c9f1-49e0-937e-b7426450bdbc" />
+<img width="1000" height="1100" alt="book-uml" src="https://github.com/user-attachments/assets/652a2d83-c9f1-49e0-937e-b7426450bdbc" />
 
 * `BookComponent`: Base class for all book category.
 * `TowerBookComponent`, `EnemyBookComponent`, `CurrencyBookComponent`: Specialized book types.
