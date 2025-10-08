@@ -20,7 +20,9 @@ Placement Zones:
 <img width="1280" height="828" alt="image" src="https://github.com/user-attachments/assets/1895e4a3-a314-4b17-b158-6ae940a6d567" />
 
 **Technical Details**
+
 **What Was Fixed**
+
 [Placement System]
 ├── Water Tile Recognition ✅ FIXED
 │   ├── Cyan water tiles now recognized
