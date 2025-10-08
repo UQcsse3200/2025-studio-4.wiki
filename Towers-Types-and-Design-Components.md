@@ -306,7 +306,46 @@ The Cavemen Tower is a long-range sniper manned by resourceful hunters. Though i
 **Lore:** Cavemen Towers are staffed by expert marksmen armed with guns salvaged from defeated AI bots. With sharp eyes and steady hands, they make sure nothing slips through their sights.
 
 ### **Pterodactyl Tower**
-<img width="300" height="300" alt="pterodactyl_tower" src="https://github.com/UQcsse3200/2025-studio-4/blob/9e622e891b7fdfbbbf61f84f1d309dd24ae356db/source/core/assets/images/towers/pteradactyl.png
+<img width="612" height="408" alt="pteradactyl" src="https://github.com/user-attachments/assets/c6c9959c-220f-4509-9fda-7999e5092b57" />
+
+The Pterodactyl Tower is a swift aerial defender that circles its nest in constant motion. From above, it bombards enemies in all directions with a barrage of bone spikes. While its individual shots deal moderate damage, its wide attack radius and relentless coverage make it a powerful guardian against swarming foes.
+
+- **Damage:** 5
+- **Range:** 3.0 units
+- **Cooldown:** 1.0 seconds
+- **Projectile Speed:** 15.0 units/sec
+- **Projectile Life:** range / speed
+- **Titanium Core Cost:** 50
+- **Role & Traits:** Area defense; excels at hitting multiple targets within close proximity, providing consistent 360° coverage. Ideal for protecting key structures or chokepoints from fast-moving or numerous enemies.
+**Lore:** Hatched from a relic nest of ancient beasts, the Pterodactyl Tower binds its fierce instincts to modern defense systems. Its wings never tire, and its piercing shrieks echo across the battlefield as it defends its territory with primal fury.
+
+### **Super Caveman Tower**
+<img width="123" height="94" alt="supercavemen" src="https://github.com/user-attachments/assets/aefffc06-bedd-4de7-90a7-3e3710d58230" />
+
+The Super Cavemen Tower is a hyper-powered hunter whose eyes blaze with deadly laser energy. It unleashes devastating beams that cut through enemies with unparalleled force, turning even the toughest foes into ash. Its sheer power makes it a fearsome presence on the battlefield, capable of breaking enemy lines single-handedly.
+
+- **Damage:** 15
+- **Range:** 5.0 units
+- **Cooldown:** 1.5 seconds
+- **Projectile Speed:** Instant
+- **Projectile Life:** N/A (beam hits instantly)
+- **Metal Scrap Cost:** 2000
+- **Role & Traits:** Heavy damage/dealer; excels at eliminating high-priority targets and punishing clustered enemies with precision laser strikes.
+**Lore:** Super Cavemen are the result of experimental enhancements on elite hunters. With eyes that burn with laser fury and muscles honed to perfection, they strike fear into all who dare approach their territory.
+
+### **Totem Tower**
+<img width="28" height="30" alt="totem" src="https://github.com/user-attachments/assets/679c9796-8b7b-48b2-9a41-09048b7c93b0" />
+
+The Totem Tower is a mystical artifact that radiates ancient energy across the battlefield. Rather than attacking directly, it empowers nearby towers, enhancing their strength and ensuring they perform at their peak. Its presence turns ordinary defenses into formidable threats.
+
+- **Damage:** 0
+- **Range:** 4.0 units
+- **Cooldown:** 0
+- **Projectile Speed:** 5.0 units/sec
+- **Projectile Life:** 2 seconds
+- **Titanium Core Cost:** 150
+- **Role & Traits:** Support/booster; excels at strengthening nearby towers, making it invaluable for amplifying overall defensive capabilities.
+**Lore:** Totem Towers are relics of a forgotten civilization, imbued with ancient magic that resonates with nearby machinery. Their mystical aura inspires and empowers all who stand within its influence.
 
 # UML Diagram
 <img width="1228" height="1134" alt="image" src="https://github.com/user-attachments/assets/7f902519-4735-4921-be85-04f932ee5b21" />
