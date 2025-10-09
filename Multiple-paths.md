@@ -22,6 +22,7 @@ The secondary route starts in the bottom-right, switches direction several times
 - (27,5) → (33,12) → (33,21) → (28,27) → (18,27) → (15,25) → (6,25) → (6,36)
 
 Every waypoint calls `markKeypoint` to place a marker on the `path-layer`, and each is added to `waypointList`, ensuring the runtime enemy movement follows the designed paths.
+<img width="600" height="590" alt="屏幕截图 2025-10-08 215546" src="https://github.com/user-attachments/assets/8ff7caae-119b-4548-9f84-9192fa6344ab" />
 
 ## Key Functions
 
