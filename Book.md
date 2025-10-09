@@ -1,6 +1,4 @@
 # Description
-The **Book System** introduces a guidebook that provides detailed information about towers, enemies, and currencies used in the main game. It follows an ECS-based design, where components handle the book’s display and interactive UI logic. Each book entry presents comprehensive details-such as stats, lore, images, and resource costs-for every type of tower, enemy, and currency in a structured and visually consistent manner.
-
 This feature introduces a **Book system** that allows players to explore in-game information about **Towers**, **Enemies**, and **Currencies**.
 
 From the **main menu**, players can click the **Book button** to open the **Book menu**, which displays three available books:
