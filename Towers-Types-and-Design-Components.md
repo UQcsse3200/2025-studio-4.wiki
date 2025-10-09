@@ -263,6 +263,10 @@ public void cancelPlacement() {
 ### **Bone Tower**  
 ![boneidle](https://github.com/user-attachments/assets/86ea79e9-ceb5-41d0-9a30-b52943014f5b)
 
+**Level 4**
+![skull4idle](https://github.com/user-attachments/assets/390fd62e-ffb6-451e-87d6-c5efcffef4dd)
+
+
 The Bone Tower is a sturdy, reliable defender made from ancient fossilized bones. It may not be the strongest, but its steady damage and decent range make it perfect for holding choke points and supporting other towers. Its projectiles are jagged bones hurled with deadly precision at approaching enemies.
 - **Damage:** 5  
 - **Range:** 3.0 units  
