@@ -412,8 +412,7 @@ The Frozen Mammoth Skull Tower harnesses the chilling power of an ancient giant 
 
 ### **Boulder Catapult Tower**
 
-<img width="300" height="300" alt="bouldercatapult" src="https://github.com/user-attachments/assets/6bc3173e-aa58-4c29-ae24-0e08469d19c3" />
-![catapaultfire](https://github.com/user-attachments/assets/4fd23cd7-3f5e-479c-9cae-7d6fb75eb8d7)
+![catapaultfire](https://github.com/user-attachments/assets/d0d6e77a-ae76-4068-9c06-3bca9224109a)
 
 The Boulder Catapult Tower is a massive siege engine designed to crush anything in its path. With each launch, it hurls enormous boulders that shatter on impact, damaging and staggering multiple enemies in a single strike. Though its rate of fire is slow, each shot delivers devastating area damage that can turn the tide of battle.
 
