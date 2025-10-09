@@ -41,7 +41,6 @@
 - Validates core score calculation and integration with player components.  
 - Confirms correct computation of base score (from kills) and bonus score (from health and towers).  
 - Ensures final score is non-negative and reflects session stats.  
-- Verifies `getCurrentGameScore()` returns accurate real-time data.
 
 ### **PlayerScoreComponentTest**
 - Tests score accumulation through `addPoints()` and `getScore()`.  
@@ -118,16 +117,34 @@ The Point System has been validated as a **stable, end-to-end scoring framework*
 
 ---
 
-## 🎬 8️⃣ Feature Demonstration Video
+## 8. Feature Demonstration Video
+### Video Overview
 
-**Video Overview:**  
-This short demo illustrates the Point System in action, covering:
-1. Real-time score updates as player defeats enemies.  
-2. Final score calculation on victory screen.  
-3. Automatic leaderboard submission and UI update.  
-4. Duplicate submission prevention demonstration.  
+This short demo illustrates the Point System and Leaderboard integration in two game outcomes:
 
-📹 **Watch the Demo:**  
+Defeat Case – player loses the game; leaderboard correctly displays 0 score.
+
+Victory Case – player wins; leaderboard displays the calculated final score.
+
+Note: The current build does not yet include real-time in-game score display, but final scores are accurately shown upon game completion.
+
+▶ Watch the Demos
+
+1️⃣ Defeat – Score = 0
+
+Demonstrates the leaderboard submission logic when the player fails the round.
+
+
+https://github.com/user-attachments/assets/de97d8b5-408c-484c-945a-00bdff8ff27e
+
+
+2️⃣ Victory – Score Calculation and Submission
+
+Shows successful score calculation and leaderboard update after winning the game.
+
+
+https://github.com/user-attachments/assets/aa669e34-f601-42e7-ac3a-f2e5a023ecca
+
 
 
 ---
