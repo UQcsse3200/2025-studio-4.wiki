@@ -1,144 +1,161 @@
-# Player Name Input
+#  Player Name & Avatar Selection System
 
 ---
 
-##  Overview
-A **UIComponent-based player name input screen**, shown in the **Main Menu** before starting the game.  
-It replaces the old `PlayerNameInputDialog` and provides a cleaner ECS-style integration with automatic service registration and event triggering.
+##  Overview  
+
+The **Player Name & Avatar Selection System** allows players to personalize their in-game identity before starting the game.  
+It combines **name input** and **avatar selection** in a unified ECS-based UI screen integrated into the **Main Menu**.  
+
+It allows players to input their name and choose an avatar before beginning the game, ensuring their profile is consistently used across leaderboard and achievements.
+<img width="468" height="671" alt="57992e6e640485dc8c4bd286a7d35d25" src="https://github.com/user-attachments/assets/3de1e74e-3a3c-4bc2-9c5d-1ab7f8fd9bdb" />
+
+
+Players can:  
+- Enter their display name.  
+- Choose one of four avatars.  
+- See their avatar and name displayed together in-game.  
+
+
+![微信图片_20251009115141_7198_27](https://github.com/user-attachments/assets/3f4fe536-5743-4539-b8af-f33db17a7718)
+
 
 ---
 
-##  User Story
-> As a player, I want to enter my name before starting the game  
-> so that my score and leaderboard entries are associated with me.
+## User Story  
+
+> As a player, I want to enter my name and select an avatar before starting the game,  
+> so that my leaderboard and achievements show my personalized identity.  
 
 ---
 
-##  Design Summary
+## 🧩 Design Summary  
 
 | Aspect | Description |
 |--------|--------------|
 | **Component** | `PlayerNameInputComponent` |
-| **Type** | `UIComponent` (attached to MainMenu entity) |
-| **Purpose** | Capture player’s display name, register `PlayerNameService`, and notify game start |
-| **Replacement** | Replaces `PlayerNameInputDialog` (Dialog-based old UI) |
-| **Style** | Uses `flat-earth-ui.json` skin |
-| **Flow** | Display → Input name → Save → Trigger `"playerNameConfirmed"` |
+| **Service** | `PlayerAvatarService`, `PlayerNameService` |
+| **Purpose** | Collect player name and avatar selection before gameplay |
+| **Integration** | Registers both `PlayerNameServiceImpl` and `PlayerAvatarServiceImpl` globally |
+| **Output Event** | `"playerProfileConfirmed"` → triggers game start |
+| **Default Behavior** | If no name or avatar selected, defaults to `"Player"` and `"avatar_1"` |
 
 ---
 
-##  UI Layout Spec
+## 🖥️ UI Layout  
 
 | Element | Description |
 |----------|--------------|
-| **Title** | “Enter Your Name” (white, title style) |
-| **Instruction** | “Please enter your name for the leaderboard” (light gray) |
-| **Input Field** | `TextField`, placeholder `"Your Name"`, max 20 chars |
-| **Button** | `"Start Game"` — confirms input |
-| **Default Name** | `"Player"` if field left empty |
-| **Keyboard Focus** | Auto-focus on `nameField` when shown |
-| **Error Handling** | Simplified — only replaces empty input with default name |
+| **Title** | “Create Your Character” |
+| **Name Field** | Input text field, placeholder `"Enter Your Name"` |
+| **Avatar Grid** | 2×2 layout showing four avatars |
+| **Selection Highlight** | Red outline around selected avatar |
+| **Buttons** | `"Confirm"` and `"Cancel"` |
+| **Default Avatar** | The first avatar (“Knight”) is selected by default |
 
+# 
 ---
 
-##  Behaviour / Flow
+##  Behaviour Flow  
 
-1. The Main Menu screen initializes the `PlayerNameInputComponent`.
-2. Component checks if `PlayerNameService` exists — if not, registers `PlayerNameServiceImpl`.
-3. Displays name input UI (title, instruction, text field, and button).
-4. When player clicks **Start Game**:
-   - Reads and trims input text.
-   - If empty → sets name to `"Player"`.
-   - Saves it via `PlayerNameService.setPlayerName(name)`.
-   - Triggers ECS event `"playerNameConfirmed"`.
-5. Main Menu (or Game Controller) listens for this event to transition into the game.
-<img width="400" height="600" alt="fbc9e755ca829b8fabeb30f4335b0439" src="https://github.com/user-attachments/assets/b4f2f7a6-5572-446c-812e-defbfbc33cbc" />
+1. The main menu creates the `PlayerNameInputComponent`.  
+2. Both name and avatar services are initialized:  
+   ```java
+   if (ServiceLocator.getPlayerNameService() == null)
+       ServiceLocator.registerPlayerNameService(new PlayerNameServiceImpl());
+   if (ServiceLocator.getPlayerAvatarService() == null)
+       ServiceLocator.registerPlayerAvatarService(new PlayerAvatarServiceImpl());
+3.Player enters name and selects an avatar.
 
+4.On Confirm:
 
----
-## 🧩 Implementation Details
+   * Empty name → defaults to "Player".
 
-### 1. Core Logic — Name Handling
-This section defines how the player's name is processed and stored.
+   * Avatar selection saved via PlayerAvatarService.setPlayerAvatar(id).
 
-- Reads the input from `TextField`.
-- If the field is empty, assigns default name `"Player"`.
-- Logs the name for debugging.
-- Stores the name globally via `PlayerNameService`.
-- Triggers ECS event `"playerNameConfirmed"` to start the game transition.
+   * Triggers "playerProfileConfirmed" event with both name and avatar info.
 
+5.Game transitions to main gameplay screen.
+
+## Key Implementation Details
+### 1️⃣ PlayerNameInputComponent — Name & Avatar Logic
 ```java
-private void handleNameConfirm() {
+private void handleProfileConfirm() {
     String playerName = nameField.getText().trim();
+    if (playerName.isEmpty()) playerName = "Player";
 
-    if (playerName.isEmpty()) {
-        playerName = "Player";
-        logger.info("No name entered, using default: {}", playerName);
+    // Save name and avatar
+    ServiceLocator.getPlayerNameService().setPlayerName(playerName);
+    ServiceLocator.getPlayerAvatarService().setPlayerAvatar(selectedAvatarId);
+
+    logger.info("Player: {} with avatar {}", playerName, selectedAvatarId);
+    entity.getEvents().trigger("playerProfileConfirmed", playerName, selectedAvatarId);
+}
+```
+
+### 2️⃣ PlayerAvatarService Interface
+```java
+public interface PlayerAvatarService {
+    void setPlayerAvatar(String avatarId);
+    String getPlayerAvatar();
+    String[] getAvailableAvatars();
+    String getAvatarImagePath(String avatarId);
+    String getAvatarDisplayName(String avatarId);
+}
+```
+### 3️⃣ PlayerAvatarServiceImpl
+```java
+public class PlayerAvatarServiceImpl implements PlayerAvatarService {
+    private static final String DEFAULT_AVATAR = "avatar_1";
+    private static final String[] AVAILABLE_AVATARS = {"avatar_1", "avatar_2", "avatar_3", "avatar_4"};
+    private static final String[] AVATAR_DISPLAY_NAMES = {"Knight", "Mage", "Warrior", "Archer"};
+    private static final String[] AVATAR_IMAGE_PATHS = {
+        "images/profile1.png", "images/profile2.png", "images/profile3.png", "images/profile4.png"
+    };
+    private String playerAvatar = DEFAULT_AVATAR;
+
+    @Override
+    public void setPlayerAvatar(String avatarId) {
+        for (String a : AVAILABLE_AVATARS) {
+            if (a.equals(avatarId)) { playerAvatar = avatarId; return; }
+        }
+        playerAvatar = DEFAULT_AVATAR;
     }
 
-    ServiceLocator.getPlayerNameService().setPlayerName(playerName);
-    logger.info("Player name set to: {}", playerName);
-
-    // Notify game logic
-    entity.getEvents().trigger("playerNameConfirmed", playerName);
+    @Override
+    public String getAvatarImagePath(String avatarId) {
+        switch (avatarId) {
+            case "avatar_2": return AVATAR_IMAGE_PATHS[1];
+            case "avatar_3": return AVATAR_IMAGE_PATHS[2];
+            case "avatar_4": return AVATAR_IMAGE_PATHS[3];
+            default: return AVATAR_IMAGE_PATHS[0];
+        }
+    }
 }
 ```
-### 2. Service Registration
+Displays both player name and avatar image in the top-left corner during gameplay.
 
-Ensures that the player name service exists globally before the component starts.
-This prevents NullPointerException when other systems try to access the player name.
-```java
-if (ServiceLocator.getPlayerNameService() == null) {
-    ServiceLocator.registerPlayerNameService(new PlayerNameServiceImpl());
-}
-```
+## 🧩 Integration with Leaderboard & Achievement Systems
 
-### 3. UI Structure
+The selected player name and avatar are stored globally.
 
-Uses LibGDX Table layout to arrange UI elements vertically.
-The design centers the title, instruction, text field, and confirmation button neatly on the screen.
-```java
-table = new Table();
-table.setFillParent(true);
+The Leaderboard UI retrieves and displays them in ranking entries.
 
-table.add(titleLabel).padBottom(20).row();
-table.add(instructionLabel).padBottom(15).row();
-table.add(nameField).width(300).height(40).padBottom(20).row();
-table.add(confirmButton).width(200).height(50);
-```
+The Achievement UI reuses the same avatar for player identity consistency.
 
-### 4. Integration with Main Menu Screen
-
-The main menu listens for the "playerNameConfirmed" event.
-Once triggered, it transitions the player into the main gameplay scene.
-```java
-entity.getEvents().addListener("playerNameConfirmed", (String name) -> {
-    logger.info("Starting game with player: {}", name);
-    screenManager.pushScreen("game", "fade");
-});
-```
----
+***
 
 
-## 🧭 Developer Notes
+## Summary
 
-- Keep the **Dialog version** only if you plan to support **renaming** or **editing name** during gameplay.
-- For startup flow, always prefer `PlayerNameInputComponent` — it integrates cleanly with ECS.
-- Ensure `PlayerNameServiceImpl` is registered before leaderboard or score logic runs.
-- Component can be shown/hidden via:
-  ```java
-  component.show();
-  component.hide();
-  ```
+This system ensures a seamless personalized experience for every player by integrating:
 
----
+  *  Player Name Input
 
-##  Summary
+  *  Avatar Selection
 
-This system connects UI, service registration, and ECS event handling to ensure:
+  *  Global ECS Service Registration
 
-* Player name persistence across the game
+  *  Leaderboard & Achievement synchronization
 
-* Clean communication between UI and game logic
-
-* Safe initialization without service dependency errors
+It provides both functional reliability and visual identity across the entire game.
