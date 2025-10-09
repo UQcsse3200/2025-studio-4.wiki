@@ -261,7 +261,7 @@ public void cancelPlacement() {
 # Tower Types
 
 ### **Bone Tower**  
-<img width="300" height="300" alt="bone_tower" src="https://github.com/UQcsse3200/2025-studio-4/blob/9e622e891b7fdfbbbf61f84f1d309dd24ae356db/source/core/assets/images/bone.png" />
+![boneidle](https://github.com/user-attachments/assets/86ea79e9-ceb5-41d0-9a30-b52943014f5b)
 
 The Bone Tower is a sturdy, reliable defender made from ancient fossilized bones. It may not be the strongest, but its steady damage and decent range make it perfect for holding choke points and supporting other towers. Its projectiles are jagged bones hurled with deadly precision at approaching enemies.
 - **Damage:** 5  
@@ -276,7 +276,9 @@ The Bone Tower is a sturdy, reliable defender made from ancient fossilized bones
 ---
 
 ### **Dino Tower**  
-<img width="300" height="300" alt="bone_tower" src="https://github.com/UQcsse3200/2025-studio-4/blob/9e622e891b7fdfbbbf61f84f1d309dd24ae356db/source/core/assets/images/dino.png" />
+![dinoidle](https://github.com/user-attachments/assets/197cebf3-bfbf-462e-9d0c-9be1c6d01c15) 
+![dinofire](https://github.com/user-attachments/assets/5e14f09b-5fac-40cf-a55c-6e2b9136d308)
+
 
 The Dino Tower channels the raw power of prehistoric predators. Its short range forces it to fight up close, but its fiery projectiles can take down even the toughest enemies in seconds. This tower is perfect for high-risk, high-reward positions where enemies cluster together.
 
@@ -308,7 +310,8 @@ The Cavemen Tower is a long-range sniper manned by resourceful hunters. Though i
 ---
 
 ### **Pterodactyl Tower**
-<img width="300" height="300" alt="pteradactyl" src="https://github.com/user-attachments/assets/c6c9959c-220f-4509-9fda-7999e5092b57" />
+![flyingdinoidle](https://github.com/user-attachments/assets/8e748532-25a8-4dd0-ad1c-14c49f2f5a9e)
+
 
 The Pterodactyl Tower is a swift aerial defender that circles its nest in constant motion. From above, it bombards enemies in all directions with a barrage of bone spikes. While its individual shots deal moderate damage, its wide attack radius and relentless coverage make it a powerful guardian against swarming foes.
 
@@ -324,7 +327,8 @@ The Pterodactyl Tower is a swift aerial defender that circles its nest in consta
 ---
 
 ### **Super Caveman Tower**
-<img width="300" height="300" alt="idle_1-3" src="https://github.com/user-attachments/assets/5e38df31-042b-4845-9ce2-cadddc7fed43" />
+![superidle](https://github.com/user-attachments/assets/703e8af9-b132-4b08-b695-d12425b56200)
+![superfire](https://github.com/user-attachments/assets/4900d5db-25e6-4d03-ad6d-28cb674a88e3)
 
 The Super Cavemen Tower is a hyper-powered hunter whose eyes blaze with deadly laser energy. It unleashes devastating beams that cut through enemies with unparalleled force, turning even the toughest foes into ash. Its sheer power makes it a fearsome presence on the battlefield, capable of breaking enemy lines single-handedly.
 
@@ -340,7 +344,7 @@ The Super Cavemen Tower is a hyper-powered hunter whose eyes blaze with deadly l
 ---
 
 ### **Totem Tower**
-<img width="300" height="300" alt="idle_1-2" src="https://github.com/user-attachments/assets/30921a47-b9b9-49c2-ac3a-9127aa114437" />
+![totemidle](https://github.com/user-attachments/assets/082fadc1-f11c-4b6f-99b2-9ca21b3b5f67)
 
 The Totem Tower is a mystical artifact that radiates ancient energy across the battlefield. Rather than attacking directly, it empowers nearby towers, enhancing their strength and ensuring they perform at their peak. Its presence turns ordinary defenses into formidable threats.
 
@@ -356,7 +360,7 @@ The Totem Tower is a mystical artifact that radiates ancient energy across the b
 ---
 
 ### **Bank Tower**
-<img width="300" height="300" alt="idle_1" src="https://github.com/user-attachments/assets/1b6bbb58-b206-4a70-8063-8736656b539a" />
+![bankidle](https://github.com/user-attachments/assets/82e0a671-15aa-436a-969d-4acdcfae1347)
 
 The Bank Tower is a strategic financial hub that generates a steady flow of currency for the player. While it does not engage enemies directly, its reliable income allows for faster tower upgrades and the deployment of powerful defenses.
 
@@ -373,7 +377,7 @@ The Bank Tower is a strategic financial hub that generates a steady flow of curr
 
 ### **Raft Tower**
 
-<img width="300" height="300" alt="raft" src="https://github.com/user-attachments/assets/9e6c958c-85e4-4c8b-84d1-f1c5bae50243" />
+![shipidle](https://github.com/user-attachments/assets/91eb6358-cbfc-4161-9d1e-4e64cb16500f)
 
 The Raft Tower is a sturdy Viking vessel that patrols the waters with a skilled archer aboard. From its floating platform, it unleashes a steady volley of arrows at approaching enemies, providing crucial coverage over aquatic terrain where other towers cannot stand.
 
@@ -390,7 +394,8 @@ The Raft Tower is a sturdy Viking vessel that patrols the waters with a skilled 
 
 ### **Frozen Mammoth Skull Tower**
 
-<img width="300" height="300" alt="frozenmamoothskull" src="https://github.com/user-attachments/assets/86ba6da5-dd4b-4a93-b164-8c57d016c7fb" />
+![mammothidle](https://github.com/user-attachments/assets/57d94e72-aa3a-43d0-86a3-e77b0e61b60a)
+![mammoth fire](https://github.com/user-attachments/assets/a0e49e33-eaca-458f-868c-0ae0f7568f8a)
 
 The Frozen Mammoth Skull Tower harnesses the chilling power of an ancient giant preserved in ice. With each blast, it hurls shards of frozen energy that slow and weaken enemies caught in their path. Its icy aura makes it a formidable tool for controlling large groups and delaying enemy advances.
 
@@ -408,6 +413,7 @@ The Frozen Mammoth Skull Tower harnesses the chilling power of an ancient giant 
 ### **Boulder Catapult Tower**
 
 <img width="300" height="300" alt="bouldercatapult" src="https://github.com/user-attachments/assets/6bc3173e-aa58-4c29-ae24-0e08469d19c3" />
+![catapaultfire](https://github.com/user-attachments/assets/4fd23cd7-3f5e-479c-9cae-7d6fb75eb8d7)
 
 The Boulder Catapult Tower is a massive siege engine designed to crush anything in its path. With each launch, it hurls enormous boulders that shatter on impact, damaging and staggering multiple enemies in a single strike. Though its rate of fire is slow, each shot delivers devastating area damage that can turn the tide of battle.
 
@@ -423,11 +429,8 @@ The Boulder Catapult Tower is a massive siege engine designed to crush anything 
 ---
 
 ### **Village Shaman Tower**
-
-<img width="400" height="400" alt="idle_1" src="https://github.com/user-attachments/assets/8494756a-deb3-4d93-82dc-624f5cf2a99e" />
-<img width="400" height="400" alt="idle_2" src="https://github.com/user-attachments/assets/c6655263-d9e2-41b0-8fa3-4a97f40d7bcc" />
-
-
+![sharmanidle](https://github.com/user-attachments/assets/66f5d0b7-f03f-4a1d-8a33-f1ccfef882fc)
+![shamanfire](https://github.com/user-attachments/assets/07559ac9-428c-415a-b669-097e8a7406d2)
 
 The Village Shaman Tower is a conduit of ancient mystical energy, wielding the raw power of nature itself. It fires bursts of magic that arc between enemies, chaining lightning across the battlefield to strike multiple foes at once. Its attacks are unpredictable yet devastating, making it a valuable asset against clustered waves.
 
