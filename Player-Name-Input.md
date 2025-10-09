@@ -8,7 +8,9 @@ The **Player Name & Avatar Selection System** allows players to personalize thei
 It combines **name input** and **avatar selection** in a unified ECS-based UI screen integrated into the **Main Menu**.  
 
 It allows players to input their name and choose an avatar before beginning the game, ensuring their profile is consistently used across leaderboard and achievements.
+
 <img width="468" height="671" alt="57992e6e640485dc8c4bd286a7d35d25" src="https://github.com/user-attachments/assets/3de1e74e-3a3c-4bc2-9c5d-1ab7f8fd9bdb" />
+
 
 
 Players can:  
