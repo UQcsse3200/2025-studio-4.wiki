@@ -82,3 +82,5 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [Game Victory Cutscene](game-victory-cutscene)
 * Game Over Cutscene
   * [Game Over Cutscene](game-over-cutscene)
+* Difficulty Selection
+ * [Difficulty-selection](Difficulty-Selection)
