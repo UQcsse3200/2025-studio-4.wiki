@@ -294,8 +294,10 @@ The Dino Tower channels the raw power of prehistoric predators. Its short range 
 ---
 
 ### **Cavemen Tower**  
-<img width="581" height="782" alt="idle1_1" src="https://github.com/user-attachments/assets/085df5cb-b56f-496c-9b69-ec01a7a0373e" />
-![caveman4fire](https://github.com/user-attachments/assets/33794108-a918-49ea-920b-9bf84cd5c3ac)
+
+![caveman4fire](https://github.com/user-attachments/assets/b36decdc-2157-44a8-8358-4e7a6f2bc42d)
+<img width="581" height="782" alt="idle1_1" src="https://github.com/user-attachments/assets/9cc4cd32-65a3-41e2-bff9-65d573e46899" />
+
 
 The Cavemen Tower is a long-range sniper manned by resourceful hunters. Though its damage is modest, it picks off enemies from a distance using firearms scavenged from fallen AI bots. It excels at softening enemies before they reach the front lines.
 
