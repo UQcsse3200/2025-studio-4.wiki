@@ -45,14 +45,14 @@ All customisation options are cosmetic and do not affect gameplay mechanics, ens
 ### Technical Implementation
 
 **Settings Persistence:**
-'''java
+```java
 // UserSettings.java
 public static class Settings {
     public String heroSkin = "default";
     public String heroWeapon = "default";
     public String heroEffect = "default";
 }
-'''
+   ```
 **Dynamic Application:**
 * Customisation applied on hero entity creation
 * Real-time updates via event system when settings change
@@ -60,9 +60,10 @@ public static class Settings {
 * Compatible with both RotatingTextureRenderComponent and TextureRenderComponent
 
 **Event System:**
-'''java
+```java
 entity.getEvents().addListener("settingsChanged", this::onSettingsChanged);
-'''
+   ```
+
 ### File Management
 
 **Component Files:**
@@ -78,5 +79,81 @@ entity.getEvents().addListener("settingsChanged", this::onSettingsChanged);
 
 ### Usage Guidelines
 **For Developers**
-1. **Add new skin option:**
+**1. Add new skin option:**
+```java
+private String getSkinPath(String skin) {
+    switch (skin.toLowerCase()) {
+        case "newskin":
+            return "images/hero/newskin.png";
+        // ... existing cases
+    }
+}
+   ```
+**2. Add HeroCustomizationComponent to heroes:**
+```java
+Entity hero = new Entity()
+    .addComponent(new RotatingTextureRenderComponent(cfg.heroTexture))
+    .addComponent(new HeroCustomizationComponent());  // Auto-applies settings
+   ```
+**3. Trigger settings update:**
+```java
+entity.getEvents().trigger("settingsChanged");
+   ```
+
+**4. Access current customisation:**
+```java
+HeroCustomizationComponent customization = hero.getComponent(HeroCustomizationComponent.class);
+String currentSkin = customization.getCurrentSkin();
+String currentWeapon = customization.getCurrentWeapon();
+String currentEffect = customization.getCurrentEffect();
+   ```
+**5. Test all options:**
+```java
+@Test
+void shouldHandleAllSkinOptions() {
+    String[] skins = {"default", "warrior", "mage", "archer", "assassin", "samurai"};
+    for (String skin : skins) {
+        settings.heroSkin = skin;
+        // Verify application
+    }
+}
+   ```
+### For Players
+**Accessing Customisation:**
+* Open Settings menu from main menu or pause menu
+* Scroll to "Hero Customization" section (yellow title)
+* Select preferred options from dropdown menus
+* Click "Apply" to save changes
+
+**Weapon Selection:**
+* Choose from dropdown: "Normal Sword", "Weapon 2", "Weapon 3"
+* Changes bullet/projectile appearance for all hero attacks
+
+**Sound Effect Selection:**
+* Choose from dropdown: "Sound 1", "Sound 2", "Sound 3"
+* Changes audio feedback for hero weapon firing
+
+**Settings Persistence:**
+* Selections saved automatically to CSSE3200Game.preferences.json
+* Applied to all future hero placements
+* Persists across game sessions and restarts
+
+**In-Game Application:**
+* New customisation applies to next hero placed
+* Existing heroes retain their appearance
+* No need to restart game - changes apply immediately
+
+**Gameplay Impact:**
+* Purely cosmetic - no stat changes
+* All skins have identical hitboxes
+* All weapons deal same damage
+* All sounds are purely aesthetic
+
+### UML Class Diagram
+![Hero](https://github.com/user-attachments/assets/4d533168-78d8-46f9-98bb-d9967b834cf6)
+
+### Video Demo
+
+https://github.com/user-attachments/assets/4b3532a3-5f2f-4662-acd8-b6a6805247f4
+
 
