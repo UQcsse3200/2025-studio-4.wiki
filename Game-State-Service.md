@@ -60,4 +60,5 @@ Stars serve as the main **currency** for unlocking heroes.
 Add new persistent fields with clear getters/setters/update methods. Common extensions: additional currencies, per-level stats, or other hero progression.
 
 # UML Diagram
-<img width="276" height="368" alt="image" src="https://github.com/user-attachments/assets/4817475b-cab9-4b58-886c-edf9122c302d" />
+
+<img width="835" height="642" alt="service drawio" src="https://github.com/user-attachments/assets/ae462839-8efd-403f-b238-f74bf5305873" />
