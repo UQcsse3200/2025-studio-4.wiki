@@ -438,9 +438,7 @@ The Village Shaman Tower is a conduit of ancient mystical energy, wielding the r
 * **Lore:** The Village Shaman Tower draws its strength from ancient spirits and forgotten rituals. Guided by wisdom older than time, its chants summon lightning and energy from the skies, striking down enemies with divine precision.
 
 ---
-
-
 # UML Diagram
-<img width="1228" height="1134" alt="image" src="https://github.com/user-attachments/assets/7f902519-4735-4921-be85-04f932ee5b21" />
+<img width="500" height="500" alt="idle_1" src="https://github.com/user-attachments/assets/ceb68da7-7ad5-4f7f-9270-3e3261f5162d" />
 
 ***
