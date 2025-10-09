@@ -78,6 +78,3 @@ A component that displays one book category: Towers, Enemies, and Currencies.
 * `TowerBookComponent`, `EnemyBookComponent`, `CurrencyBookComponent`: Specialized book types.
 * `BookDisplay`: Renders all decks corresponding to a specific book category and manages user interactions within the UI.
 * `MainBookDisplay`: Displays the main book menu and provides navigation between different book categories.
-
-# Test Plan
-https://github.com/UQcsse3200/2025-studio-4/wiki/Book-Test-Plan
