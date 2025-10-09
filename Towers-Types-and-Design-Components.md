@@ -451,6 +451,6 @@ The Village Shaman Tower is a conduit of ancient mystical energy, wielding the r
 
 ---
 # UML Diagram
-<img width="500" height="500" alt="idle_1" src="https://github.com/user-attachments/assets/ceb68da7-7ad5-4f7f-9270-3e3261f5162d" />
+<img width="500" height="500" alt="idle_1" src="<img width="1016" height="514" alt="image" src="https://github.com/user-attachments/assets/5da59199-9a78-480e-9298-56188adc053a" />" />
 
 ***
