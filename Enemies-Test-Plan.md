@@ -313,6 +313,16 @@ See below the fixed texture for the boss enemy such that it is not a "black box"
 <img width="750" height="451" alt="Screenshot 2025-10-07 at 14 56 25" src="https://github.com/user-attachments/assets/e30dc0cb-c27d-4784-b100-e7972e160d2b" />
 
 Boss Enemy now loads in the game:
+
 ![Boss Screen Recording](https://github.com/user-attachments/assets/9f4de50d-3f32-4ae9-a52f-1c8ac19b553b)
+
+Grunt enemy speeds up when health decreases:
+
+![Grunt Speed Testing](https://github.com/user-attachments/assets/a39da2c2-3479-443d-8934-afa27fe7ce51)
+
+Tank enemy shoots at and destroys tower projectiles when projectile within range:
+
+![Tank Screen Recording](https://github.com/user-attachments/assets/b2c62738-67d4-4f10-a6bd-51f924a5d57c)
+
 
 
