@@ -424,7 +424,10 @@ The Boulder Catapult Tower is a massive siege engine designed to crush anything 
 
 ### **Village Shaman Tower**
 
-<img width="300" height="400" alt="villageshaman" src="https://github.com/user-attachments/assets/35e3af00-bec2-4bd1-9103-f22cd5a7c3bd" />
+<img width="400" height="400" alt="idle_1" src="https://github.com/user-attachments/assets/8494756a-deb3-4d93-82dc-624f5cf2a99e" />
+<img width="400" height="400" alt="idle_2" src="https://github.com/user-attachments/assets/c6655263-d9e2-41b0-8fa3-4a97f40d7bcc" />
+
+
 
 The Village Shaman Tower is a conduit of ancient mystical energy, wielding the raw power of nature itself. It fires bursts of magic that arc between enemies, chaining lightning across the battlefield to strike multiple foes at once. Its attacks are unpredictable yet devastating, making it a valuable asset against clustered waves.
 
