@@ -8,7 +8,8 @@ It connects the game UI with backend ranking data and allows players to review t
 This system integrates seamlessly with the existing `ServiceLocator` architecture, ensuring easy access to the leaderboard service across game components.
 
 ###  In-Game Leaderboard UI
-<img width="650" height="402" alt="微信图片_20251008172721_752_243" src="https://github.com/user-attachments/assets/cd47529c-b21f-40f7-a2c8-e4494859af68" />
+<img width="700" height="400" alt="ede4c9a5effb2219cfef6cb43e242560" src="https://github.com/user-attachments/assets/b8520be8-2a31-4f46-b3fc-845126338d62" />
+
 
 *Figure: The in-game leaderboard popup showing player ranking, score, time, and achievement icons.*
 
