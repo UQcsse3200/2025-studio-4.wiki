@@ -320,7 +320,7 @@ Grunt enemy speeds up when health decreases:
 
 ![Grunt Speed Testing](https://github.com/user-attachments/assets/a39da2c2-3479-443d-8934-afa27fe7ce51)
 
-Tank enemy shoots at and destroys tower projectiles when projectile within range:
+Tank enemy shoots at tower projectiles when the tower projectile is within range:
 
 ![Tank Screen Recording](https://github.com/user-attachments/assets/b2c62738-67d4-4f10-a6bd-51f924a5d57c)
 
