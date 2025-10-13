@@ -247,50 +247,68 @@ Steps:
 ## Sprint 4
 The test plan for sprint 4 is subject to consultation with all development teams in the sprint review meeting post-sprint 3. Therefore, the sprint 4 test plan is left blank, but will likely consist of tests that determine the user friendliness and refinement of the current product.
 
-### Test Case 1:
-Objective:
+### Test Case 1: DiagonalMovementSpeed
+Objective: To validate that diagonal movement speed is normalised and equal to horizontal and vertical movement speeds.
 
 Steps:
-1. 
-2. 
-3. 
-4. 
+1. Create a unit test class for enemy movement speed calculations.
+2. Instantiate an enemy with a fixed speed value.
+3. Simulate movement in horizontal, vertical, and diagonal directions.
+4. Assert the distance traveled diagonally equals the distance traveled horizontally or vertically.
 
-### Test Case 2:
-Objective:
-
-Steps:
-1. 
-2. 
-3. 
-4. 
-
-### Test Case 3:
-Objective:
+### Test Case 2: EnemyStatBalancing
+Objective: To validate that enemy stats have been adjusted appropriately for balanced difficulty and enjoyable gameplay.
 
 Steps:
-1. 
-2. 
-3. 
-4. 
+1. Create a unit test for enemy stat validation.
+2. Instantiate all enemy types at various difficulty levels.
+3. Assert that health, damage, and speed values match specification.
+4. Verify enemies are challenging but fair across different difficulty settings.
 
-### Test Case 4:
-Objective:
-
-Steps:
-1. 
-2. 
-3. 
-4. 
-
-### Test Case 5:
-Objective:
+### Test Case 3: EnemyDeathSounds
+Objective: To validate that enemies play unique sounds appropriate to their type given the relevant trigger.
 
 Steps:
-1. 
-2. 
-3. 
-4. 
+1. Launch the game in a development environment.
+2. Spawn different enemy types in the game world and listen for sounds.
+3. Listen to sounds as they are attacked, attack, and traverse.
+4. Defeat each enemy type and listen for sounds.
+5. Very that each enemy type plays its designated sounds.
+
+### Test Case 4: SoundAnimationSynchronisation
+Objective: To validate that enemy sound effects are synchronised with their corresponding animations.
+
+Steps:
+1. Launch the game in a development environment
+2. Spawn enemies and trigger various animation states (idle, walking, attacking, damaged, defeated).
+3. Observe and listen to verify that sound align with animation timing.
+
+### Test Case 5: ManualWaveStart
+Objective: To validate that waves start only when the player presses the designated button, rather than automatically after a timer.
+
+Steps:
+1. Launch the game in a development environment.
+2. Verify no new wave begins automatically.
+3. Press the wave start button and verify that the wave immediately begins.
+
+### Test Case 6: WaveUIDisplay
+Objective: To validate that UI elements correctly display wave status, including current wave number, total waves, and spawning indicators.
+
+Steps:
+1. Launch the game in a development environment.
+2. Observe UI before, during, and after wave spawns.
+3. Verify that the UI displays the current wave number.
+4. Assert that wave counters update correctly as waves progress and that UI provides clear feedback to player.
+
+### Test Case 7: ComprehensivePauseFunctionality
+Objective: To validate that all game systems properly respond to pause/unpause commands without any subsystems continuing to run.
+
+Steps:
+1. Launch the game in a development environment.
+2. Start active gameplay with enemies, towers, heroes, sound effects, animations, and timers running.
+3. Pause the game and systematically verify that all systems are frozen: enemy movement, tower firing, sound effects (except UI sounds), animations, timers, and game logic.
+4. Resume the game and verify that all systems seamlessly continue from their paused state.
+5. Assert that no desynchronisation, skipped frames, or logic errors occur during pause/unpause transitions.
 
 ## Validation
 
