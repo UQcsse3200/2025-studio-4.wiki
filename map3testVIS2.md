@@ -28,8 +28,11 @@ Placement Zones:
 * Issue: Water area tiles were not properly flagged as valid placement zones for Raft Tower
 * Impact: Players unable to place water-specific defensive structures
 * Fix: Updated tile classification system to recognize all water variants as valid placement areas
+**Test Summary
 
-**Test Summary**
+https://github.com/user-attachments/assets/d4e95375-303d-45dd-85bd-962808fde4b5
+
+**
 
 Status: ✅ PASSED - Issue Resolved
 The water area placement fix successfully enables Raft Tower deployment across all designated water tiles. The tile recognition system now properly identifies cyan, green, and beige zones as valid water areas, while maintaining appropriate restrictions on land tiles. This fix restores full functionality to water-based defensive structures and improves strategic gameplay options.
