@@ -113,4 +113,5 @@ The **Game Victory Cutscene**  is a multi-stage celebration sequence that reward
 
 # UML Diagram
 
-![Level Select](https://github.com/user-attachments/assets/08edeaca-b5ae-46e1-a3f3-52ab8b959889)
+
+![GameVictoryCutscene](https://github.com/user-attachments/assets/33dec18b-4e21-42f6-a4b6-dec5dea1b40b)
