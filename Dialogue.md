@@ -1,11 +1,7 @@
 # Dialogue System
 
 ## Overview
-- The intro dialogue feature is driven by `IntroDialogueComponent`, a Scene2D UI overlay that pauses gameplay, walks through scripted lines, and resumes the game via a completion callback (`source/core/src/main/com/csse3200/game/components/maingame/IntroDialogueComponent.java:37`).
-- Dialogue content is described with `DialogueEntry` records and grouped per map in `DialogueConfig`, allowing dynamic substitution of the player’s name and avatar through `ServiceLocator`-backed services (`source/core/src/main/com/csse3200/game/components/maingame/DialogueConfig.java:10`).
-- `DialogueAudioManager` centralises audio preloading and playback so each line can ship with narration or effects and respect the player’s sound settings (`source/core/src/main/com/csse3200/game/components/maingame/DialogueAudioManager.java:19`).
-
-# Dialogue System
+- The dialogue system wraps story-driven conversations in a reusable IntroDialogueComponent. When a map spawns this component, it pauses world time, shows a dimmed overlay with character portraits and names, and steps through a scripted list of DialogueEntry objects. Each entry can define text, speaker metadata, background art, and optional voice lines managed by DialogueAudioManager. Once the player finishes or skips the dialogue, the component restores the original time scale, cleans up UI resources, and runs a caller-provided callback so gameplay can continue (for example, enabling tower placement or starting enemy waves).
 
 ## Core Components
 - `IntroDialogueComponent`: Builds a Scene2D overlay, pauses gameplay, walks through scripted lines, and runs a completion callback to resume the game.
