@@ -35,4 +35,4 @@ The dialogue system wraps story-driven conversations in a reusable IntroDialogue
 - Input listeners absorb clicks on the overlay to avoid interacting with world UI beneath the dialogue.
 
 # UML Diagram
-<img width="1106" height="500" alt="image" src="https://github.com/user-attachments/assets/b4a1c7f0-07eb-4525-9c1f-93a5766760c1" />
+<img width="922" height="417" alt="image" src="https://github.com/user-attachments/assets/b4a1c7f0-07eb-4525-9c1f-93a5766760c1" />
