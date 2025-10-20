@@ -30,6 +30,7 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [Game Screens Test](Game-Screens-Test)
 * Map/Path Design
   * [**Path**](Path)
+  * [**Pre-Battle Dialogue**](Dialogue)
     * [Multiple paths](Multiple-paths)
   - <details>
       <summary><strong>Map Design</strong></summary>
