@@ -2,6 +2,8 @@
 
 ## Overview
 The dialogue system wraps story-driven conversations in a reusable IntroDialogueComponent. When a map spawns this component, it pauses world time, shows a dimmed overlay with character portraits and names, and steps through a scripted list of DialogueEntry objects. Each entry can define text, speaker metadata, background art, and optional voice lines managed by DialogueAudioManager. Once the player finishes or skips the dialogue, the component restores the original time scale, cleans up UI resources, and runs a caller-provided callback so gameplay can continue (for example, enabling tower placement or starting enemy waves).
+<img width="896" height="430" alt="屏幕截图 2025-10-20 161804" src="https://github.com/user-attachments/assets/c4a2b8a3-9784-4623-9d62-c11a4911d91d" />
+
 
 ## Core Components
 - `IntroDialogueComponent`: Builds a Scene2D overlay, pauses gameplay, walks through scripted lines, and runs a completion callback to resume the game.
