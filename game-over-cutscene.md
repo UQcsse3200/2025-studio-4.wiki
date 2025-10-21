@@ -1,4 +1,4 @@
-## Game Victory Cutscene
+## Game Over Cutscene
 
 The **Game Over Cutscene**  is a dramatic narrative sequence that triggers when players fail to defend their base. It features a cinematic Boss appearance with dialogue to enhance the defeat experience and provide player feedback in an immersive story-driven format.
 ### System Architecture & Components
