@@ -55,9 +55,9 @@ Verify the show/hide logic of UI elements during dialogue, as well as the adapti
 https://github.com/user-attachments/assets/64ac8a68-a690-419d-ba5c-7e16a06a6d93
 
 
-### Testing Method
-Prepare test environments with multiple resolutions
-Record UI state before, during, and after dialogue
-Use screen recording tools to capture UI transition process
-Compare font performance across different resolutions
-Document any anomalies or behaviors that don't meet expectations
+## Testing Method
+1. Prepare test environments with multiple resolutions
+2. Record UI state before, during, and after dialogue
+3. Use screen recording tools to capture UI transition process
+4. Compare font performance across different resolutions
+5. Document any anomalies or behaviors that don't meet expectations
