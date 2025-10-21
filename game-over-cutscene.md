@@ -90,6 +90,6 @@ https://github.com/user-attachments/assets/4bde79e2-8006-49cb-8168-6fc2f6b08ffa
 
   
 
-<img width="1450" height="1250" alt="image" src="https://github.com/user-attachments/assets/3f05d0c2-1436-4ecd-b817-9c68834e0a0b" />
+<img width="1550" height="1350" alt="image" src="https://github.com/user-attachments/assets/3f05d0c2-1436-4ecd-b817-9c68834e0a0b" />
 
 
