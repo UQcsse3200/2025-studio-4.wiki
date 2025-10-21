@@ -150,7 +150,10 @@ void shouldHandleAllSkinOptions() {
 * All sounds are purely aesthetic
 
 ### UML Class Diagram
-![Hero](https://github.com/user-attachments/assets/4d533168-78d8-46f9-98bb-d9967b834cf6)
+
+<img width="1126" height="701" alt="Hero" src="https://github.com/user-attachments/assets/2a1abfb6-9758-4e6f-8ed0-9a7eca7b2756" />
+
+
 
 ### Video Demo
 
