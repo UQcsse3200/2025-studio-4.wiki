@@ -89,6 +89,7 @@ https://github.com/user-attachments/assets/4bde79e2-8006-49cb-8168-6fc2f6b08ffa
 # UML Diagram
 
   
-<img width="1775" height="718" alt="image" src="https://github.com/user-attachments/assets/47de1060-6568-4fcf-b683-286d9a79dc6d" />
+
+<img width="1329" height="1175" alt="image" src="https://github.com/user-attachments/assets/3f05d0c2-1436-4ecd-b817-9c68834e0a0b" />
 
 
