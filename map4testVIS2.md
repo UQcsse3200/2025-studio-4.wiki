@@ -55,9 +55,15 @@ Verify the show/hide logic of UI elements during dialogue, as well as the adapti
 https://github.com/user-attachments/assets/64ac8a68-a690-419d-ba5c-7e16a06a6d93
 
 
-## Testing Method
-1. Prepare test environments with multiple resolutions
-2. Record UI state before, during, and after dialogue
-3. Use screen recording tools to capture UI transition process
-4. Compare font performance across different resolutions
-5. Document any anomalies or behaviors that don't meet expectations
+## Testing Result
+<head></head><h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5" style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">Test Results</h2><h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5" style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">UI Hiding and Restoration</h3><pre class="font-ui border-border-100/50 overflow-x-scroll w-full rounded border-[0.5px] shadow-[0_2px_12px_hsl(var(--always-black)/5%)]" style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">
+Test Scenario | Status | Notes
+-- | -- | --
+Defense Tower UI Hidden on Dialogue Start | ✅ Pass | UI completely hidden within 0.2s of dialogue trigger
+Hero UI Hidden on Dialogue Start | ✅ Pass | UI completely hidden, no residual elements visible
+UI Remains Hidden During Dialogue | ✅ Pass | Tested across 10+ dialogue sequences, no premature display
+Defense Tower UI Restoration | ✅ Pass | UI restored immediately after "Ready for Fight" indicator ends
+Hero UI Restoration | ✅ Pass | All controls functional, no missing elements
+Player Operations Post-Restoration | ✅ Pass | Can place towers and control hero without delay
+
+</pre>
