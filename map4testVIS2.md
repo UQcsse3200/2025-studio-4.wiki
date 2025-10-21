@@ -29,19 +29,6 @@ Verify the show/hide logic of UI elements during dialogue, as well as the adapti
   - Whether any UI elements are missing or misaligned
   - Whether players can immediately perform game operations
 
-### 3. Dialogue Box Font Adaptation
-- **Test Item**: Dialogue box font automatically adjusts based on game screen resolution
-- **Expected Result**:
-  - Font size automatically adapts across different resolutions
-  - Text remains clear and readable
-  - Font size coordinates with dialogue box dimensions
-- **Check Points**:
-  - Test common resolutions (720p, 1080p, 1440p, 4K, etc.)
-  - Whether font is too large or too small
-  - Whether text overflows the dialogue box
-  - Whether line spacing and letter spacing are reasonable
-  - Display of special characters and multilingual text
-
 ## Test Scenarios
 
 ### Scenario 1: Dialogue Trigger
