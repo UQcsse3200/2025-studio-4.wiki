@@ -55,8 +55,7 @@ Verify the show/hide logic of UI elements during dialogue, as well as the adapti
 https://github.com/user-attachments/assets/64ac8a68-a690-419d-ba5c-7e16a06a6d93
 
 
-###Testing Method
-
+### Testing Method
 Prepare test environments with multiple resolutions
 Record UI state before, during, and after dialogue
 Use screen recording tools to capture UI transition process
