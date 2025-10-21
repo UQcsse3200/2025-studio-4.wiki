@@ -61,3 +61,6 @@ https://github.com/user-attachments/assets/64ac8a68-a690-419d-ba5c-7e16a06a6d93
 3. Use screen recording tools to capture UI transition process
 4. Compare font performance across different resolutions
 5. Document any anomalies or behaviors that don't meet expectations
+
+## Testing Results 
+This test verifies that Defense Tower and Hero UIs are properly hidden during dialogue sequences and correctly restored after the "Ready for Fight" indicator, while also ensuring dialogue text automatically scales appropriately across different screen resolutions for optimal readability.
