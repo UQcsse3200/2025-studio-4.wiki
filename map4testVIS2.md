@@ -65,6 +65,9 @@ Verify the show/hide logic of UI elements during dialogue, as well as the adapti
 3. Check font size and readability
 4. Take screenshots to record performance at each resolution
 
+https://github.com/user-attachments/assets/64ac8a68-a690-419d-ba5c-7e16a06a6d93
+
+
 ## Testing Method
 1. Prepare test environments with multiple resolutions
 2. Record UI state before, during, and after dialogue
