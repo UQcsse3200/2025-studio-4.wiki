@@ -90,7 +90,8 @@ https://github.com/user-attachments/assets/4bde79e2-8006-49cb-8168-6fc2f6b08ffa
 
   
 
+<img width="1775" height="718" alt="GameOverCutscene" src="https://github.com/user-attachments/assets/5ec848cc-6099-4d4d-9383-ee9a8c9d4e16" />
 
-<img width="2800" height="860" alt="GameOverCutscene" src="https://github.com/user-attachments/assets/19910115-700c-43f8-8019-72b79289e481" />
+
 
 
