@@ -88,4 +88,5 @@ https://github.com/user-attachments/assets/4bde79e2-8006-49cb-8168-6fc2f6b08ffa
 
 # UML Diagram
 
-<img width="891" height="587" alt="Game Over Cutscene" src="https://github.com/user-attachments/assets/719e4e19-a7a3-4aa4-a620-372c055d6aa4" />
+<img width="1775" height="718" alt="GameOverCutscence" src="https://github.com/user-attachments/assets/d35598cc-ecfd-4150-86cb-7e908f72e296" />
+
