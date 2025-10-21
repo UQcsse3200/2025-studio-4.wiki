@@ -52,3 +52,5 @@ Verify that the position and size of UI elements in the dialogue system meet des
 3. Repeat tests at different resolutions
 4. Compare with design documentation to verify compliance
 
+## Testing Results 
+This test validates the correct positioning and sizing of all dialogue UI elements including the dialogue box, character avatars, Continue/Skip buttons, ensuring they display properly across different screen resolutions without obstructing gameplay elements or causing usability issues.
