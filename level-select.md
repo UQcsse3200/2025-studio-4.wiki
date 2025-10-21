@@ -73,4 +73,5 @@ https://github.com/user-attachments/assets/923611a8-3b55-474e-b038-c70905be8fb6
 
 # UML Diagram
 
-![Level Select](https://github.com/user-attachments/assets/08edeaca-b5ae-46e1-a3f3-52ab8b959889)
+<img width="1116" height="719" alt="Level Selection" src="https://github.com/user-attachments/assets/39802d9e-ee9c-483d-bf91-fac74fe26405" />
+
