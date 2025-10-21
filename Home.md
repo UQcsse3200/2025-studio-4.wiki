@@ -56,7 +56,8 @@ You can use the navigation bar on the right to find the page you're looking for.
         - [Sprint 3 - Enemy path visible test](map3testVIS1)
         - [Sprint 3 - Tower placement visible test](map3testVIS2)
       - [Test Plan for Sprint 4](map4test)
-
+        - [Sprint 4 - Pre-Battle Dialogue visible test](map4testVIS1)
+        - [Sprint 4 - Hide UI visible test](map4testVIS2)
     </details>
 
   * [Map Selection Screen](Map-Selection-Screen)
