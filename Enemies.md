@@ -213,7 +213,7 @@ For example, on "Medium" difficultly a grunt enemy may drop 2 points and 5 scrap
 ### Animations and Textures
 Each enemy texture was created by generative AI models with free copyright access, sprite sheets were then created manually using the textures and animated. The explosions were made by marcovector and the dustclouds by Freepik. Both were sourced from Freepik.
 
-**Sprites sheets:**  
+**Enemy Spritesheets:**  
 
 <img width="1000" height="500" alt="Grunt Spritesheet" src="https://github.com/user-attachments/assets/763d43cd-557a-458c-9c38-38e818175292" />
 <img width="1000" height="185" alt="Divider Spritesheet" src="https://github.com/user-attachments/assets/6a30931c-4c09-424e-b07a-8fb034f3fce5" />
@@ -221,6 +221,10 @@ Each enemy texture was created by generative AI models with free copyright acces
 <img width="819" height="307" alt="Drone Spritesheet" src="https://github.com/user-attachments/assets/64f8c740-b58d-4179-8d53-e97005de7a5a" />
 <img width="1000" height="280" alt="Boss Spritesheet-min" src="https://github.com/user-attachments/assets/8c57e070-261c-4838-bebd-c979eec87a9c" />
 <img width="1000" height="600" alt="Speedster_Spritesheet" src="https://github.com/user-attachments/assets/2bb2be7a-c896-4485-8a28-d569abd09e9f" />
+
+**Tank Antiprojectile Spritesheet:**
+Tanks are capable of intercepting tower projectiles by shooting antiprojectiles. See the spritesheet below for animation frames.
+<img width="1024" height="1024" alt="tank_projectile_spritesheet" src="https://github.com/user-attachments/assets/73dc7440-4b45-498d-980e-9fbd83e197d7" />
 
 ### Sound Effects
 The sound effects were sourced from pixabay, OpenGameArt and incompetech. The lazer sound effects were made by dklon. Some movement sounds were made by Little Robot Sound Factory found at www.littlerobotsoundfactory.com. The Boss music is "Final Battle of the Dark Wizards" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/.
