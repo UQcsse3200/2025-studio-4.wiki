@@ -110,5 +110,36 @@ The system displays an error message (e.g., "Save file is missing or corrupted")
 The game does not crash or load invalid data.
 
 The user safely returns to the main menu.
+
+<img width="748" height="474" alt="截屏2025-10-22 19 51 34" src="https://github.com/user-attachments/assets/ff260044-abcb-4bf2-a164-9500d9d76c5c" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="1054" height="542" alt="截屏2025-10-22 19 51 45" src="https://github.com/user-attachments/assets/0e7b2a5a-7672-41af-bb5d-be9e3092c811" />
+
+
+
+
+
+
+
+
+
+
+
+
 ## 4.Test results
 This test verified the accuracy of the save and load functions. The character's health and gold were consistent before and after saving, and the game state was consistent before and after saving.
