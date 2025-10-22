@@ -70,6 +70,10 @@ GameStateService.markReadyPromptFinished()
 - Cleanup occurs 0.1s after final word animation
 
 ---
+## Wave UI
+
+The game features a wave tracker and indicator that automatically updates as the player progresses through the waves of the map. There is a special animation for the final boss wave.
+---
 
 ## Weather System
 
