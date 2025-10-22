@@ -138,3 +138,4 @@ GameStateService.markReadyPromptFinished()
 - Label cleanup after animations
 - Memory-efficient actor management
 
+# UML Diagram
