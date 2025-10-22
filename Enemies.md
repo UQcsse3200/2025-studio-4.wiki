@@ -250,7 +250,7 @@ The sound effects were sourced from pixabay and OpenGameArt. The lazer sound eff
 [Grunt_Walk.mp3](https://github.com/user-attachments/files/23056785/Grunt_Walk.mp3)
 [Grunt_Attack.wav](https://github.com/user-attachments/files/23056786/Grunt_Attack.wav)
 
-**Speedster**
+**Speedster:**
 [Speedster_Death.mp3](https://github.com/user-attachments/files/23056790/Speedster_Death.mp3)
 [Speedster_Random_NOise.mp3](https://github.com/user-attachments/files/23056791/Speedster_Random_NOise.mp3)
 [Speedster_Walk.mp3](https://github.com/user-attachments/files/23056792/Speedster_Walk.mp3)
