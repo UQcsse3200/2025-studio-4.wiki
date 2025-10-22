@@ -142,5 +142,6 @@ GameStateService.markReadyPromptFinished()
 
 <img width="975" height="623.7" alt="image" src="https://github.com/user-attachments/assets/2a8b05f7-7ba3-4032-ad12-5af63fa5f4ac" />
 
-<img width="1082" height="637" alt="image" src="https://github.com/user-attachments/assets/a31388c7-a0a8-4748-ba42-fa541ded9115" />
+<img width="1487" height="1255" alt="image" src="https://github.com/user-attachments/assets/3cbe0232-b7ab-4d5c-b81c-3986794581ae" />
+
 
