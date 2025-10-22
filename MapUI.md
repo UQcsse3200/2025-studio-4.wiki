@@ -140,43 +140,4 @@ GameStateService.markReadyPromptFinished()
 
 # UML Diagram
 
-sequenceDiagram
-    title Ready for Fight Animation (3 words: "Ready" → "for" → "Fight!")
-    participant Player as Player
-    participant Game as GameStateService
-    participant Anim as ReadyPromptManager/AnimationController
-    participant UI as UIManager/Stage
-    participant Font as FontManager
-    participant Ease as EasingFunction
-    participant T as Timer.Task
-
-    Player->>Anim: startReadyPrompt()
-    Anim->>Font: load("arial_black_32.fnt") with fallback
-    Font-->>Anim: BitmapFont (or default)
-
-    loop for word in ["Ready","for","Fight!"]
-        Anim->>UI: createLabel(word, color=RGB(246,255,205), pos=center, scale=3.0x, visible=true)
-        UI-->>Anim: Label ref
-
-        %% Appearance Phase (0.4s, easing)
-        Anim->>Ease: apply scale 3.0x → 1.0x (0.4s, decel)
-        Ease-->>UI: setScaleProgressively()
-        UI-->>Anim: onScaleDone()
-
-        %% Hold Phase (0.2s)
-        Anim->>T: schedule(0.2s hold)
-        T-->>Anim: hold finished
-
-        %% Exit Phase (0.2s, linear)
-        Anim->>UI: animate scale 1.0x → 0.1x (0.2s, linear) + fadeOut
-        UI-->>Anim: onExitDone()
-
-        %% Cleanup
-        Anim->>UI: removeLabel(word)
-    end
-
-    %% Finalize
-    Anim->>T: schedule(0.1s cleanup)
-    T-->>Anim: cleanup tick
-    Anim->>Font: dispose()  %% if dedicated font not reused
-    Anim->>Game: markReadyPromptFinished()
+<img width="1393" height="891" alt="image" src="https://github.com/user-attachments/assets/2a8b05f7-7ba3-4032-ad12-5af63fa5f4ac" />
