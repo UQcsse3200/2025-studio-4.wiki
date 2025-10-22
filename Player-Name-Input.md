@@ -2,12 +2,21 @@
 
 ---
 
-##  Overview  
-
+##  Overview (2.0)
 The **Player Name & Avatar Selection System** allows players to personalize their in-game identity before starting the game.  
 It combines **name input** and **avatar selection** in a unified ECS-based UI screen integrated into the **Main Menu**.  
 
 It allows players to input their name and choose an avatar before beginning the game, ensuring their profile is consistently used across leaderboard and achievements.
+
+This update refines the **Player Name & Avatar Selection System** UI for better visual consistency with the overall Tower Defense aesthetic.  
+The new version introduces **Segoe UI font**, a **custom parchment-style background**, and updated **button and layout styles** for improved readability and elegance.
+
+| Version | Visual Comparison |
+|----------|------------------|
+| **v1 (Before)** | Used default bitmap font and flat grey window background |
+| **v2 (Now)** | Uses *Segoe UI* font, enhanced brown parchment background, and orange button theme |
+
+
 
 <img width="468" height="671" alt="57992e6e640485dc8c4bd286a7d35d25" src="https://github.com/user-attachments/assets/3de1e74e-3a3c-4bc2-9c5d-1ab7f8fd9bdb" />
 
@@ -18,11 +27,136 @@ Players can:
 - Choose one of four avatars.  
 - See their avatar and name displayed together in-game.  
 
+```mermaid
+classDiagram
+direction LR
 
-![微信图片_20251009115141_7198_27](https://github.com/user-attachments/assets/3f4fe536-5743-4539-b8af-f33db17a7718)
+class NameInputDialog {
+  +createContent() void
+  -contentTable : Table
+  -confirmButton : TextButton
+  -cancelButton  : TextButton
+  -titleStyle    : LabelStyle
+  -loadBackground() void
+}
+
+class PlayerNameInputComponent {
+  +showDialog() void
+  -selectedAvatarId : String
+  -handleProfileConfirm() void
+}
+
+class PlayerAvatarService {
+  <<interface>>
+  +setPlayerAvatar(avatarId String) void
+  +getPlayerAvatar() String
+  +getAvailableAvatars() String[]
+  +getAvatarImagePath(avatarId String) String
+  +getAvatarDisplayName(avatarId String) String
+}
+
+class PlayerAvatarServiceImpl {
+  -playerAvatar : String
+  -DEFAULT_AVATAR : String
+  -AVAILABLE_AVATARS : String[]
+  -AVATAR_IMAGE_PATHS : String[]
+  +setPlayerAvatar(avatarId String) void
+  +getPlayerAvatar() String
+  +getAvailableAvatars() String[]
+  +getAvatarImagePath(avatarId String) String
+  +getAvatarDisplayName(avatarId String) String
+}
+
+class PlayerNameService {
+  <<interface>>
+  +setPlayerName(name String) void
+  +getPlayerName() String
+}
+
+class ServiceLocator {
+  +getPlayerNameService() PlayerNameService
+  +registerPlayerNameService(svc PlayerNameService) void
+  +getPlayerAvatarService() PlayerAvatarService
+  +registerPlayerAvatarService(svc PlayerAvatarService) void
+  +getResourceService() ResourceService
+  +getSkin() Skin
+}
+
+class ResourceService {
+  +getAsset(path String, type Class~T~) T
+}
+
+class MinimalSkinFactory {
+  +create() Skin
+  -addSegoeUiFont(skin Skin) void
+}
+
+NameInputDialog --> ServiceLocator : uses
+NameInputDialog ..> ResourceService : load background
+NameInputDialog ..> Skin : get "segoe_ui" font
+MinimalSkinFactory --> ServiceLocator : uses
+MinimalSkinFactory ..> Skin : add "segoe_ui"
+
+PlayerNameInputComponent --> NameInputDialog : creates/controls
+PlayerNameInputComponent --> ServiceLocator : uses
+PlayerNameInputComponent ..> PlayerNameService : save name
+PlayerNameInputComponent ..> PlayerAvatarService : save avatar
+
+PlayerAvatarServiceImpl ..|> PlayerAvatarService
+
+```
 
 
 ---
+
+## 🖼️ Background Integration
+
+Introduced new parchment-style texture:
+images/name system background.png
+
+The dialog background is now dynamically scaled using TextureRegionDrawable.
+
+If loading fails, the background gracefully falls back to the theme’s solid color.
+```java
+try {
+    Texture bgTexture = ServiceLocator.getResourceService()
+        .getAsset("images/name system background.png", Texture.class);
+    TextureRegionDrawable drawable = new TextureRegionDrawable(new TextureRegion(bgTexture));
+    drawable.setMinWidth(0);
+    drawable.setMinHeight(0);
+    contentTable.setBackground(drawable);
+} catch (Exception e) {
+    logger.warn("Failed to load name system background, using default", e);
+    contentTable.setBackground(SimpleUI.solid(Theme.WINDOW_BG));
+}
+```
+## Button & Layout
+
+Unified button style via UIStyleHelper.orangeButtonStyle() for consistency with main menu.
+
+Added extra top padding to center dialog content.
+
+Changed title text color to black for better visibility on the new background.
+
+Reduced redundant dark/light button variants — simplified visual hierarchy.
+```java
+TextButton.TextButtonStyle buttonStyle = UIStyleHelper.orangeButtonStyle();
+confirmButton = new TextButton("Confirm", buttonStyle);
+cancelButton = new TextButton("Cancel", buttonStyle);
+
+// Adjust padding and alignment
+contentTable.pad(Theme.PAD * 3, Theme.PAD, Theme.PAD, Theme.PAD);
+```
+
+## Font System
+- Added **Segoe UI** font via `MinimalSkinFactory` for consistent style across UI dialogs.
+- Replaced all `"default"` fonts in `NameInputDialog` with `"segoe_ui"`.
+- Added fallback to `"default"` font if Segoe UI fails to load (ensures CI compatibility).
+
+```java
+Label.LabelStyle titleStyle = new Label.LabelStyle(
+    getSkin().getFont("segoe_ui"), Color.BLACK);
+```
 
 ## User Story  
 
@@ -59,6 +193,9 @@ Players can:
 ---
 
 ##  Behaviour Flow  
+
+![微信图片_20251009115141_7198_27](https://github.com/user-attachments/assets/3f4fe536-5743-4539-b8af-f33db17a7718)
+
 
 1. The main menu creates the `PlayerNameInputComponent`.  
 2. Both name and avatar services are initialized:  
@@ -161,3 +298,4 @@ This system ensures a seamless personalized experience for every player by integ
   *  Leaderboard & Achievement synchronization
 
 It provides both functional reliability and visual identity across the entire game.
+
