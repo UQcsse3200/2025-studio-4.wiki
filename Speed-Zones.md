@@ -38,6 +38,23 @@
 * Unit coverage (`EnemySpeedWaypointTest#gruntEnemySlowsDownAtSpeedWaypoint`) verifies the slowdown to `(0.4f, 0.4f)` and implicitly the automatic recovery when leaving the slow zone.
 
 **Sources:** `source/core/src/main/com/csse3200/game/entities/factories/GruntEnemyFactory.java`
+Sure! Here's the **English version in Markdown format**, following the exact style of your previous sections:
+
+---
+
+# 5. Swamp Slow-Zone Dynamic Visual Overlay
+
+* Swamp slow tiles are visually highlighted using a **procedurally generated pulse effect**, rendered above the terrain to indicate movement penalties clearly.
+* The overlay features **scaling ripples, alpha breathing, and inner highlight animation**, simulating viscous swamp terrain without requiring any external textures or art assets.
+* All visuals are handled by `SlowZoneVisualComponent.update()` and `draw()`, while the radial texture is generated once in `ensureRegion()` and **shared across all swamp tiles** to minimize GPU cost.
+* This system is **purely visual** — enemy slowdown is still governed exclusively by `SpeedWaypointComponent`, ensuring gameplay logic remains decoupled from visual effects.
+
+**Sources:**
+`source/core/src/main/com/csse3200/game/components/effects/SlowZoneVisualComponent.java`
+`source/core/src/main/com/csse3200/game/entities/factories/SlowZoneEffectFactory.java`
+`source/core/src/main/com/csse3200/game/areas/ForestGameArea.java`
+
+---
 
 # UML Diagram
 <img width="800" height="1153" alt="image" src="https://github.com/user-attachments/assets/913b74bf-ca9d-4133-9b5c-e5d414e055f0" />
