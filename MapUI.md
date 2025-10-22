@@ -112,25 +112,6 @@ Weather: [Weather Type]
 - Visual notifications trigger when weather changes
 - System operates independently from combat/wave mechanics
 
-
-## Map Design
-
-### Terrain Features
-- **Ice biome** (blue/cyan tones) with crystalline formations
-- **Purple/magenta corrupted areas** with organic growth patterns
-- **Snow-covered regions** with pine trees
-- **Multi-level pathways** for enemy routing
-- **Defensive structures** pre-placed in strategic locations
-- **Mixed biomes** creating visual variety and strategic depth
-
-### Path System
-- Winding paths guide enemy movement
-- Multiple entry and exit points visible
-- Strategic chokepoints for tower placement
-- Elevated platforms and bridges
-- Natural barriers (cliffs, water)
-
-
 ## Technical Implementation
 
 ### Animation System
