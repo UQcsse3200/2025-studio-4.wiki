@@ -164,6 +164,8 @@ Death and drops: On death, enemies award in‑game currency and score points tha
 
 Assets: Enemy textures and animations are provided by generative AI sources with free‑copyright usage.
 
+Tinting: Enemies will slowly turn to more intense shades of red as they lose health indicating to the player how much health the enemies still have remaining.
+
 Advanced Mechanics: To increase the variability and difficult of the game, as some enemy types lose health their speed stats are changed to make them speed up. Additionally, some maps will have variable path types which will impact enemies differently; causing them to slow down or speed up depending on the interaction of the enemy type and the ground type.
 
 ***
