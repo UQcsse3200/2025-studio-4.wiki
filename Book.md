@@ -91,7 +91,7 @@ A Window pop up that displays the whole book of towers, enemies, and currencies 
 - **MVC Separation** → `BookComponent` handles data, `BookDisplay` handles presentation, and `MainBookDisplayActions` manages control and navigation.
 - **Single Responsibility Principle** → Clear division between configuration loading, display rendering, and navigation logic.
 # UML Diagram
-<img width="1237" height="2490" alt="book-uml" src="https://github.com/user-attachments/assets/5ae0aa70-72b7-4d9a-a61d-8d2d8f63ea5a" />
+<img width="825" height="1660" alt="book-uml" src="https://github.com/user-attachments/assets/5ae0aa70-72b7-4d9a-a61d-8d2d8f63ea5a" />
 
 * `BookComponent`: Base class for all book category.
 * `TowerBookComponent`, `EnemyBookComponent`, `CurrencyBookComponent`: Specialized book types.
