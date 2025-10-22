@@ -235,7 +235,8 @@ Tanks are capable of intercepting tower projectiles by shooting antiprojectiles.
 
 <img width="512" height="512" alt="tank_projectile_spritesheet" src="https://github.com/user-attachments/assets/73dc7440-4b45-498d-980e-9fbd83e197d7" />
 
-###Sound Effects
+### Sound Effects:
+
 The sound effects were sourced from pixabay, OpenGameArt and incompetech. The lazer sound effects were made by dklon. Some movement sounds were made by Little Robot Sound Factory found at www.littlerobotsoundfactory.com. The Boss music is "Final Battle of the Dark Wizards" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/.
 
 **Boss:**
