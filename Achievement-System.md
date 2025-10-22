@@ -2,16 +2,20 @@
 
 ##  Overview
 
-The Achievement System is a comprehensive game feature that tracks and rewards player accomplishments. The system consists of:
+The Achievement System is a comprehensive game feature that tracks and rewards player accomplishments. 
+### Visual Update (v2.0)
+In this version, the Achievement interface received a major visual update:
+- Unified **book-style buttons** across all menu sections (Enemies, Currencies, Towers, Achievements, Heroes)
+- Consistent **texture rendering** using `createCustomButtonStyle()` method
+- Added **semi-transparent lock effect** for locked achievements
+- Improved **achievement pop-up** display during victory screen
+<img width="700" height="450" alt="dab6633e932941e4a8c3988fafd81326" src="https://github.com/user-attachments/assets/a494e4c2-70ba-4a91-ac3f-b239e8ed577d" />
 
-- **Achievement Button** on the main menu for viewing achievements
-- **Achievement Display in Ranking Popup** showing unlocked/locked status
-- **Automatic Unlock System** triggered when players meet specific conditions
-- **Visual Feedback** with color-coded achievement icons (gray for locked, golden for unlocked)
+*Figure: The in-game Achievement Dialog displaying unlocked achievements.* 
 
-<img width="500" height="333" alt="微信图片_20251008172616_750_243" src="https://github.com/user-attachments/assets/b3f0795b-01d8-44b0-a21e-81fe812d29de" />
+<img width="700" height="450" alt="029e30666a7eedb1838d6bd5581a5303" src="https://github.com/user-attachments/assets/52cdadc4-1881-4da6-97dd-fb0458b4f55f" />
 
-*Figure: The in-game Achievement Dialog displaying unlocked achievements.*
+*Figure: The achievement pop-up display after victory.*
 ### Key Features
 
 1. **5 Unique Achievements**:
@@ -23,7 +27,9 @@ The Achievement System is a comprehensive game feature that tracks and rewards p
 
 2. **Persistent Achievement Tracking**: Achievements remain unlocked across game sessions
 3. **Interactive UI**: Click achievements to view unlock conditions
-4. **Visual States**: Locked (grayscale) vs Unlocked (golden tint)
+4. **Visual States**: 
+- Dynamic visual feedback: locked achievements are displayed with 40% opacity, while unlocked ones use full-color textures
+- Consistent hover and press feedback using unified NinePatch coloring
 
 ---
 
@@ -31,10 +37,8 @@ The Achievement System is a comprehensive game feature that tracks and rewards p
 
 ##  Architecture
 
-### System Components
-![微信图片_20251008221228_7115_27](https://github.com/user-attachments/assets/6b5be955-7f9e-4906-9018-641d489df2cc)
 
-
+![微信图片_20251023032419_8604_27](https://github.com/user-attachments/assets/4c50c91b-55c9-4325-bd91-e6dc1b6212f0)
 
 
 
@@ -209,6 +213,26 @@ private Image createAchievementIcon(String imagePath, boolean unlocked) {
 - **Unlocked**: Golden (RGB: 1.2, 1.1, 0.8, Alpha: 1.0)
 
 ---
+## 🧱 UI Style Consistency Fix
+
+**Location:** `source/core/src/test/ACHIEVEMENT_BUTTON_CONSISTENCY_FIX.md`  
+**Purpose:** Ensures that all book-style buttons share consistent design and behavior.
+
+### Summary of Fix
+- Unified font and NinePatch color setup in `createCustomButtonStyle()`
+- Applied safe texture loading with exception handling
+- Added transparency effect for locked achievements
+- Ensured hover/pressed state consistency across all menu buttons
+
+### Sample Code
+```java
+if (isLocked) {
+    button.setColor(1f, 1f, 1f, 0.4f); // 40% opacity
+}
+
+```
+
+
 
 ## 📊 User Flow Diagrams
 
@@ -231,22 +255,6 @@ private Image createAchievementIcon(String imagePath, boolean unlocked) {
 
 ---
 
-##  Asset Files
-
-**Location**: `source/core/assets/images/`
-
-- `tough survivor.jpg` - Tough Survivor achievement icon
-- `speed runner.jpg` - Speed Runner achievement icon
-- `slayer.jpg` - Slayer achievement icon
-- `perfect clear.jpg` - Perfect Clear achievement icon
-- `participation.jpg` - Participation achievement icon
-
-**Image Specifications**:
-- Format: JPG
-- Recommended size: 256x256 pixels
-- Color: Full color (grayscale/golden tint applied programmatically)
-
----
 
 ## 🔄 Data Flow
 
@@ -319,4 +327,6 @@ It integrates seamlessly with the main menu, ranking popup, and game logic, ensu
 
 Through the use of a global `AchievementService` and `ServiceLocator` pattern, the system maintains consistency across sessions and provides a scalable foundation for future extensions.  
 The intuitive UI design — from the Achievement Dialog to the Ranking screen — enhances the overall player experience and game polish.
+This update (v2.0) unifies the Achievement UI design with other game systems and lays the foundation for future integration with the **Ranking System**.
+
 
