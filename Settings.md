@@ -9,7 +9,7 @@ The provided game contains support for user settings, which are accessible throu
 - Music sliders
 - SoundEffect sliders
 - UI Scaling for UI components
-
+- Neon green removal - Light orange recolo
 ## Usage Guidelines
 For Players : 
 - Adjust Music Volume slider to control background music level.
