@@ -25,7 +25,7 @@ A component that makes the enemy interactable by the player. It defines the clic
 - Field `clickRadius`: The radius within which the enemy can be clicked.
 
 ## `AntiProjectileComponent`
-This component serves as a counter to tower projectiles and can only be shot by tank enemies. They are tagged with an InterceptorTagComponent to differentiate themselves from tower projectiles (and avoid interception by other antiprojectiles).
+This component serves as a counter to tower projectiles and can only be shot by tank enemies. They are tagged with an InterceptorTagComponent to differentiate themselves from tower projectiles (and avoid interception by other antiprojectiles). When a tower projectile is intercepted, both the projectile and antiprojectile are destroyed and disposed of.
 - Field `range`: The radius within which tower projectiles can be detected and shot at.
 - Field `cooldown`: The amount of time a tank enemy must wait before it can shoot another antiprojectile.
 - Field `speed`: The speed in which the antiprojectile can travel across the map.
