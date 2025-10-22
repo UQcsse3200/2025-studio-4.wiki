@@ -222,13 +222,13 @@ Each enemy texture was created by generative AI models with free copyright acces
 <img width="1000" height="280" alt="Boss Spritesheet-min" src="https://github.com/user-attachments/assets/8c57e070-261c-4838-bebd-c979eec87a9c" />
 <img width="1000" height="600" alt="Speedster_Spritesheet" src="https://github.com/user-attachments/assets/2bb2be7a-c896-4485-8a28-d569abd09e9f" />
 
+### Tank Antiprojectile Spritesheet:
 
-###Tank Antiprojectile Spritesheet:
 Tanks are capable of intercepting tower projectiles by shooting antiprojectiles. They are designed with a flame-like appearance, coloured pink to fit the game theme/maps.
 
 <img width="512" height="512" alt="tank_projectile_spritesheet" src="https://github.com/user-attachments/assets/73dc7440-4b45-498d-980e-9fbd83e197d7" />
 
-### Sound Effects
+###Sound Effects
 The sound effects were sourced from pixabay, OpenGameArt and incompetech. The lazer sound effects were made by dklon. Some movement sounds were made by Little Robot Sound Factory found at www.littlerobotsoundfactory.com. The Boss music is "Final Battle of the Dark Wizards" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/.
 
 **Boss:**
