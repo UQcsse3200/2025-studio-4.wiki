@@ -10,6 +10,7 @@ In order to ensure the deck feature (including `CurrencyBookDeckComponent`, `Ene
 | CurrencyBookDeckComponent | 100% |
 | EnemyBookDeckComponent | 100% |
 | TowerBookDeckComponent | 100% |
+| HeroBookDeckComponent | 100% |
 
 ### `DeckComponentTest`
 - Verify that `getStats` returns the correct mapping of `StatType → value`.  
@@ -29,6 +30,10 @@ In order to ensure the deck feature (including `CurrencyBookDeckComponent`, `Ene
 - Verify tower stats (damage, range, cooldown, projectile speed, projectile life, resource costs, lore, texture path, locked) are stored correctly.  
 - Confirm that `StatType` entries are correctly mapped.  
 - Ensure `locked` field is correctly reflected in `StatType.LOCKED`.  
+
+### `HeroBookDeckComponentTest`
+- Verify all enemy stats (name, health, damage, lore, texture path, projectile speed, projectile life) are stored correctly.  
+- Confirm that `StatType` keys in `getStats` match the expected set.  
 
 ## Behavioral testing
 
