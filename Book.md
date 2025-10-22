@@ -68,6 +68,23 @@ A component that displays one book category: Towers, Enemies, and Currencies.
 - Method `renderRightDeck` updates the right page of the book to display information corresponding to the selected individual.
 - Method `renderExitButton` creates the exit button to the book menu page. 
 - Method `playSound` retrieves and plays a sound asset
+
+## `BookOnMainGame`
+A Window pop up that displays the whole book of towers, enemies, and currencies inside main game.
+
+- Method `renderBackground` loads the image to fill the screen.
+- Method `setPage` to replace the current page content with the given actor page.
+- Method `buildHomePage` builds the home page with button to each books.
+- Method `buildEnemyPage` builds the Enemies section page.
+- Method `buildTowerPage` builds the Towers section page.
+- Method `buildCurrencyPage` builds the Enemies section page.
+- Method `buildHeroPage` builds the Heroes section page.
+- Method `buildBookBody` builds the left grid and right detail panel for a given book.
+- Method `repaintRightPanel` builds the right-side detail panel for the selected deck.
+- Method `buildSectionPage` builds the whole book page with given book body.
+- Method `dismiss` closes the book and resume the game.
+- Method `triggerPauseSystem` pauses the game. 
+ 
 # Design Process
 - **Encapsulation** → `BookDisplay` and `MainBookDisplay` isolate UI rendering details from the data logic, improving maintainability.
 
