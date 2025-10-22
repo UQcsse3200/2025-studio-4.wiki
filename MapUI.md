@@ -141,3 +141,118 @@ GameStateService.markReadyPromptFinished()
 # UML Diagram
 
 <img width="975" height="623.7" alt="image" src="https://github.com/user-attachments/assets/2a8b05f7-7ba3-4032-ad12-5af63fa5f4ac" />
+
+classDiagram
+    class GameLoop {
+        -int fps: 60
+        -float deltaTime: 0.016
+        +tick(deltaTime: float)
+        +init()
+    }
+
+    class WeatherSystem {
+        -WeatherType currentWeather
+        -float transitionTimer
+        -boolean needsTransitionCheck
+        +init()
+        +tick(deltaTime: float)
+        +transitionTo(weatherType: WeatherType)
+        +onWeatherChanged()
+    }
+
+    class WeatherRandomizer {
+        -Random rng
+        -float transitionInterval
+        +seed()
+        +rollNextWeather() WeatherType
+        +shouldCheckTransition() boolean
+    }
+
+    class WeatherEffectManager {
+        -List~WeatherEffect~ activeEffects
+        -WeatherType currentEffectType
+        +transitionTo(weatherType: WeatherType)
+        +onTransitionComplete()
+        +fadeOutPriorEffects()
+        +spawnPlasmaEffects()
+    }
+
+    class UIManager {
+        -WeatherOverlay weatherOverlay
+        +showWeatherText(text: String)
+        +hideWeatherText()
+        +updateOverlay(transparency: float)
+    }
+
+    class GameplayRulesAdapter {
+        -Map~WeatherType, ModifierSet~ weatherModifiers
+        +applyModifiers(weatherType: WeatherType)
+        +removeModifiers()
+        +getTargetingBias() float
+        +getEnemyBehaviorModifier() float
+    }
+
+    class WeatherType {
+        <<enumeration>>
+        SUNNY
+        PLASMA_STORM
+    }
+
+    class WeatherEffect {
+        <<interface>>
+        +start()
+        +update(deltaTime: float)
+        +stop()
+        +isComplete() boolean
+    }
+
+    class PlasmaEffect {
+        +start()
+        +update(deltaTime: float)
+        +stop()
+        +isComplete() boolean
+        -spawnWarning()
+        -spawnStrike()
+        -spawnImpact()
+    }
+
+    class WeatherOverlay {
+        -String displayText
+        -float transparency
+        -boolean visible
+        +show(text: String)
+        +hide()
+        +setTransparency(alpha: float)
+    }
+
+    class ModifierSet {
+        +float targetingBias
+        +float enemySpeedModifier
+        +float damageModifier
+        +boolean affectsGameplay
+    }
+
+    %% Relationships
+    GameLoop --> WeatherSystem : uses
+    WeatherSystem --> WeatherRandomizer : uses
+    WeatherSystem --> WeatherEffectManager : controls
+    WeatherSystem --> UIManager : updates
+    WeatherSystem --> GameplayRulesAdapter : applies rules
+    
+    WeatherSystem --> WeatherType : manages
+    WeatherEffectManager --> WeatherEffect : manages
+    WeatherEffectManager --> PlasmaEffect : creates
+    
+    UIManager --> WeatherOverlay : contains
+    GameplayRulesAdapter --> ModifierSet : uses
+
+    %% Method calls from sequence diagram
+    GameLoop ..> WeatherSystem : init()
+    WeatherSystem ..> WeatherRandomizer : seed()
+    GameLoop ..> WeatherSystem : tick(dt=0.016)
+    WeatherSystem ..> WeatherRandomizer : rollNextWeather()
+    WeatherSystem ..> WeatherEffectManager : transitionTo(Sunny/PlasmaStorm)
+    WeatherEffectManager ..> WeatherSystem : onTransitionComplete()
+    WeatherSystem ..> UIManager : showWeatherText() / hideWeatherText()
+    WeatherSystem ..> GameplayRulesAdapter : applyModifiers()
+    WeatherSystem ..> GameLoop : onWeatherChanged()
