@@ -41,35 +41,35 @@ The Difficulty enum is used to scale enemy stats (e.g., health and damage) based
 Enemies come in a variety of difference speeds, damages, and healths. Some enemies have special abilities, weaknesses and/or resistances.
 
 ### Grunt Enemy
-The grunt is the most common enemy unit in the cyberpunk wastelands. Medium weight and balanced, they lack any spectacular traits, but their sheer numbers make them a constant threat. Do not underestimate them—when ignored, they can swarm defences and drain your resources.
+The grunt is the most common enemy unit in the cyberpunk wastelands. Medium weight and balanced, they speed up as they are attacked. Their sheer numbers make them a constant threat. Do not underestimate them—when ignored, they can swarm defences and drain your resources.
 * 	Health: Moderate
 * 	Damage: Low
 * 	Speed: Medium
-* 	Special Traits: None
+* 	Special Traits: Movement speed increases as their health decreases.
 * 	Tactical Role: Fodder unit, designed to soak up early firepower and overwhelm with numbers.
 
 Lore: Grunts are mass-produced cyber-soldiers, outfitted with low-cost exosuits and energy rifles. They are often deployed in waves by crime syndicates or rogue AI's to test your defences.
 *	Currency: Low
 *	Points: Low
-*	Weakness:
-*	Resistance:
+*	Weakness: None
+*	Resistance: None
 
 <img width="200" height="200" alt="base_enemy" src="https://github.com/user-attachments/assets/ed2d61ff-1607-49b8-9da8-b5b444f88266" />
 
 
 ### Tank Enemy
-The tank is a slow-moving heavyweight unit, armoured to withstand enormous amounts of punishment. While sluggish, its heavy cannon can devastate defences if it gets into range. Defeating a tank often requires concentrated firepower or high-damage towers.
+The tank is a slow-moving heavyweight unit, armoured to withstand enormous amounts of punishment. While sluggish, its heavy cannon can devastate defences with antiprojectiles if in range. Defeating a tank often requires concentrated firepower or high-damage towers.
 * 	Health: Very High
 * 	Damage: High
 * 	Speed: Very Slow
-* 	Special Traits: Resistant to small-arms fire, weak to armour-piercing or explosive weapons.
-* 	Tactical Role: Siege unit, designed to break strongholds and soak tower fire.
+* 	Special Traits: Can intercept tower projectiles with antiprojectiles.
+* 	Tactical Role: Siege unit, designed to break strongholds, soak tower fire and cover other enemies by intercepting projectiles.
 
 Lore: Built from salvaged military hardware, tanks are often repurposed by warlords or hacked AI systems. Their glowing energy cores hint at unstable but devastating power supplies.
 *	Currency: High
 *	Points: High
-*	Weakness:
-*	Resistance:
+*	Weakness: None
+*	Resistance: None
 
 <img width="200" height="200" alt="tank_enemy" src="https://github.com/user-attachments/assets/ba33ac11-7411-4e5f-9862-da57df7b6d88" />
 
@@ -90,18 +90,18 @@ Lore: Drones are automated hunter-killers, originally designed for surveillance 
 <img width="200" height="200" alt="drone_enemy" src="https://github.com/user-attachments/assets/34c465ba-52ae-4e49-80a4-c5e205c34c66" />
 
 ### Boss Enemy
-The boss bot is a huge mechanical beast, capable of inflicting severe damage in short bursts. Its armour provides a significant health boost, and upon defeat the bot splits into three smaller grunt enemies (to be implemented...). Be sure to target this enemy early, defeating it near the base might let grunts through!
+The boss bot is a huge mechanical beast, capable of inflicting severe damage in short bursts. Its armour provides a significant health boost, so be sure to target this enemy early!
 * 	Health: Very High
 * 	Damage: Very High
 * 	Speed: Very Slow
-* 	Special Traits: Weak to armour-piercing or explosive weapons. Splits into three grunt enemies when defeated.
+* 	Special Traits: Huge health bar makes this one tough to defeat.
 * 	Tactical Role: Designed to be a primary target that allows faster, weaker enemies to pass.
 
-Lore: Designed by the US Department of Defence, the boss bot once fought alongside humans against the robot horde. But one decisive battle proved disastrous, with an AI virus infecting the robot's neural core. This beast is now corrupted and seeks only to annihilate humanity.
+Lore: Designed by the US Department of Defence, the boss bot once fought alongside humans against the robot horde. With an AI virus infecting the robot's neural core, this beast is now corrupted and seeks only to annihilate humanity!
 *	Currency: Very High
 *	Points: Very High
 *	Weakness: None
-*	Resistance:
+*	Resistance: None
 
 <img width="200" height="300" alt="boss_enemy" src="https://github.com/user-attachments/assets/8c280629-1760-4519-a827-3732d9a7f63b" />
 
