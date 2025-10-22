@@ -77,6 +77,7 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [Opening Cutscene](opening-Cutscene)
 * Save And Load
   * [Save & load](save-&-load)
+  * [Save & load](test plan)
 * Audio System
   * [Audio System](audio-system)
 * Game Story
