@@ -24,6 +24,13 @@ A component that manages the movement of an enemy along a series of waypoints. I
 A component that makes the enemy interactable by the player. It defines the clickable area around the enemy.  
 - Field `clickRadius`: The radius within which the enemy can be clicked.
 
+## `AntiProjectileComponent`
+This component serves as a counter to tower projectiles and can only be shot by tank enemies. They are tagged with an InterceptorTagComponent to differentiate themselves from tower projectiles (and avoid interception by other antiprojectiles).
+- Field `range`: The radius within which tower projectiles can be detected and shot at.
+- Field `cooldown`: The amount of time a tank enemy must wait before it can shoot another antiprojectile.
+- Field `speed`: The speed in which the antiprojectile can travel across the map.
+- Field `lifetime`: The maximum amount of time the antiprojectile can exist before being automatically disposed.
+
 ## `DroneEnemyFactory`
 An example of one of the enemy factory classes. It is used for easy and consistent enemy creation.
 - Method `createDroneEnemy`: Creates a drone enemy with the specified waypoints, player reference, and difficulty level.
