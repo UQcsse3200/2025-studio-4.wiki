@@ -139,6 +139,7 @@ GameStateService.markReadyPromptFinished()
 - Memory-efficient actor management
 
 # UML Diagram
+
 sequenceDiagram
     title Ready for Fight Animation (3 words: "Ready" → "for" → "Fight!")
     participant Player as Player
@@ -179,41 +180,3 @@ sequenceDiagram
     T-->>Anim: cleanup tick
     Anim->>Font: dispose()  %% if dedicated font not reused
     Anim->>Game: markReadyPromptFinished()
-
-sequenceDiagram
-    title Dynamic Weather System (Sunny / Plasma Storm)
-    participant Game as GameLoop (60 FPS)
-    participant Weather as WeatherSystem
-    participant RNG as WeatherRandomizer
-    participant FX as WeatherEffectManager
-    participant UI as UIManager/Overlay
-    participant Rules as GameplayRulesAdapter
-
-    Game->>Weather: init()
-    Weather->>RNG: seed()
-    RNG-->>Weather: ok
-
-    loop runtime
-        Game->>Weather: tick(dt=0.016)
-        alt need transition check (random interval)
-            Weather->>RNG: rollNextWeather()
-            RNG-->>Weather: WeatherType (Sunny | PlasmaStorm)
-
-            alt WeatherType == Sunny
-                Weather->>FX: transitionTo(Sunny)  // smooth fade-out prior FX
-                FX-->>Weather: onTransitionComplete()
-                Weather->>UI: hideWeatherText()  // default state no overlay
-                Weather->>Rules: applyModifiers(None) // no gameplay effect
-            else WeatherType == PlasmaStorm
-                Weather->>FX: transitionTo(PlasmaStorm)
-                FX-->>Weather: onTransitionComplete()
-                Weather->>UI: showText("Weather: Plasma Storm", semiTransparent, center-top)
-                Weather->>Rules: applyModifiers(PlasmaStorm) 
-                note right of Rules: e.g., targeting bias, enemy behavior tweak (if enabled)
-            end
-
-            Weather-->>Game: onWeatherChanged(notification)
-        else no change
-            Weather-->>Game: continue
-        end
-    end
