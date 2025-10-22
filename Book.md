@@ -1,13 +1,14 @@
 # Description
-This feature introduces a **Book system** that allows players to explore in-game information about **Towers**, **Enemies**, and **Currencies**.
+This feature introduces a **Book system** that allows players to explore in-game information about **Towers**, **Enemies**, **Currencies**, and **Heroes**.
 
 From the **main menu**, players can click the **Book button** to open the **Book menu**, which displays three available books:
 
 * **Enemy Book**
 * **Tower Book**
 * **Currency Book**
+* **Hero Book**
 
-Selecting one of these books opens it, allowing players to browse through different **types** within that category (e.g., specific towers, enemy variants, or currency types).
+Selecting one of these books opens it, allowing players to browse through different **types** within that category (e.g., specific towers, enemy variants, currency types, or different heroes).
 When a type is selected, the **right panel updates** to display its **image**, **description**, and **detailed stats**.
 
 The book section includes immersive **audio effects**:
@@ -54,6 +55,7 @@ There are three types of `BookComponent`:
 - `CurrencyBookComponent`: builds a currency book, loads information from currency.json and stores in the list of deck components.
 - `TowerBookComponent`: builds a tower book, loads information from tower.json and stores in the list of deck components.
 - `EnemyBookComponent`: builds a enemy book, loads information from enemy.json and stores in the list of deck components.
+- `HeroBookComponent`: builds a hero book, loads information from heroConfig, Engineer Config, SamuraiConfig and stores in the list of deck components.
 
 Method `getDecks` returns the list of `DeckComponent` instances.
 
