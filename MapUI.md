@@ -74,7 +74,7 @@ GameStateService.markReadyPromptFinished()
 ## Wave UI 
 
 
-The game features a wave tracker and indicator that automatically updates as the player progresses through the waves of the map. There is a special animation for the final boss wave.
+Wave UI manages player awareness of wave progression and difficulty pacing. It displays current and upcoming wave information, including boss indicators. The UI automatically updates as waves advance, providing clear visual and textual feedback. For the final boss wave, a distinct animation and colour scheme emphasise the event’s importance. Its purpose is to help players anticipate challenges, plan defences, and maintain situational awareness without breaking gameplay flow.
 
 ---
 
