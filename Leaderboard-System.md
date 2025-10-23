@@ -2,12 +2,11 @@
 
 Class: `LeaderboardController`, `LeaderboardPopup`, `LeaderboardUI`
 
-## Overview
+## Overview(v2.0)
 The **Leaderboard System** provides a structured way to display player rankings after or during gameplay.  
 It connects the game UI with backend ranking data and allows players to review their performance and compare scores with others.  
 This system integrates seamlessly with the existing `ServiceLocator` architecture, ensuring easy access to the leaderboard service across game components.
 
-###  In-Game Leaderboard UI
 <img width="700" height="400" alt="ede4c9a5effb2219cfef6cb43e242560" src="https://github.com/user-attachments/assets/b8520be8-2a31-4f46-b3fc-845126338d62" />
 
 
@@ -193,4 +192,33 @@ Provides consistent UI style for buttons, labels, and tables.
     * Close the dialog
 
 <img width="400" height="600" alt="e76918f966923b20e2d09fa8f109d978" src="https://github.com/user-attachments/assets/1b12ea3f-831e-4e13-9930-697af3e459d0" />
+
+## 🎨 UI Style & Visual Update (v2)
+
+### Overview
+The **Leaderboard System (v2)** introduces a refreshed visual design to improve readability, cohesion, and immersion.  
+This update aligns the leaderboard popup with the game’s medieval parchment theme, enhancing both visual aesthetics and user experience.
+
+The redesign includes:
+- A new **brown parchment background** with a crown emblem.
+- Unified **Segoe UI font styles** for all text.
+- Consistent **orange button styles** for a warm and cohesive interface.
+
+---
+
+### 🖼 Background Integration
+The leaderboard popup now uses a **thematic parchment-style background** for improved atmosphere.
+
+- Replaced old beige UI texture with `images/leaderboard background.png`.
+- The new texture dynamically scales to fit different screen sizes.
+- Added a fallback mechanism: if the texture fails to load, the popup retains a minimal neutral background.
+
+```java
+Texture bgTexture = ServiceLocator.getResourceService()
+    .getAsset("images/leaderboard background.png", Texture.class);
+TextureRegionDrawable drawable = new TextureRegionDrawable(new TextureRegion(bgTexture));
+drawable.setMinWidth(0);
+drawable.setMinHeight(0);
+setBackground(drawable);
+```
 
