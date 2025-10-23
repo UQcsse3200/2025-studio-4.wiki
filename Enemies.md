@@ -45,7 +45,7 @@ The Difficulty enum is used to scale enemy stats (e.g., health and damage) based
 <img width="1056" height="177" alt="dronespawn" src="https://github.com/user-attachments/assets/fa4742cc-197b-4dbf-8069-1e82676b427f" />
 
 ## Enemy Types
-Enemies come in a variety of difference speeds, damages, and healths. Some enemies have special abilities, weaknesses and/or resistances.
+Enemies come in a variety of different speeds, damage levels, and health values. Some enemies have special abilities, weaknesses and/or resistances.
 
 ### Grunt Enemy
 The grunt is the most common enemy unit in the cyberpunk wastelands. Medium weight and balanced, they speed up as they are attacked. Their sheer numbers make them a constant threat. Do not underestimate them—when ignored, they can swarm defences and drain your resources.
@@ -93,8 +93,8 @@ The drone is a lightweight, fast-moving aerial enemy. Agile and difficult to hit
 Lore: Drones are automated hunter-killers, originally designed for surveillance in neon-lit megacities. Their repurposed plasma cutters make them lethal in swarms, overwhelming unprepared defences.
 *	Currency: Low
 *	Points: Low
-*	Weakness:
-*	Resistance:
+* Weakness: Vulnerable to focused anti‑air fire, burst damage and specialised anti-air towers.
+* Resistance: None
 
 <img width="200" height="200" alt="drone_enemy" src="https://github.com/user-attachments/assets/34c465ba-52ae-4e49-80a4-c5e205c34c66" />
 
@@ -125,8 +125,8 @@ The Divider enemy is a formidable foe, with its tankier than usual health and sl
 Lore: The works of a mad scientist gone crazy by AI, the concept of the Divider was initially made to be used in medicine as a way to target patient's illnesses at a microscopic level. At least that was until the military took over the project...
 *	Currency: Moderate, then Very Low
 *	Points: Moderate, then Very Low
-*	Weakness:
-*	Resistance:
+* Weakness: Area‑of‑effect attacks and high burst damage when splitting eliminate both the parent and its spawned children quickly.
+* Resistance: None
 
 <img width="220" height="200" alt="output-onlinepngtools" src="https://github.com/user-attachments/assets/0eb5521b-7836-4c85-8fdb-8d5af0d3be03" />
 <img width="85" height="80" alt="output-onlinepngtools" src="https://github.com/user-attachments/assets/0eb5521b-7836-4c85-8fdb-8d5af0d3be03" />
@@ -168,12 +168,14 @@ Assets: Enemy textures and animations are provided by generative AI sources with
 
 Tinting: Enemies will slowly turn to more intense shades of red as they lose health indicating to the player how much health the enemies still have remaining.
 
-Advanced Mechanics: To increase the variability and difficult of the game, as some enemy types lose health their speed stats are changed to make them speed up. Additionally, some maps will have variable path types which will impact enemies differently; causing them to slow down or speed up depending on the interaction of the enemy type and the ground type.
+Advanced Mechanics: To increase the variability and difficulty of the game, some enemy types will speed up as they lose health; their speed stats are dynamically increased, making them more threatening when wounded. Additionally, some maps will have variable path types which will impact enemies differently; causing them to slow down or speed up depending on the interaction of the enemy type and the ground type.
 
 ***
 ## UML Graphs
 ### Enemy Factories (Sprint 2 Update)
 Enemy factories are responsible for instantiating the different enemy archetypes, their textures, and linking behaviours, aligning with the engine’s configuration. Refer to the UML graph and factory definitions to add or modify enemy types consistently with project conventions.
+
+These factories implement a common factory interface that defines methods such as `createEnemy`, `updateChaseTarget`, `updateSpeed`, and `destroyEnemy`. Concrete factories like `GruntEnemyFactory`, `TankEnemyFactory`, `DroneEnemyFactory`, `DividerEnemyFactory` and `SpeederEnemyFactory` extend this interface. Each factory is responsible for wiring together the appropriate components—such as `CombatStatsComponent` for health and damage, `WaypointComponent` for pathing, `Clickable` for player interaction, and `AntiProjectileComponent` for tanks—ensuring each enemy type spawns with the correct stats, textures, and behaviours. The UML illustrates these relationships, showing how factories create instances of the base enemy class and attach components based on difficulty and map context. By following the diagram, developers can add new enemy types consistently while reusing existing behaviours and configuration structures.
 
 <img width="1943" height="609" alt="UML" src="https://github.com/user-attachments/assets/31c0acb7-6edf-4f25-89d2-ad7fe9626859" />
 
@@ -219,7 +221,7 @@ Additional functionality is explained later in this wiki, any changes to them wo
 When enemies die, they drop both in game currency as well as points towards a players score.
 The amount/type of points and currency that they drop scale depending on the enemy type and the difficulty selected for the round.
 
-For example, on "Medium" difficultly a grunt enemy may drop 2 points and 5 scrap metal and a tank enemy may drop 3 points and 8 scrap metal. If the difficult were to be changed to "Hard", then the grunt enemies may now drop 4 points but only 3 scrap and the tank enemy 5 points and 4 scrap. These amounts are for example and not reflective of in game amounts.
+For example, on "Medium" difficulty a grunt enemy may drop 2 points and 5 scrap metal and a tank enemy may drop 3 points and 8 scrap metal. If the difficulty were to be changed to "Hard", then the grunt enemies may now drop 4 points but only 3 scrap and the tank enemy 5 points and 4 scrap. These amounts are for example and not reflective of in game amounts.
 
 ### Animations, Sounds and Textures
 Each enemy texture was created by generative AI models with free copyright access, sprite sheets were then created manually using the textures and animated. The explosions were made by marcovector and the dustclouds by Freepik. Both were sourced from Freepik.
@@ -246,41 +248,41 @@ Tanks are capable of intercepting tower projectiles by shooting antiprojectiles.
 The sound effects were sourced from pixabay, OpenGameArt and incompetech. The lazer sound effects were made by dklon. Some movement sounds were made by Little Robot Sound Factory found at www.littlerobotsoundfactory.com. The Boss music is "Final Battle of the Dark Wizards" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/.
 
 **Boss:**
-[Boss_lazer.wav](https://github.com/user-attachments/files/23056767/Boss_lazer.wav)
-[Boss_Walk_1.wav](https://github.com/user-attachments/files/23056768/Boss_Walk_1.wav)
-[Boss_Walk_2.wav](https://github.com/user-attachments/files/23056771/Boss_Walk_2.wav)
-[Boss Music.mp3](https://github.com/user-attachments/files/23056772/Boss.Music.mp3)
-[Boss_Death.wav](https://github.com/user-attachments/files/23056773/Boss_Death.wav)
+[[Boss_lazer.wav](https://github.com/user-attachments/files/23056767/Boss_lazer.wav)](https://github.com/user-attachments/files/23056767/Boss_lazer.wav)
+[[Boss_Walk_1.wav](https://github.com/user-attachments/files/23056768/Boss_Walk_1.wav)](https://github.com/user-attachments/files/23056768/Boss_Walk_1.wav)
+[[Boss_Walk_2.wav](https://github.com/user-attachments/files/23056771/Boss_Walk_2.wav)](https://github.com/user-attachments/files/23056771/Boss_Walk_2.wav)
+[[Boss Music.mp3](https://github.com/user-attachments/files/23056772/Boss.Music.mp3)](https://github.com/user-attachments/files/23056772/Boss.Music.mp3)
+[[Boss_Death.wav](https://github.com/user-attachments/files/23056773/Boss_Death.wav)](https://github.com/user-attachments/files/23056773/Boss_Death.wav)
 
 **Divider:**
-[Divider_Death.mp3](https://github.com/user-attachments/files/23056774/Divider_Death.mp3)
-[Divider_Random_Noise.mp3](https://github.com/user-attachments/files/23056775/Divider_Random_Noise.mp3)
-[Divider_Walk.mp3](https://github.com/user-attachments/files/23056776/Divider_Walk.mp3)
-[Divider_Attack.mp3](https://github.com/user-attachments/files/23056778/Divider_Attack.mp3)
+[[Divider_Death.mp3](https://github.com/user-attachments/files/23056774/Divider_Death.mp3)](https://github.com/user-attachments/files/23056774/Divider_Death.mp3)
+[[Divider_Random_Noise.mp3](https://github.com/user-attachments/files/23056775/Divider_Random_Noise.mp3)](https://github.com/user-attachments/files/23056775/Divider_Random_Noise.mp3)
+[[Divider_Walk.mp3](https://github.com/user-attachments/files/23056776/Divider_Walk.mp3)](https://github.com/user-attachments/files/23056776/Divider_Walk.mp3)
+[[Divider_Attack.mp3](https://github.com/user-attachments/files/23056778/Divider_Attack.mp3)](https://github.com/user-attachments/files/23056778/Divider_Attack.mp3)
 
 **Drone:**
-[Drone_Death.mp3](https://github.com/user-attachments/files/23056780/Drone_Death.mp3)
-[Drone_Random_Noise.mp3](https://github.com/user-attachments/files/23056781/Drone_Random_Noise.mp3)
-[Drone_Walk.mp3](https://github.com/user-attachments/files/23056782/Drone_Walk.mp3)
-[Drone_Attack.wav](https://github.com/user-attachments/files/23056783/Drone_Attack.wav)
+[[Drone_Death.mp3](https://github.com/user-attachments/files/23056780/Drone_Death.mp3)](https://github.com/user-attachments/files/23056780/Drone_Death.mp3)
+[[Drone_Random_Noise.mp3](https://github.com/user-attachments/files/23056781/Drone_Random_Noise.mp3)](https://github.com/user-attachments/files/23056781/Drone_Random_Noise.mp3)
+[[Drone_Walk.mp3](https://github.com/user-attachments/files/23056782/Drone_Walk.mp3)](https://github.com/user-attachments/files/23056782/Drone_Walk.mp3)
+[[Drone_Attack.wav](https://github.com/user-attachments/files/23056783/Drone_Attack.wav)](https://github.com/user-attachments/files/23056783/Drone_Attack.wav)
 
 **Grunt:**
-[Grunt_Death.mp3](https://github.com/user-attachments/files/23056787/Grunt_Death.mp3)
-[Grunt_Random_Noise.mp3](https://github.com/user-attachments/files/23056784/Grunt_Random_Noise.mp3)
-[Grunt_Walk.mp3](https://github.com/user-attachments/files/23056785/Grunt_Walk.mp3)
-[Grunt_Attack.wav](https://github.com/user-attachments/files/23056786/Grunt_Attack.wav)
+[[Grunt_Death.mp3](https://github.com/user-attachments/files/23056787/Grunt_Death.mp3)](https://github.com/user-attachments/files/23056787/Grunt_Death.mp3)
+[[Grunt_Random_Noise.mp3](https://github.com/user-attachments/files/23056784/Grunt_Random_Noise.mp3)](https://github.com/user-attachments/files/23056784/Grunt_Random_Noise.mp3)
+[[Grunt_Walk.mp3](https://github.com/user-attachments/files/23056785/Grunt_Walk.mp3)](https://github.com/user-attachments/files/23056785/Grunt_Walk.mp3)
+[[Grunt_Attack.wav](https://github.com/user-attachments/files/23056786/Grunt_Attack.wav)](https://github.com/user-attachments/files/23056786/Grunt_Attack.wav)
 
 **Speedster:**
-[Speedster_Death.mp3](https://github.com/user-attachments/files/23056790/Speedster_Death.mp3)
-[Speedster_Random_NOise.mp3](https://github.com/user-attachments/files/23056791/Speedster_Random_NOise.mp3)
-[Speedster_Walk.mp3](https://github.com/user-attachments/files/23056792/Speedster_Walk.mp3)
-[Speedster_Attack.mp3](https://github.com/user-attachments/files/23056793/Speedster_Attack.mp3)
+[[Speedster_Death.mp3](https://github.com/user-attachments/files/23056790/Speedster_Death.mp3)](https://github.com/user-attachments/files/23056790/Speedster_Death.mp3)
+[[Speedster_Random_NOise.mp3](https://github.com/user-attachments/files/23056791/Speedster_Random_NOise.mp3)](https://github.com/user-attachments/files/23056791/Speedster_Random_NOise.mp3)
+[[Speedster_Walk.mp3](https://github.com/user-attachments/files/23056792/Speedster_Walk.mp3)](https://github.com/user-attachments/files/23056792/Speedster_Walk.mp3)
+[[Speedster_Attack.mp3](https://github.com/user-attachments/files/23056793/Speedster_Attack.mp3)](https://github.com/user-attachments/files/23056793/Speedster_Attack.mp3)
 
 **Tank:**
-[Tank_Death.mp3](https://github.com/user-attachments/files/23056804/Tank_Death.mp3)
-[Tank_Random_Noise.mp3](https://github.com/user-attachments/files/23056805/Tank_Random_Noise.mp3)
-[Tank_Walk.mp3](https://github.com/user-attachments/files/23056806/Tank_Walk.mp3)
-[Tank_Attack.mp3](https://github.com/user-attachments/files/23056807/Tank_Attack.mp3)
+[[Tank_Death.mp3](https://github.com/user-attachments/files/23056804/Tank_Death.mp3)](https://github.com/user-attachments/files/23056804/Tank_Death.mp3)
+[[Tank_Random_Noise.mp3](https://github.com/user-attachments/files/23056805/Tank_Random_Noise.mp3)](https://github.com/user-attachments/files/23056805/Tank_Random_Noise.mp3)
+[[Tank_Walk.mp3](https://github.com/user-attachments/files/23056806/Tank_Walk.mp3)](https://github.com/user-attachments/files/23056806/Tank_Walk.mp3)
+[[Tank_Attack.mp3](https://github.com/user-attachments/files/23056807/Tank_Attack.mp3)](https://github.com/user-attachments/files/23056807/Tank_Attack.mp3)
 
 ### ChaseTask
 Enemies use the inbuilt chase task logic to target a series of checkpoints on a map to give the illusion of the enemies following a path. These checkpoints are iterated through as the enemy reaches each one, until the enemy reaches the players base (or is killed), at this point the enemy deals a single damage amount to the players health and is despawned. This technique relies on paths being created with 90 degree angle bends (no curves), in theory it could work with curves but would require many more checkpoints to make the illusion convincing.
