@@ -132,14 +132,16 @@ This test plan confirms that the **Name + Ranking System** operates reliably in 
 ---
 ## 📸 Visual Evidence
 ### 1. Character Creation Interface
-<img width="468" height="671" alt="59ad2d4022b53918b94de6059464ce77" src="https://github.com/user-attachments/assets/05a41a0c-bc34-4064-8ec5-29b767cd299a" />
+<img width="800" height="600" alt="3932c9f7e41c5cc9ef30834a90bb3511" src="https://github.com/user-attachments/assets/b3a1aadf-2e08-48da-88fe-4b0f11e95f3f" />
+
 
 Demonstrates name input and avatar selection.
 
 ---
 
 ### 2. Leaderboard Display
-<img width="750" height="582" alt="d3b0f645513f62939a138825d76d3ed3" src="https://github.com/user-attachments/assets/a8066ab3-e2d6-4679-9070-e8132432869e" />
+
+<img width="800" height="600" alt="3ff504c68e46a7d1d5c88e7a4c093420" src="https://github.com/user-attachments/assets/f609209a-64f9-4a0c-96af-8834e9a00f8b" />
 
 Confirms correct score submission, player display, avatar integration, and timestamp.
 
@@ -157,6 +159,8 @@ The following short video demonstrates the integrated **Name System**, **Player 
 5. Smooth UI transitions between menu → leaderboard → close.  
 
 
+https://github.com/user-attachments/assets/fea3e7a2-bc99-4f53-9b85-f4fcb966c84f
 
-https://github.com/user-attachments/assets/4df4b664-e89d-41eb-8aea-11ac49694a87
+
+
 
