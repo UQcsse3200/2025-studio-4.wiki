@@ -341,4 +341,5 @@ Tank enemy shoots at tower projectiles when the tower projectile is within range
 ![Tank Screen Recording](https://github.com/user-attachments/assets/b2c62738-67d4-4f10-a6bd-51f924a5d57c)
 
 ### Sprint 4
-
+Tank enemy shoots animated pink fireball antiprojectile rotated to face the tower projectile it's targetting:
+![Tank Attack and Antiprojectile Visual Test](https://github.com/user-attachments/assets/f0189485-ec9e-45af-b54a-a4a759d1a0aa)
