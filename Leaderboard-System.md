@@ -7,7 +7,7 @@ The **Leaderboard System** provides a structured way to display player rankings 
 It connects the game UI with backend ranking data and allows players to review their performance and compare scores with others.  
 This system integrates seamlessly with the existing `ServiceLocator` architecture, ensuring easy access to the leaderboard service across game components.
 
-<img width="700" height="400" alt="ede4c9a5effb2219cfef6cb43e242560" src="https://github.com/user-attachments/assets/b8520be8-2a31-4f46-b3fc-845126338d62" />
+<img width="800" height="550" alt="3ff504c68e46a7d1d5c88e7a4c093420" src="https://github.com/user-attachments/assets/336a0a81-70bf-4a4a-b1f8-770c4cb3a7b4" />
 
 
 *Figure: The in-game leaderboard popup showing player ranking, score, time, and achievement icons.*
@@ -221,4 +221,70 @@ drawable.setMinWidth(0);
 drawable.setMinHeight(0);
 setBackground(drawable);
 ```
+
+### 🖋 Font & Text Styling
+
+The leaderboard UI adopts **Segoe UI** as the unified font across all text elements, improving legibility and ensuring consistency with other in-game menus.
+
+| Element | Font | Color | Scale | Description |
+|----------|------|--------|--------|--------------|
+| **Title** (“Leaderboard”) | Segoe UI | Gold `#FFD700` | ×2.5 | Prominent and centered game title |
+| **Headers** (“Rank”, “Player”, “Score”, “Time”) | Segoe UI | Dark Gray | 1× | Column identifiers for clarity |
+| **Rows** (Leaderboard entries) | Segoe UI | Black | 1× | Standard display for player data |
+| **Empty Message** (“No rankings yet…”) | Segoe UI | Gray | 1× | Shown when leaderboard is empty |
+
+```java
+Label.LabelStyle titleStyle = new Label.LabelStyle(
+    skin.getFont("segoe_ui"), Color(1.0f, 0.84f, 0.0f, 1.0f)); // Gold title
+Label.LabelStyle headerStyle = new Label.LabelStyle(
+    skin.getFont("segoe_ui"), Color.DARK_GRAY);
+Label.LabelStyle rowStyle = new Label.LabelStyle(
+    skin.getFont("segoe_ui"), Color.BLACK);
+Label.LabelStyle emptyStyle = new Label.LabelStyle(
+    skin.getFont("segoe_ui"), Color.GRAY);
+```
+
+***
+
+### 🧡 Buttons & Layout
+
+The leaderboard interface now uses the **orange-themed UI style** across all interactive elements, ensuring visual consistency with the main menu and other in-game dialogs.
+
+#### 🔸 Unified Buttons
+All primary leaderboard actions are unified under a single orange button style defined by `UIStyleHelper.orangeButtonStyle()`.
+
+| Button | Purpose | Style Source | Notes |
+|---------|----------|---------------|-------|
+| **Prev / Next** | Navigate leaderboard pages | `UIStyleHelper.orangeButtonStyle()` | Placed at bottom corners |
+| **Close** | Dismiss leaderboard popup | `UIStyleHelper.orangeButtonStyle()` | Returns to normal gameplay |
+| **All** | Toggle between global / friends leaderboard | `UIStyleHelper.orangeButtonStyle()` | Highlighted when active |
+| **Leaderboard** | Main menu entry button | `UIStyleHelper.orangeButtonStyle()` | Opens popup via `LeaderboardUI` |
+
+```java
+TextButton open = new TextButton("Leaderboard", UIStyleHelper.orangeButtonStyle());
+```
+
+### 📐 Summary of Visual Changes
+
+The visual overhaul focuses on readability, theme consistency, and aesthetic cohesion between the leaderboard and the overall tower defense interface.
+
+| Aspect | Before | After (v2) |
+|--------|---------|------------|
+| **Background** | Flat beige texture | Brown parchment with crown emblem |
+| **Font** | Default LibGDX | Segoe UI (gold title, dark gray headers, black rows) |
+| **Buttons** | Default dark skin | Orange unified style (`UIStyleHelper.orangeButtonStyle()`) |
+| **Empty Message** | Plain black text | Styled Segoe UI gray, centered alignment |
+| **Layout** | Tight and minimal | Balanced spacing, centered title, improved padding |
+| **Overall Look** | Functional but flat | Polished medieval aesthetic with consistent tone |
+
+> 🪶 The redesigned leaderboard achieves visual harmony with other UI systems such as Player Name Input and Achievements, creating a unified visual identity across all menus.
+
+### 🧩 Interaction Flow (v2)
+The following diagram illustrates the revised leaderboard popup initialization and interaction flow after the v2 visual update.
+
+![微信图片_20251023133614_8669_27](https://github.com/user-attachments/assets/eaaf0379-eda5-4340-a204-2fa6cbaf4880)
+
+
+---
+
 
