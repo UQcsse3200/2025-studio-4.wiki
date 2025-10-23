@@ -17,8 +17,7 @@ The new version introduces **Segoe UI font**, a **custom parchment-style backgro
 | **v2 (Now)** | Uses *Segoe UI* font, enhanced brown parchment background, and orange button theme |
 
 
-
-<img width="468" height="671" alt="57992e6e640485dc8c4bd286a7d35d25" src="https://github.com/user-attachments/assets/3de1e74e-3a3c-4bc2-9c5d-1ab7f8fd9bdb" />
+<img width="800" height="560" alt="3932c9f7e41c5cc9ef30834a90bb3511" src="https://github.com/user-attachments/assets/5afcfd78-0af0-4f0d-8a46-a0d0e815dd41" />
 
 
 
