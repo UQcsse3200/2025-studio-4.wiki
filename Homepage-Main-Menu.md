@@ -3,10 +3,15 @@ The **Home (Main Menu)** is the game’s entry screen. Players can start/continu
 
 ## UI
 - Full-screen background: `images/main_menu_background.png`
-- Buttons:
+- Buttons: 
   - **Play / Continue**
   - **Settings**
   - **Quit**
+  - **settings** 
+  - **book**
+  - **story**
+  - **ranking**
+
 - All elements are Scene2D widgets styled via the project skin.
 
 ## Behavior
