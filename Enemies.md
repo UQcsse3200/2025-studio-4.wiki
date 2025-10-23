@@ -219,8 +219,10 @@ The amount/type of points and currency that they drop scale depending on the ene
 
 For example, on "Medium" difficultly a grunt enemy may drop 2 points and 5 scrap metal and a tank enemy may drop 3 points and 8 scrap metal. If the difficult were to be changed to "Hard", then the grunt enemies may now drop 4 points but only 3 scrap and the tank enemy 5 points and 4 scrap. These amounts are for example and not reflective of in game amounts.
 
-### Animations and Textures
+### Animations, Sounds and Textures
 Each enemy texture was created by generative AI models with free copyright access, sprite sheets were then created manually using the textures and animated. The explosions were made by marcovector and the dustclouds by Freepik. Both were sourced from Freepik.
+
+Enemies feature unique sound effects that are appropriate to the current game state they are in (e.g., walking, attacking, dying). These are triggered under precise conditions with certain weights determining its probability.
 
 **Enemy Spritesheets:**  
 
