@@ -35,7 +35,7 @@ In this version, the Achievement interface received a major visual update:
 
 
 
-##  Architecture
+## ** UML Diagram**
 
 
 ![微信图片_20251023032419_8604_27](https://github.com/user-attachments/assets/4c50c91b-55c9-4325-bd91-e6dc1b6212f0)
