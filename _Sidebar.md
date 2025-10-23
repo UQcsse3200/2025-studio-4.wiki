@@ -58,13 +58,23 @@
 </details>
 
 <details>
-  <summary>Ranking</summary>
+<summary>Ranking</summary>
 
-  [Player Name Input](Player-Name-Input)  
-  [Game Over](Game-Over)
+* [Player Name Input](Player-Name-Input)
+* [Leaderboard System](Leaderboard-System)
+* [Point System](Point-System)
+* [Achievement System](Achievement-System)
+
+<details>
+  <summary>Ranking Test</summary>
+
+   * [Test plan of Name system and Ranking system](Test-plan-of-Name-system-and-Ranking-system)
+   * [Test plan of Point System](Test-plan-of-Point-System)
+   * [Test plan of Achievement System](Test-plan-of-Achievement-System)
 
 </details>
 
+</details>
 
 [Concurrency & Threading](Concurrency-&-Threading)
 
