@@ -26,6 +26,8 @@ Players can:
 - Choose one of four avatars.  
 - See their avatar and name displayed together in-game.  
 
+### **UML diagram**
+
 ```mermaid
 classDiagram
 direction LR
