@@ -78,6 +78,8 @@ Lore: Built from salvaged military hardware, tanks are often repurposed by warlo
 *	Weakness: None
 *	Resistance: None
 
+#### Special Attack: The tank enemy features the unique ability to shoot tower projectiles mid-air, protecting itself from some amount of incoming damage!
+
 <img width="200" height="200" alt="tank_enemy" src="https://github.com/user-attachments/assets/ba33ac11-7411-4e5f-9862-da57df7b6d88" />
 
 ### Drone Enemy
