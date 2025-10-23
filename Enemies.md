@@ -248,41 +248,41 @@ Tanks are capable of intercepting tower projectiles by shooting antiprojectiles.
 The sound effects were sourced from pixabay, OpenGameArt and incompetech. The lazer sound effects were made by dklon. Some movement sounds were made by Little Robot Sound Factory found at www.littlerobotsoundfactory.com. The Boss music is "Final Battle of the Dark Wizards" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/.
 
 **Boss:**
-[[Boss_lazer.wav](https://github.com/user-attachments/files/23056767/Boss_lazer.wav)](https://github.com/user-attachments/files/23056767/Boss_lazer.wav)
-[[Boss_Walk_1.wav](https://github.com/user-attachments/files/23056768/Boss_Walk_1.wav)](https://github.com/user-attachments/files/23056768/Boss_Walk_1.wav)
-[[Boss_Walk_2.wav](https://github.com/user-attachments/files/23056771/Boss_Walk_2.wav)](https://github.com/user-attachments/files/23056771/Boss_Walk_2.wav)
-[[Boss Music.mp3](https://github.com/user-attachments/files/23056772/Boss.Music.mp3)](https://github.com/user-attachments/files/23056772/Boss.Music.mp3)
-[[Boss_Death.wav](https://github.com/user-attachments/files/23056773/Boss_Death.wav)](https://github.com/user-attachments/files/23056773/Boss_Death.wav)
+[[Boss_lazer.wav](https://github.com/user-attachments/files/23056767/Boss_lazer.wav)]
+[[Boss_Walk_1.wav](https://github.com/user-attachments/files/23056768/Boss_Walk_1.wav)]
+[[Boss_Walk_2.wav](https://github.com/user-attachments/files/23056771/Boss_Walk_2.wav)]
+[[Boss Music.mp3](https://github.com/user-attachments/files/23056772/Boss.Music.mp3)]
+[[Boss_Death.wav](https://github.com/user-attachments/files/23056773/Boss_Death.wav)]
 
 **Divider:**
-[[Divider_Death.mp3](https://github.com/user-attachments/files/23056774/Divider_Death.mp3)](https://github.com/user-attachments/files/23056774/Divider_Death.mp3)
-[[Divider_Random_Noise.mp3](https://github.com/user-attachments/files/23056775/Divider_Random_Noise.mp3)](https://github.com/user-attachments/files/23056775/Divider_Random_Noise.mp3)
-[[Divider_Walk.mp3](https://github.com/user-attachments/files/23056776/Divider_Walk.mp3)](https://github.com/user-attachments/files/23056776/Divider_Walk.mp3)
-[[Divider_Attack.mp3](https://github.com/user-attachments/files/23056778/Divider_Attack.mp3)](https://github.com/user-attachments/files/23056778/Divider_Attack.mp3)
+[[Divider_Death.mp3](https://github.com/user-attachments/files/23056774/Divider_Death.mp3)]
+[[Divider_Random_Noise.mp3](https://github.com/user-attachments/files/23056775/Divider_Random_Noise.mp3)]
+[[Divider_Walk.mp3](https://github.com/user-attachments/files/23056776/Divider_Walk.mp3)]
+[[Divider_Attack.mp3](https://github.com/user-attachments/files/23056778/Divider_Attack.mp3)]
 
 **Drone:**
-[[Drone_Death.mp3](https://github.com/user-attachments/files/23056780/Drone_Death.mp3)](https://github.com/user-attachments/files/23056780/Drone_Death.mp3)
-[[Drone_Random_Noise.mp3](https://github.com/user-attachments/files/23056781/Drone_Random_Noise.mp3)](https://github.com/user-attachments/files/23056781/Drone_Random_Noise.mp3)
-[[Drone_Walk.mp3](https://github.com/user-attachments/files/23056782/Drone_Walk.mp3)](https://github.com/user-attachments/files/23056782/Drone_Walk.mp3)
-[[Drone_Attack.wav](https://github.com/user-attachments/files/23056783/Drone_Attack.wav)](https://github.com/user-attachments/files/23056783/Drone_Attack.wav)
+[[Drone_Death.mp3](https://github.com/user-attachments/files/23056780/Drone_Death.mp3)]
+[[Drone_Random_Noise.mp3](https://github.com/user-attachments/files/23056781/Drone_Random_Noise.mp3)]
+[[Drone_Walk.mp3](https://github.com/user-attachments/files/23056782/Drone_Walk.mp3)]
+[[Drone_Attack.wav](https://github.com/user-attachments/files/23056783/Drone_Attack.wav)]
 
 **Grunt:**
-[[Grunt_Death.mp3](https://github.com/user-attachments/files/23056787/Grunt_Death.mp3)](https://github.com/user-attachments/files/23056787/Grunt_Death.mp3)
-[[Grunt_Random_Noise.mp3](https://github.com/user-attachments/files/23056784/Grunt_Random_Noise.mp3)](https://github.com/user-attachments/files/23056784/Grunt_Random_Noise.mp3)
-[[Grunt_Walk.mp3](https://github.com/user-attachments/files/23056785/Grunt_Walk.mp3)](https://github.com/user-attachments/files/23056785/Grunt_Walk.mp3)
-[[Grunt_Attack.wav](https://github.com/user-attachments/files/23056786/Grunt_Attack.wav)](https://github.com/user-attachments/files/23056786/Grunt_Attack.wav)
+[[Grunt_Death.mp3](https://github.com/user-attachments/files/23056787/Grunt_Death.mp3)]
+[[Grunt_Random_Noise.mp3](https://github.com/user-attachments/files/23056784/Grunt_Random_Noise.mp3)]
+[[Grunt_Walk.mp3](https://github.com/user-attachments/files/23056785/Grunt_Walk.mp3)]
+[[Grunt_Attack.wav](https://github.com/user-attachments/files/23056786/Grunt_Attack.wav)]
 
 **Speedster:**
-[[Speedster_Death.mp3](https://github.com/user-attachments/files/23056790/Speedster_Death.mp3)](https://github.com/user-attachments/files/23056790/Speedster_Death.mp3)
-[[Speedster_Random_NOise.mp3](https://github.com/user-attachments/files/23056791/Speedster_Random_NOise.mp3)](https://github.com/user-attachments/files/23056791/Speedster_Random_NOise.mp3)
-[[Speedster_Walk.mp3](https://github.com/user-attachments/files/23056792/Speedster_Walk.mp3)](https://github.com/user-attachments/files/23056792/Speedster_Walk.mp3)
-[[Speedster_Attack.mp3](https://github.com/user-attachments/files/23056793/Speedster_Attack.mp3)](https://github.com/user-attachments/files/23056793/Speedster_Attack.mp3)
+[[Speedster_Death.mp3](https://github.com/user-attachments/files/23056790/Speedster_Death.mp3)]
+[[Speedster_Random_NOise.mp3](https://github.com/user-attachments/files/23056791/Speedster_Random_NOise.mp3)]
+[[Speedster_Walk.mp3](https://github.com/user-attachments/files/23056792/Speedster_Walk.mp3)]
+[[Speedster_Attack.mp3](https://github.com/user-attachments/files/23056793/Speedster_Attack.mp3)]
 
 **Tank:**
-[[Tank_Death.mp3](https://github.com/user-attachments/files/23056804/Tank_Death.mp3)](https://github.com/user-attachments/files/23056804/Tank_Death.mp3)
-[[Tank_Random_Noise.mp3](https://github.com/user-attachments/files/23056805/Tank_Random_Noise.mp3)](https://github.com/user-attachments/files/23056805/Tank_Random_Noise.mp3)
-[[Tank_Walk.mp3](https://github.com/user-attachments/files/23056806/Tank_Walk.mp3)](https://github.com/user-attachments/files/23056806/Tank_Walk.mp3)
-[[Tank_Attack.mp3](https://github.com/user-attachments/files/23056807/Tank_Attack.mp3)](https://github.com/user-attachments/files/23056807/Tank_Attack.mp3)
+[[Tank_Death.mp3](https://github.com/user-attachments/files/23056804/Tank_Death.mp3)]
+[[Tank_Random_Noise.mp3](https://github.com/user-attachments/files/23056805/Tank_Random_Noise.mp3)]
+[[Tank_Walk.mp3](https://github.com/user-attachments/files/23056806/Tank_Walk.mp3)]
+[[Tank_Attack.mp3](https://github.com/user-attachments/files/23056807/Tank_Attack.mp3)]
 
 ### ChaseTask
 Enemies use the inbuilt chase task logic to target a series of checkpoints on a map to give the illusion of the enemies following a path. These checkpoints are iterated through as the enemy reaches each one, until the enemy reaches the players base (or is killed), at this point the enemy deals a single damage amount to the players health and is despawned. This technique relies on paths being created with 90 degree angle bends (no curves), in theory it could work with curves but would require many more checkpoints to make the illusion convincing.
