@@ -164,3 +164,6 @@ spawnEntity(newPlayer);
 - **Failure detection**: When health reaches zero, `PlayerCombatStatsComponent` triggers game over flow
 - **Cleanup order**: Clears all waves first, then displays game over screen, ensuring entity components remain accessible for score calculation
 - **State persistence**: Recovery system doesn't depend on global state, each entity manages independently
+
+# UML Diagram
+<img width="1117" height="1166" alt="image" src="https://github.com/user-attachments/assets/b57ad92d-bd69-4165-9616-f307c5efd463" />
