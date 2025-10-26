@@ -3,6 +3,7 @@
 ## Overview
 
 The Homebase Healing Function is an automatic health regeneration system integrated with visual feedback and numerical display. After the homebase remains undamaged for 8 seconds, the system automatically restores 5 health points every 4 seconds. When healing triggers, `HomebaseHealingEffectComponent` displays a green pulsating effect and optional video overlay, while `DamagePopupComponent` shows green restoration values (such as "+5") above the homebase. The entire system is driven by `HomebaseRegenerationComponent`, which monitors the damage timer, manages regeneration logic, and automatically stops recovery at full health. All components collaborate through the event system, ensuring the homebase can naturally regenerate during combat lulls, providing clear visual feedback and strategic health management for players.
+<img width="364" height="326" alt="Image" src="https://github.com/user-attachments/assets/d6c3a09f-383f-4922-90ec-cad07aff52dd" />
 
 ## Core Components
 
