@@ -7,7 +7,6 @@
 - This reduces visual clutter and improves gameplay focus
 - Essential information (resources, tower selection) remains visible
 - UI state is managed through the game state service
-https://github.com/user-attachments/assets/c6ee71cc-9e9c-4e13-866f-25f9f97e5aba
 --
 
 https://github.com/user-attachments/assets/c6ee71cc-9e9c-4e13-866f-25f9f97e5aba
