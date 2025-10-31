@@ -54,7 +54,6 @@ Stars serve as the main **currency** for unlocking heroes.
 
 # Lifecycle  
 - On initial game start, a fresh instance is created and registered in the `ServiceLocator`.  
-- On **New Game**, the old instance is discarded and replaced, resetting stars, hero unlocks, and selections.  
 
 ## Extending 
 Add new persistent fields with clear getters/setters/update methods. Common extensions: additional currencies, per-level stats, or other hero progression.
